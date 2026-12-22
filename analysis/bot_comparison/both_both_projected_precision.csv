@@ -1,0 +1,49 @@
+bot_source,classifier,model,prevalence,projected_precision
+"OG","xgboost","All response times",0.01,0.826923076923077
+"OG","xgboost","All response times",0.05,0.961382113821138
+"OG","xgboost","All response times",0.1,0.981327800829875
+"OG","xgboost","Without persona response times",0.01,1
+"OG","xgboost","Without persona response times",0.05,1
+"OG","xgboost","Without persona response times",0.1,1
+"OG","xgboost","Answers only",0.01,0.826923076923077
+"OG","xgboost","Answers only",0.05,0.961382113821138
+"OG","xgboost","Answers only",0.1,0.981327800829875
+"OG","xgboost","Attitudes only",0.01,0.614285714285714
+"OG","xgboost","Attitudes only",0.05,0.892452830188679
+"OG","xgboost","Attitudes only",0.1,0.946
+"OG","logistic","All response times",0.01,0.544303797468355
+"OG","logistic","All response times",0.05,0.861566484517304
+"OG","logistic","All response times",0.1,0.929273084479371
+"OG","logistic","Without persona response times",0.01,0.438512297540492
+"OG","logistic","Without persona response times",0.05,0.802735349905161
+"OG","logistic","Without persona response times",0.1,0.89573354127214
+"OG","logistic","Answers only",0.01,0.160663577940517
+"OG","logistic","Answers only",0.05,0.499345466829948
+"OG","logistic","Answers only",0.1,0.678000114672324
+"OG","logistic","Attitudes only",0.01,0.0781818181818182
+"OG","logistic","Attitudes only",0.05,0.306479481641469
+"OG","logistic","Attitudes only",0.1,0.48265306122449
+"revised","xgboost","All response times",0.01,0.82412626832018
+"revised","xgboost","All response times",0.05,0.960654693162359
+"revised","xgboost","All response times",0.1,0.980968647066
+"revised","xgboost","Without persona response times",0.01,0.821237585943468
+"revised","xgboost","Without persona response times",0.05,0.959899342479097
+"revised","xgboost","Without persona response times",0.1,0.980595405920889
+"revised","xgboost","Answers only",0.01,1
+"revised","xgboost","Answers only",0.05,1
+"revised","xgboost","Answers only",0.1,1
+"revised","xgboost","Attitudes only",0.01,0.423645320197044
+"revised","xgboost","Attitudes only",0.05,0.792958927074602
+"revised","xgboost","Attitudes only",0.1,0.889934148635936
+"revised","logistic","All response times",0.01,0.544303797468355
+"revised","logistic","All response times",0.05,0.861566484517304
+"revised","logistic","All response times",0.1,0.929273084479371
+"revised","logistic","Without persona response times",0.01,0.544303797468355
+"revised","logistic","Without persona response times",0.05,0.861566484517304
+"revised","logistic","Without persona response times",0.1,0.929273084479371
+"revised","logistic","Answers only",0.01,0.152603751720142
+"revised","logistic","Answers only",0.05,0.484094659230946
+"revised","logistic","Answers only",0.1,0.664535367147404
+"revised","logistic","Attitudes only",0.01,0.0704254800153326
+"revised","logistic","Attitudes only",0.05,0.283027995976931
+"revised","logistic","Attitudes only",0.1,0.454556607438608
