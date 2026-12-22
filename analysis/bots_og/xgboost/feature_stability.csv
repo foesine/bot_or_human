@@ -1,0 +1,591 @@
+model,bot_fraction,Feature,mean_importance,top_predictor_share,top_five_share,top_ten_share
+"All response times","10%","duration_ALT",0.625754988889018,0.7,0.86,0.86
+"All response times","10%","duration_STA",0.236630942723107,0.2,0.68,0.68
+"All response times","10%","duration_ORIENT_9",0.0912050434640114,0.1,0.74,0.74
+"All response times","10%","duration_EVAL_VIG_4",0.0278996378603164,0,0.12,0.12
+"All response times","10%","duration_EVAL_VIG_6",0.0065170297049693,0,0.02,0.02
+"All response times","10%","duration_ORIENT_7",0.00380001120630265,0,0.02,0.02
+"All response times","10%","duration_ORIENT_6",0.00325017759008498,0,0.06,0.06
+"All response times","10%","duration_EVAL_VIG_2",0.00208193936349335,0,0.08,0.08
+"All response times","10%","duration_BULA",0.00122756490389535,0,0.1,0.12
+"All response times","10%","duration_ORIENT_4",0.000508247730652178,0,0.02,0.02
+"All response times","10%","duration_ORIENT_12",0.00032865616915957,0,0.02,0.02
+"All response times","10%","duration_OPEN_1",0.000287564120941763,0,0.02,0.02
+"All response times","10%","duration_SURVEY_START",0.000190857719863272,0,0.06,0.06
+"All response times","10%","duration_VER_4",0.000171423092295796,0,0.04,0.04
+"All response times","10%","duration_EVAL_VIG_3",7.32596367161499e-05,0,0.02,0.02
+"All response times","10%","duration_BIL_2",2.78185710273728e-05,0,0.04,0.04
+"All response times","10%","duration_BIL_1",2.05027567073482e-05,0,0,0.02
+"All response times","10%","duration_ORIENT_1",1.49772184041651e-05,0,0,0.02
+"All response times","10%","duration_ERW_1",8.67861547085239e-06,0,0.02,0.02
+"All response times","10%","duration_ERW_1_1_1",6.78663563859974e-07,0,0.02,0.02
+"All response times","100%","duration_ALT",0.695401939684413,0.86,0.98,0.98
+"All response times","100%","duration_STA",0.243302873267139,0.12,0.92,0.92
+"All response times","100%","duration_EVAL_VIG_4",0.0223431991870105,0.02,0.22,0.28
+"All response times","100%","duration_ORIENT_9",0.0336020610736393,0,0.78,0.78
+"All response times","100%","duration_BULA",0.00163594857236099,0,0.22,0.3
+"All response times","100%","duration_SURVEY_START",0.000957828324985887,0,0.42,0.54
+"All response times","100%","duration_ORIENT_6",0.000882991573452891,0,0.24,0.36
+"All response times","100%","duration_EVAL_VIG_2",0.000571478533747714,0,0.06,0.08
+"All response times","100%","EVAL_VIG_6",0.000333345559806765,0,0.14,0.16
+"All response times","100%","duration_EVAL_VIG_6",0.000268437216983809,0,0.02,0.02
+"All response times","100%","duration_BIL_2",0.000141249470275802,0,0.1,0.18
+"All response times","100%","duration_ORIENT_3",7.40777188362635e-05,0,0.06,0.12
+"All response times","100%","duration_VER_7",7.05096005594128e-05,0,0.02,0.02
+"All response times","100%","VER_5",5.74343642686938e-05,0,0.04,0.06
+"All response times","100%","duration_ORIENT_5",5.61277090872056e-05,0,0.02,0.02
+"All response times","100%","duration_BIL_1",5.57910385683105e-05,0,0.04,0.08
+"All response times","100%","ALTa",4.44093487887411e-05,0,0,0.04
+"All response times","100%","ORIENT_12",3.8299958240018e-05,0,0,0.02
+"All response times","100%","ERW_1_1_1_X2",3.56362338805695e-05,0,0.02,0.02
+"All response times","100%","duration_ORIENT_4",3.56337015372001e-05,0,0,0.04
+"All response times","100%","ORIENT_4",2.73941897270529e-05,0,0.02,0.04
+"All response times","100%","duration_ORIENT_7",1.5422709060462e-05,0,0.08,0.08
+"All response times","100%","duration_ERW_1",1.04740727627835e-05,0,0,0.04
+"All response times","100%","duration_ORIENT_2",7.21542645656852e-06,0,0,0.02
+"All response times","100%","VER_4",6.28128924936387e-06,0,0,0.02
+"All response times","100%","duration_ERW_1_1_2",5.6253754977591e-06,0,0,0.02
+"All response times","100%","duration_EVAL_VIG_1",5.16749513805122e-06,0,0.02,0.02
+"All response times","100%","duration_ORIENT_12",3.50462124558482e-06,0,0,0.02
+"All response times","100%","ORIENT_1",3.29888800161113e-06,0,0,0.02
+"All response times","100%","duration_ORIENT_8",2.11133716672269e-06,0,0.02,0.04
+"All response times","100%","AGE_OCT25",1.73285695063709e-06,0,0,0
+"All response times","100%","ORIENT_9",1.43020552023418e-06,0,0,0.02
+"All response times","100%","VER_1",5.83948337918795e-07,0,0.02,0.02
+"All response times","100%","duration_ERW_1_1_1",3.19416517343178e-07,0,0,0.02
+"All response times","100%","duration_VER_3",1.66030785630375e-07,0,0,0
+"All response times","20%","duration_ALT",0.761651620830392,0.88,0.94,0.94
+"All response times","20%","duration_STA",0.157618077764755,0.06,0.72,0.72
+"All response times","20%","duration_ORIENT_9",0.0740282271331512,0.06,0.74,0.74
+"All response times","20%","duration_EVAL_VIG_3",0.00293301547487604,0,0.02,0.02
+"All response times","20%","duration_BULA",0.00141052853846147,0,0.1,0.12
+"All response times","20%","duration_EVAL_VIG_4",0.000746299708176797,0,0.04,0.04
+"All response times","20%","duration_ORIENT_6",0.000535641630451841,0,0.06,0.06
+"All response times","20%","duration_EVAL_VIG_2",0.000451924396278347,0,0.06,0.06
+"All response times","20%","duration_SURVEY_START",0.000388553377936712,0,0.12,0.14
+"All response times","20%","VER_5",6.22843356181247e-05,0,0.06,0.06
+"All response times","20%","VER_4",5.45485810104704e-05,0,0.02,0.02
+"All response times","20%","duration_ORIENT_3",4.29820143085663e-05,0,0.04,0.04
+"All response times","20%","EVAL_VIG_6",3.18311870029833e-05,0,0.04,0.04
+"All response times","20%","duration_ORIENT_12",3.15409579709077e-05,0,0.02,0.02
+"All response times","20%","duration_BIL_2",1.29240696100398e-05,0,0,0.02
+"All response times","50%","duration_ALT",0.775434351384877,0.9,0.98,0.98
+"All response times","50%","duration_STA",0.171989783342867,0.1,0.82,0.84
+"All response times","50%","duration_ORIENT_9",0.0323691989373212,0,0.76,0.76
+"All response times","50%","duration_EVAL_VIG_4",0.013579966992552,0,0.18,0.2
+"All response times","50%","duration_ORIENT_6",0.00263121103261055,0,0.08,0.12
+"All response times","50%","duration_BULA",0.00154255669306733,0,0.16,0.18
+"All response times","50%","duration_SURVEY_START",0.000811879137961787,0,0.36,0.44
+"All response times","50%","duration_EVAL_VIG_2",0.000760008321735338,0,0.06,0.06
+"All response times","50%","EVAL_VIG_6",0.000141970474812008,0,0.08,0.1
+"All response times","50%","duration_ERW_1",0.000118519808332489,0,0.04,0.1
+"All response times","50%","duration_ORIENT_3",0.000115458592001232,0,0.08,0.18
+"All response times","50%","duration_EVAL_VIG_5",0.000115409322294314,0,0.02,0.02
+"All response times","50%","VER_5",0.000111348760041855,0,0.06,0.08
+"All response times","50%","duration_ORIENT_4",4.2776992494605e-05,0,0.06,0.16
+"All response times","50%","BIL_1_X3",4.22381225618897e-05,0,0.02,0.02
+"All response times","50%","ORIENT_1",4.10761552906074e-05,0,0.02,0.04
+"All response times","50%","duration_ORIENT_2",3.81600991131871e-05,0,0.02,0.04
+"All response times","50%","duration_VER_3",2.93248511197805e-05,0,0,0.02
+"All response times","50%","duration_ERW_1_1_1",1.49144903926333e-05,0,0,0.02
+"All response times","50%","BULA_Saarland",1.36593272140503e-05,0,0,0.02
+"All response times","50%","duration_EVAL_VIG_3",1.19217591481309e-05,0,0,0.02
+"All response times","50%","duration_EVAL_VIG_1",1.13411781381672e-05,0,0,0.02
+"All response times","50%","duration_BIL_2",9.22384341901898e-06,0,0.02,0.1
+"All response times","50%","duration_BIL_1",5.67342371947713e-06,0,0,0.04
+"All response times","50%","duration_ORIENT_7",4.19254261451331e-06,0,0,0.08
+"All response times","50%","duration_VER_7",3.23715169894977e-06,0,0.02,0.02
+"All response times","50%","duration_ORIENT_5",2.75138492985665e-06,0,0,0.04
+"All response times","50%","duration_ORIENT_12",1.87079831441723e-06,0,0,0
+"All response times","50%","duration_VER_1",1.72054051617489e-06,0,0,0.02
+"All response times","50%","duration_VIG_2",1.37749929766366e-06,0,0,0.02
+"All response times","50%","duration_VER_2",9.9676631623491e-07,0,0,0
+"All response times","50%","duration_ORIENT_11",9.38844866295848e-07,0,0,0
+"All response times","50%","duration_ORIENT_1",8.19490331546469e-07,0,0,0
+"All response times","50%","duration_ORIENT_8",1.21938029513806e-07,0,0,0
+"Answers only","10%","BIL_1_X3",0.390374212344646,0.86,1,1
+"Answers only","10%","VER_7",0.125442815173876,0.06,0.66,0.78
+"Answers only","10%","ORIENT_5",0.0323203607756647,0.04,0.14,0.28
+"Answers only","10%","VER_6",0.0401685704465202,0.02,0.24,0.3
+"Answers only","10%","ERW_1_1_1_X2",0.0336301331058867,0.02,0.24,0.4
+"Answers only","10%","ORIENT_4",0.116632465434556,0,0.98,1
+"Answers only","10%","BIL_1_X4",0.048580785228708,0,0.52,0.92
+"Answers only","10%","VER_4",0.0459844420761117,0,0.4,0.8
+"Answers only","10%","ORIENT_6",0.0428663577019949,0,0.4,0.74
+"Answers only","10%","ERW_1_1_1_X1",0.0326905872133118,0,0.3,0.78
+"Answers only","10%","EVAL_VIG_2",0.0194995742364634,0,0.02,0.9
+"Answers only","10%","VER_5",0.0162227891761712,0,0.02,0.48
+"Answers only","10%","EVAL_VIG_3",0.013110160192138,0,0,0.52
+"Answers only","10%","ORIENT_7",0.0113800255878994,0,0.04,0.48
+"Answers only","10%","EVAL_VIG_6",0.00548425372907886,0,0,0.1
+"Answers only","10%","ERW_1_1_2_X3",0.00487443617996809,0,0.02,0.16
+"Answers only","10%","ORIENT_11",0.00332877171961674,0,0,0.04
+"Answers only","10%","BIL_2_X2",0.00218297905632972,0,0,0.06
+"Answers only","10%","VER_1",0.00180532339479462,0,0,0.06
+"Answers only","10%","VER_3",0.00152175727536955,0,0,0.04
+"Answers only","10%","ORIENT_3",0.0014116034428164,0,0,0
+"Answers only","10%","OPEN_1_characters",0.0013695978280722,0,0.02,0.02
+"Answers only","10%","ALTb",0.00118687023518002,0,0,0
+"Answers only","10%","BULA_Rheinland.Pfalz",0.00105351713166977,0,0,0.04
+"Answers only","10%","BULA_Saarland",0.000717221586846559,0,0,0
+"Answers only","10%","BULA_Schleswig.Holstein",0.00067375286234118,0,0,0.02
+"Answers only","10%","EVAL_VIG_4",0.000637069151552831,0,0,0
+"Answers only","10%","AGE_OCT25",0.000539999493261039,0,0,0
+"Answers only","10%","ALTa",0.000539117738480467,0,0,0
+"Answers only","10%","VER_2",0.000520668710260675,0,0,0
+"Answers only","10%","ERW_1_X4",0.000478192524881439,0,0,0.02
+"Answers only","10%","BULA_Sachsen",0.000320158547192893,0,0,0
+"Answers only","10%","OPEN_1_words",0.000293798456107956,0,0,0.02
+"Answers only","10%","BULA_Bremen",0.000292618852430685,0,0,0
+"Answers only","10%","ERW_1_1_2_X.98",0.000244899189850561,0,0,0
+"Answers only","10%","BULA_Hamburg",0.000208921084240492,0,0,0
+"Answers only","10%","ORIENT_1",0.000200731251607552,0,0,0
+"Answers only","10%","ORIENT_12",0.00017976181412112,0,0,0
+"Answers only","10%","ORIENT_8",0.000176912340697838,0,0,0
+"Answers only","10%","ORIENT_9",0.000140773829871848,0,0,0
+"Answers only","10%","ORIENT_2",0.000125098591910167,0,0,0
+"Answers only","10%","ORIENT_10",0.000119695596691959,0,0,0
+"Answers only","10%","BULA_Bayern",9.85704188696313e-05,0,0,0
+"Answers only","10%","BULA_Hessen",9.22783400327764e-05,0,0,0
+"Answers only","10%","BULA_Mecklenburg.Vorpommern",5.00249017981832e-05,0,0,0
+"Answers only","10%","BULA_Nordrhein.Westfalen",4.95987243446966e-05,0,0,0
+"Answers only","10%","BULA_Niedersachsen",4.65627459830212e-05,0,0,0
+"Answers only","10%","GES_X1",4.0144128111059e-05,0,0,0
+"Answers only","10%","BULA_Berlin",3.20051200689402e-05,0,0,0
+"Answers only","10%","BULA_Baden.Württemberg",1.48182514839685e-05,0,0,0
+"Answers only","10%","EVAL_VIG_5",1.46172610991494e-05,0,0,0
+"Answers only","10%","GES_X2",9.350696684592e-06,0,0,0
+"Answers only","10%","OPEN_1_answered",7.86349112373573e-06,0,0,0
+"Answers only","10%","BULA_Thüringen",4.85614886661411e-06,0,0,0
+"Answers only","10%","ERW_1_X1",4.10055124208369e-06,0,0,0
+"Answers only","10%","ERW_1_1_1_X.98",2.80463771108446e-06,0,0,0
+"Answers only","10%","BIL_2_X3",4.86020044342256e-07,0,0,0
+"Answers only","10%","EVAL_VIG_1",1.38253344999773e-07,0,0,0
+"Answers only","100%","BIL_1_X3",0.438727416902031,1,1,1
+"Answers only","100%","ORIENT_4",0.178661743538392,0,1,1
+"Answers only","100%","BIL_1_X4",0.070147537913529,0,0.84,0.98
+"Answers only","100%","VER_4",0.0436806954697364,0,0.44,0.98
+"Answers only","100%","VER_7",0.0411882759767665,0,0.46,0.92
+"Answers only","100%","EVAL_VIG_2",0.0367859161650024,0,0.24,1
+"Answers only","100%","VER_5",0.0363334414451127,0,0.4,0.8
+"Answers only","100%","ORIENT_7",0.0331539652696861,0,0.22,0.9
+"Answers only","100%","EVAL_VIG_3",0.0309102792580817,0,0.12,0.98
+"Answers only","100%","ERW_1_1_1_X1",0.0306600255584905,0,0.2,0.9
+"Answers only","100%","ORIENT_6",0.0213148993209789,0,0.08,0.4
+"Answers only","100%","EVAL_VIG_6",0.0113168308799845,0,0,0.08
+"Answers only","100%","ORIENT_11",0.0098017185780257,0,0,0.02
+"Answers only","100%","VER_6",0.002560527854391,0,0,0
+"Answers only","100%","ERW_1_1_2_X3",0.00214644371514753,0,0,0
+"Answers only","100%","ERW_1_1_1_X2",0.00192421265772874,0,0,0.02
+"Answers only","100%","VER_1",0.00158252609791668,0,0,0
+"Answers only","100%","ORIENT_1",0.00127831745957479,0,0,0
+"Answers only","100%","ERW_1_X4",0.00117172244566859,0,0,0
+"Answers only","100%","ORIENT_5",0.00105352086948309,0,0,0
+"Answers only","100%","ORIENT_3",0.000934514043060594,0,0,0
+"Answers only","100%","ALTb",0.000906874302141465,0,0,0
+"Answers only","100%","ORIENT_8",0.000780590614809536,0,0,0.02
+"Answers only","100%","VER_3",0.000551338476253097,0,0,0
+"Answers only","100%","BULA_Saarland",0.000491999202870259,0,0,0
+"Answers only","100%","ALTa",0.000300346310483619,0,0,0
+"Answers only","100%","VER_2",0.00027455923702386,0,0,0
+"Answers only","100%","ERW_1_1_2_X.98",0.00026649250162753,0,0,0
+"Answers only","100%","BULA_Hamburg",0.000167523354361716,0,0,0
+"Answers only","100%","BIL_2_X3",0.000156203139321694,0,0,0
+"Answers only","100%","BULA_Thüringen",0.000150521554291549,0,0,0
+"Answers only","100%","AGE_OCT25",0.000121149757587974,0,0,0
+"Answers only","100%","BULA_Schleswig.Holstein",0.000116421418142082,0,0,0
+"Answers only","100%","BULA_Rheinland.Pfalz",6.2250582904843e-05,0,0,0
+"Answers only","100%","BULA_Bremen",6.01333185877888e-05,0,0,0
+"Answers only","100%","BIL_2_X2",5.4735324831094e-05,0,0,0
+"Answers only","100%","BULA_Berlin",4.34221283071357e-05,0,0,0
+"Answers only","100%","BULA_Sachsen",4.33152042749165e-05,0,0,0
+"Answers only","100%","ORIENT_2",3.85201153613845e-05,0,0,0
+"Answers only","100%","ORIENT_12",2.62682512211862e-05,0,0,0
+"Answers only","100%","EVAL_VIG_5",1.90864718417509e-05,0,0,0
+"Answers only","100%","EVAL_VIG_4",1.05171933203349e-05,0,0,0
+"Answers only","100%","EVAL_VIG_1",9.81926065633319e-06,0,0,0
+"Answers only","100%","BIL_2_X1",3.08675656925557e-06,0,0,0
+"Answers only","100%","ERW_1_1_1_X.98",1.45971413010864e-06,0,0,0
+"Answers only","100%","BULA_Baden.Württemberg",1.40819424711041e-06,0,0,0
+"Answers only","100%","ERW_1_1_2_X1",1.24301726698585e-06,0,0,0
+"Answers only","100%","GES_X2",1.20723254863274e-06,0,0,0
+"Answers only","100%","OPEN_1_words",1.11886452386323e-06,0,0,0
+"Answers only","100%","BULA_Bayern",6.64000522620182e-07,0,0,0
+"Answers only","100%","BULA_Mecklenburg.Vorpommern",6.35390686755419e-07,0,0,0
+"Answers only","100%","BULA_Niedersachsen",5.37450902486996e-07,0,0,0
+"Answers only","100%","OPEN_1_characters",5.23003750987596e-07,0,0,0
+"Answers only","100%","ORIENT_10",4.00311611385297e-07,0,0,0
+"Answers only","100%","GES_X1",3.54225816315195e-07,0,0,0
+"Answers only","100%","BULA_Brandenburg",3.48636955734141e-07,0,0,0
+"Answers only","100%","BULA_Nordrhein.Westfalen",2.25975705559526e-07,0,0,0
+"Answers only","100%","ERW_1_X1",1.68085752661933e-07,0,0,0
+"Answers only","20%","BIL_1_X3",0.436465655329804,0.98,1,1
+"Answers only","20%","VER_7",0.0785169135681912,0.02,0.56,0.78
+"Answers only","20%","ORIENT_4",0.158205953938203,0,1,1
+"Answers only","20%","VER_4",0.0582625706726321,0,0.52,0.82
+"Answers only","20%","BIL_1_X4",0.0513504837397894,0,0.58,0.94
+"Answers only","20%","ORIENT_6",0.0334050068956084,0,0.26,0.62
+"Answers only","20%","ERW_1_1_1_X1",0.0310677680566735,0,0.36,0.76
+"Answers only","20%","EVAL_VIG_2",0.0272156611105271,0,0.16,1
+"Answers only","20%","VER_5",0.0223276239932762,0,0.18,0.6
+"Answers only","20%","EVAL_VIG_3",0.019209698385267,0,0.04,0.72
+"Answers only","20%","ERW_1_1_1_X2",0.0188618781979725,0,0.16,0.24
+"Answers only","20%","ORIENT_7",0.0176921315796673,0,0.06,0.64
+"Answers only","20%","EVAL_VIG_6",0.00889464834877639,0,0,0.22
+"Answers only","20%","VER_6",0.00862834179354664,0,0.06,0.12
+"Answers only","20%","ORIENT_5",0.00785335603265736,0,0.06,0.12
+"Answers only","20%","ORIENT_11",0.00619747329383708,0,0,0.12
+"Answers only","20%","ERW_1_1_2_X3",0.0046057353853873,0,0,0.16
+"Answers only","20%","ORIENT_3",0.00161040155373848,0,0,0
+"Answers only","20%","VER_3",0.00146925416337452,0,0,0.02
+"Answers only","20%","VER_1",0.00133683495464801,0,0,0.04
+"Answers only","20%","ALTb",0.00116331312098739,0,0,0
+"Answers only","20%","ALTa",0.000666547184134542,0,0,0
+"Answers only","20%","ERW_1_X4",0.000638371878806467,0,0,0
+"Answers only","20%","BIL_2_X2",0.000458388307828991,0,0,0
+"Answers only","20%","ORIENT_1",0.000453525678750663,0,0,0
+"Answers only","20%","BULA_Sachsen",0.000328364777265035,0,0,0
+"Answers only","20%","VER_2",0.000315938464829114,0,0,0
+"Answers only","20%","BULA_Saarland",0.000312468340288876,0,0,0.02
+"Answers only","20%","AGE_OCT25",0.000281076465486916,0,0,0
+"Answers only","20%","BULA_Schleswig.Holstein",0.000278645454405452,0,0,0
+"Answers only","20%","BULA_Rheinland.Pfalz",0.000239599869136714,0,0,0
+"Answers only","20%","BULA_Bremen",0.000153189613029376,0,0,0
+"Answers only","20%","ORIENT_8",0.000145942609710352,0,0,0
+"Answers only","20%","ORIENT_2",0.000132699700304888,0,0,0
+"Answers only","20%","BULA_Thüringen",0.000131241895029701,0,0,0
+"Answers only","20%","BULA_Hessen",0.000108075715122677,0,0,0
+"Answers only","20%","BULA_Hamburg",9.72927266980613e-05,0,0,0
+"Answers only","20%","BULA_Baden.Württemberg",9.39322531087259e-05,0,0,0
+"Answers only","20%","BULA_Sachsen.Anhalt",9.28570223006124e-05,0,0,0
+"Answers only","20%","BIL_2_X3",9.21921955674881e-05,0,0,0
+"Answers only","20%","OPEN_1_words",9.03686878309632e-05,0,0,0
+"Answers only","20%","ERW_1_1_2_X.98",8.17655002869133e-05,0,0,0
+"Answers only","20%","EVAL_VIG_4",7.34353342565335e-05,0,0,0
+"Answers only","20%","ORIENT_12",6.76453944986906e-05,0,0,0
+"Answers only","20%","GES_X1",6.19839819340657e-05,0,0,0
+"Answers only","20%","OPEN_1_characters",5.37500927476137e-05,0,0,0
+"Answers only","20%","BULA_Niedersachsen",4.6873759381256e-05,0,0,0
+"Answers only","20%","EVAL_VIG_5",4.21251037880359e-05,0,0,0
+"Answers only","20%","BULA_Berlin",3.70423063635627e-05,0,0,0
+"Answers only","20%","ORIENT_10",2.40693888241611e-05,0,0,0
+"Answers only","20%","ERW_1_1_1_X.98",1.82121941703038e-05,0,0,0
+"Answers only","20%","BULA_Brandenburg",1.79143408232914e-05,0,0,0
+"Answers only","20%","BIL_2_X1",7.21654042862754e-06,0,0,0
+"Answers only","20%","EVAL_VIG_1",7.10080549483951e-06,0,0,0
+"Answers only","20%","BULA_Bayern",4.26169526810621e-06,0,0,0
+"Answers only","20%","BULA_Mecklenburg.Vorpommern",2.21659612375374e-06,0,0,0
+"Answers only","20%","BULA_Nordrhein.Westfalen",1.79913789249282e-06,0,0,0
+"Answers only","20%","ORIENT_9",6.19672150877935e-07,0,0,0
+"Answers only","20%","ERW_1_X1",5.28373315051751e-07,0,0,0
+"Answers only","20%","GES_X2",1.68280517446742e-08,0,0,0
+"Answers only","50%","BIL_1_X3",0.444929976415844,1,1,1
+"Answers only","50%","ORIENT_4",0.176147280519008,0,1,1
+"Answers only","50%","BIL_1_X4",0.0612006866897219,0,0.74,0.94
+"Answers only","50%","VER_7",0.0573402347618869,0,0.74,0.9
+"Answers only","50%","VER_4",0.0422252655480484,0,0.36,0.84
+"Answers only","50%","VER_5",0.0333454317159919,0,0.36,0.66
+"Answers only","50%","ERW_1_1_1_X1",0.0330512208655017,0,0.36,0.84
+"Answers only","50%","EVAL_VIG_2",0.0320617435720414,0,0.08,0.98
+"Answers only","50%","EVAL_VIG_3",0.0261540459116427,0,0.08,0.96
+"Answers only","50%","ORIENT_7",0.0249017058551331,0,0.1,0.88
+"Answers only","50%","ORIENT_6",0.0201030275644232,0,0.08,0.54
+"Answers only","50%","EVAL_VIG_6",0.0102468890899619,0,0,0.22
+"Answers only","50%","ORIENT_11",0.00858807682910932,0,0,0
+"Answers only","50%","ERW_1_1_1_X2",0.0075566153495837,0,0.04,0.1
+"Answers only","50%","VER_6",0.00378102274991834,0,0.02,0.02
+"Answers only","50%","ERW_1_1_2_X3",0.00353141909891751,0,0,0.04
+"Answers only","50%","ORIENT_5",0.00332030630362647,0,0.04,0.06
+"Answers only","50%","VER_1",0.00213534369242531,0,0,0.02
+"Answers only","50%","ORIENT_3",0.00165560742895809,0,0,0
+"Answers only","50%","ALTb",0.00116905643972908,0,0,0
+"Answers only","50%","ERW_1_X4",0.00110557928360945,0,0,0
+"Answers only","50%","VER_3",0.000876129902099164,0,0,0
+"Answers only","50%","ORIENT_1",0.000804352553248641,0,0,0
+"Answers only","50%","ALTa",0.000388697413954444,0,0,0
+"Answers only","50%","BULA_Saarland",0.000383197021869681,0,0,0
+"Answers only","50%","VER_2",0.000331615527302924,0,0,0
+"Answers only","50%","BIL_2_X2",0.000318856552299032,0,0,0
+"Answers only","50%","ORIENT_8",0.000285960111897064,0,0,0
+"Answers only","50%","ERW_1_1_2_X.98",0.000237773880005745,0,0,0
+"Answers only","50%","BULA_Hamburg",0.000204749905884082,0,0,0
+"Answers only","50%","BULA_Hessen",0.000176713328207423,0,0,0
+"Answers only","50%","BIL_2_X3",0.000171844033085348,0,0,0
+"Answers only","50%","BULA_Rheinland.Pfalz",0.000167517519136921,0,0,0
+"Answers only","50%","BULA_Schleswig.Holstein",0.000161485243035907,0,0,0
+"Answers only","50%","BULA_Thüringen",0.000153048754513582,0,0,0
+"Answers only","50%","BULA_Sachsen",0.000134445352995421,0,0,0
+"Answers only","50%","ORIENT_2",0.00010440477534312,0,0,0
+"Answers only","50%","AGE_OCT25",9.29227994256799e-05,0,0,0
+"Answers only","50%","BULA_Berlin",7.59413333244582e-05,0,0,0
+"Answers only","50%","BULA_Bremen",7.25132235660498e-05,0,0,0
+"Answers only","50%","ORIENT_12",6.37208265309184e-05,0,0,0
+"Answers only","50%","GES_X2",5.17510372497437e-05,0,0,0
+"Answers only","50%","BULA_Mecklenburg.Vorpommern",4.10937741625456e-05,0,0,0
+"Answers only","50%","EVAL_VIG_5",3.92178100658185e-05,0,0,0
+"Answers only","50%","GES_X1",3.75967337986807e-05,0,0,0
+"Answers only","50%","BULA_Baden.Württemberg",2.81013593069831e-05,0,0,0
+"Answers only","50%","BULA_Brandenburg",1.17922440150923e-05,0,0,0
+"Answers only","50%","EVAL_VIG_4",1.09876181211715e-05,0,0,0
+"Answers only","50%","BULA_Niedersachsen",7.93707851969098e-06,0,0,0
+"Answers only","50%","ERW_1_X1",3.82886751548826e-06,0,0,0
+"Answers only","50%","BULA_Bayern",3.81316581882981e-06,0,0,0
+"Answers only","50%","ORIENT_10",3.72448454250332e-06,0,0,0
+"Answers only","50%","ORIENT_9",2.32173615096469e-06,0,0,0
+"Answers only","50%","OPEN_1_characters",7.23688450778764e-07,0,0,0
+"Answers only","50%","OPEN_1_words",4.5621973032287e-07,0,0,0
+"Answers only","50%","BULA_Sachsen.Anhalt",2.20191598605428e-07,0,0,0
+"Answers only","50%","EVAL_VIG_1",8.24814493812764e-09,0,0,0
+"Attitudes only","10%","ORIENT_6",0.207407157707883,0.4,0.92,0.98
+"Attitudes only","10%","VER_7",0.179603280711391,0.3,0.8,0.98
+"Attitudes only","10%","ORIENT_5",0.0803752723954731,0.14,0.4,0.64
+"Attitudes only","10%","ORIENT_4",0.108040747938569,0.1,0.92,1
+"Attitudes only","10%","VER_6",0.0754708640058729,0.06,0.38,0.48
+"Attitudes only","10%","VER_5",0.0644770631654156,0,0.5,0.86
+"Attitudes only","10%","VER_4",0.0641658099502273,0,0.48,0.84
+"Attitudes only","10%","ORIENT_7",0.0579539198115537,0,0.44,0.94
+"Attitudes only","10%","ORIENT_11",0.0381307687400067,0,0.1,0.96
+"Attitudes only","10%","ORIENT_3",0.0315546081962657,0,0.02,0.84
+"Attitudes only","10%","VER_2",0.0246649400278263,0,0.04,0.54
+"Attitudes only","10%","ORIENT_8",0.0219059444810101,0,0,0.44
+"Attitudes only","10%","VER_3",0.0131714873852292,0,0,0.14
+"Attitudes only","10%","VER_1",0.0119756381823571,0,0,0.22
+"Attitudes only","10%","ORIENT_2",0.0101204917633326,0,0,0.1
+"Attitudes only","10%","ORIENT_1",0.00629080326243862,0,0,0.04
+"Attitudes only","10%","ORIENT_12",0.00234992899444523,0,0,0
+"Attitudes only","10%","ORIENT_10",0.00234127328070269,0,0,0
+"Attitudes only","100%","ORIENT_6",0.232444732675195,0.9,1,1
+"Attitudes only","100%","VER_7",0.140135174428993,0.08,1,1
+"Attitudes only","100%","ORIENT_4",0.145545219827186,0.02,1,1
+"Attitudes only","100%","VER_5",0.0862889921294902,0,0.72,1
+"Attitudes only","100%","ORIENT_7",0.0755498759358104,0,0.86,1
+"Attitudes only","100%","VER_4",0.0632527142559275,0,0.38,1
+"Attitudes only","100%","ORIENT_11",0.0577416127590532,0,0.04,1
+"Attitudes only","100%","ORIENT_3",0.0469689059123648,0,0,1
+"Attitudes only","100%","ORIENT_8",0.0377963144519432,0,0,0.94
+"Attitudes only","100%","ORIENT_5",0.0362954883588655,0,0,0.86
+"Attitudes only","100%","VER_2",0.0246498287926093,0,0,0.2
+"Attitudes only","100%","VER_6",0.0168353638865617,0,0,0
+"Attitudes only","100%","VER_3",0.00917696448415759,0,0,0
+"Attitudes only","100%","ORIENT_2",0.00818874730384941,0,0,0
+"Attitudes only","100%","VER_1",0.00817432645401435,0,0,0
+"Attitudes only","100%","ORIENT_1",0.00635513142552821,0,0,0
+"Attitudes only","100%","ORIENT_10",0.00323171929738393,0,0,0
+"Attitudes only","100%","ORIENT_12",0.00136888762106666,0,0,0
+"Attitudes only","20%","ORIENT_6",0.207578934857756,0.5,0.96,1
+"Attitudes only","20%","VER_7",0.160541525647954,0.26,0.84,1
+"Attitudes only","20%","VER_6",0.0518888385159187,0.1,0.22,0.5
+"Attitudes only","20%","ORIENT_4",0.123044911642482,0.06,1,1
+"Attitudes only","20%","ORIENT_5",0.0628368341918654,0.06,0.38,0.74
+"Attitudes only","20%","VER_4",0.0750935371823597,0.02,0.56,0.88
+"Attitudes only","20%","VER_5",0.0709955769035284,0,0.52,0.96
+"Attitudes only","20%","ORIENT_7",0.0663373022120949,0,0.38,0.98
+"Attitudes only","20%","ORIENT_11",0.0450266188978689,0,0.12,0.96
+"Attitudes only","20%","ORIENT_3",0.0375764152905901,0,0.02,0.88
+"Attitudes only","20%","ORIENT_8",0.0269350218465279,0,0,0.56
+"Attitudes only","20%","VER_2",0.026478102969594,0,0,0.42
+"Attitudes only","20%","VER_3",0.0153735436252187,0,0,0.08
+"Attitudes only","20%","VER_1",0.0109858060045529,0,0,0.02
+"Attitudes only","20%","ORIENT_2",0.00988135820188533,0,0,0.02
+"Attitudes only","20%","ORIENT_1",0.0044287222790525,0,0,0
+"Attitudes only","20%","ORIENT_12",0.00275275966194513,0,0,0
+"Attitudes only","20%","ORIENT_10",0.00224419006880493,0,0,0
+"Attitudes only","50%","ORIENT_6",0.221991652225497,0.76,1,1
+"Attitudes only","50%","VER_7",0.15888483580337,0.24,0.98,1
+"Attitudes only","50%","ORIENT_4",0.132784819624407,0,1,1
+"Attitudes only","50%","VER_5",0.0838087472808363,0,0.68,0.98
+"Attitudes only","50%","ORIENT_7",0.0723533950672047,0,0.68,1
+"Attitudes only","50%","VER_4",0.0624571238624506,0,0.4,0.94
+"Attitudes only","50%","ORIENT_11",0.0521789523674732,0,0.06,1
+"Attitudes only","50%","ORIENT_3",0.0441069788770368,0,0.02,0.98
+"Attitudes only","50%","ORIENT_5",0.0425247293308235,0,0.12,0.76
+"Attitudes only","50%","ORIENT_8",0.0336804125327783,0,0,0.8
+"Attitudes only","50%","VER_6",0.0281156982723943,0,0.06,0.3
+"Attitudes only","50%","VER_2",0.0250908299060305,0,0,0.2
+"Attitudes only","50%","VER_3",0.0132223686362658,0,0,0.04
+"Attitudes only","50%","VER_1",0.0102381799107253,0,0,0
+"Attitudes only","50%","ORIENT_2",0.00845998851983168,0,0,0
+"Attitudes only","50%","ORIENT_1",0.00533770099257916,0,0,0
+"Attitudes only","50%","ORIENT_10",0.00272178874087411,0,0,0
+"Attitudes only","50%","ORIENT_12",0.00204179804942296,0,0,0
+"Without persona response times","10%","duration_STA",0.57531796086479,0.7,1,1
+"Without persona response times","10%","duration_ORIENT_9",0.272584215527523,0.26,1,1
+"Without persona response times","10%","duration_EVAL_VIG_4",0.0950887582258241,0.04,0.52,0.52
+"Without persona response times","10%","duration_EVAL_VIG_2",0.022460970500329,0,0.42,0.46
+"Without persona response times","10%","duration_ORIENT_6",0.0105152334122069,0,0.16,0.2
+"Without persona response times","10%","duration_EVAL_VIG_3",0.00775753328235115,0,0.08,0.1
+"Without persona response times","10%","duration_EVAL_VIG_6",0.0060177878885028,0,0.12,0.16
+"Without persona response times","10%","duration_ORIENT_7",0.00569109353821541,0,0.1,0.14
+"Without persona response times","10%","duration_OPEN_1",0.000993289581206233,0,0.06,0.14
+"Without persona response times","10%","duration_VER_6",0.000454693115820379,0,0.1,0.1
+"Without persona response times","10%","duration_ORIENT_11",0.000395811453761038,0,0.02,0.08
+"Without persona response times","10%","BIL_1_X3",0.00038676324868855,0,0.06,0.24
+"Without persona response times","10%","duration_ERW_1",0.000367278700955249,0,0.08,0.24
+"Without persona response times","10%","duration_VER_1",0.00027732508403343,0,0.06,0.14
+"Without persona response times","10%","VER_7",0.000242246239452335,0,0.04,0.04
+"Without persona response times","10%","duration_BIL_2",0.000217170313280384,0,0.02,0.02
+"Without persona response times","10%","duration_VER_4",0.000213980314619002,0,0.04,0.04
+"Without persona response times","10%","duration_ORIENT_4",0.000173243993859744,0,0.02,0.06
+"Without persona response times","10%","duration_ORIENT_8",0.000162705533768087,0,0.04,0.06
+"Without persona response times","10%","duration_ORIENT_12",0.000131024974963383,0,0.02,0.04
+"Without persona response times","10%","duration_EVAL_VIG_5",0.000107510064530843,0,0,0.06
+"Without persona response times","10%","ORIENT_4",6.86401642261561e-05,0,0,0.04
+"Without persona response times","10%","ORIENT_6",6.40009057140589e-05,0,0.02,0.02
+"Without persona response times","10%","duration_ORIENT_1",6.29060959377082e-05,0,0.02,0.06
+"Without persona response times","10%","duration_SURVEY_START",6.24300138430342e-05,0,0,0.06
+"Without persona response times","10%","duration_EVAL_VIG_1",3.63712461056619e-05,0,0,0.02
+"Without persona response times","10%","duration_VER_3",3.45795517900607e-05,0,0,0.04
+"Without persona response times","10%","duration_VIG_1",2.96666675295983e-05,0,0.02,0.02
+"Without persona response times","10%","duration_ORIENT_2",2.28504816162262e-05,0,0,0.04
+"Without persona response times","10%","duration_VIG_3",1.61192129055674e-05,0,0,0.02
+"Without persona response times","10%","ORIENT_2",1.1852290429424e-05,0,0,0
+"Without persona response times","10%","duration_ERW_1_1_1",1.16630665140632e-05,0,0,0.02
+"Without persona response times","10%","duration_VIG_5",5.76438185736126e-06,0,0,0.02
+"Without persona response times","10%","ORIENT_7",4.9313813730578e-06,0,0,0.02
+"Without persona response times","10%","duration_VIG_4",3.93976920716476e-06,0,0,0
+"Without persona response times","10%","VER_4",3.70820169814873e-06,0,0,0.02
+"Without persona response times","10%","AGE_OCT25",2.05146549491224e-06,0,0,0.02
+"Without persona response times","10%","VER_3",1.43568808108886e-06,0,0,0.02
+"Without persona response times","10%","EVAL_VIG_5",3.17717227465927e-07,0,0,0.02
+"Without persona response times","10%","ALTa",1.51163310992905e-07,0,0,0
+"Without persona response times","10%","VER_1",2.467645712174e-08,0,0,0.02
+"Without persona response times","100%","duration_STA",0.727865490006431,0.94,1,1
+"Without persona response times","100%","duration_ORIENT_9",0.157635438382536,0.04,0.98,0.98
+"Without persona response times","100%","duration_EVAL_VIG_4",0.0756701100834659,0.02,0.78,0.82
+"Without persona response times","100%","duration_EVAL_VIG_2",0.014696182929669,0,0.46,0.68
+"Without persona response times","100%","duration_ORIENT_6",0.0132003364483379,0,0.44,0.74
+"Without persona response times","100%","duration_EVAL_VIG_6",0.00266429779961644,0,0.16,0.16
+"Without persona response times","100%","duration_EVAL_VIG_5",0.00177156790094715,0,0.2,0.26
+"Without persona response times","100%","BIL_1_X3",0.00171430182873654,0,0.16,0.48
+"Without persona response times","100%","duration_ERW_1",0.00106905730571954,0,0.1,0.56
+"Without persona response times","100%","duration_VER_6",0.000702180627655311,0,0.1,0.2
+"Without persona response times","100%","duration_ORIENT_12",0.000471583173284354,0,0.06,0.12
+"Without persona response times","100%","duration_ORIENT_11",0.000447612220726588,0,0.08,0.12
+"Without persona response times","100%","ORIENT_4",0.000429558328247438,0,0.04,0.18
+"Without persona response times","100%","duration_ORIENT_7",0.000413341092857662,0,0.1,0.42
+"Without persona response times","100%","duration_ORIENT_4",0.000220900652898013,0,0.02,0.14
+"Without persona response times","100%","duration_ERW_1_1_1",0.000182437669848101,0,0.02,0.16
+"Without persona response times","100%","VER_5",0.000114116971736652,0,0.02,0.08
+"Without persona response times","100%","VER_4",9.04496555063232e-05,0,0.02,0.12
+"Without persona response times","100%","duration_ORIENT_8",8.50061358401093e-05,0,0,0.08
+"Without persona response times","100%","EVAL_VIG_2",7.29159195572913e-05,0,0.02,0.04
+"Without persona response times","100%","duration_VER_1",4.84255760226128e-05,0,0,0.04
+"Without persona response times","100%","ORIENT_11",4.78814417297118e-05,0,0,0.02
+"Without persona response times","100%","ORIENT_7",4.31078250301244e-05,0,0,0.02
+"Without persona response times","100%","duration_EVAL_VIG_3",4.27038141434412e-05,0,0,0.04
+"Without persona response times","100%","duration_OPEN_1",4.22383411559046e-05,0,0.02,0.06
+"Without persona response times","100%","VER_6",4.18622864728466e-05,0,0,0.02
+"Without persona response times","100%","duration_ORIENT_10",3.89628401292476e-05,0,0,0.18
+"Without persona response times","100%","ERW_1_1_1_X2",3.28565882727901e-05,0,0,0.02
+"Without persona response times","100%","VER_1",2.95635727996085e-05,0,0,0.08
+"Without persona response times","100%","BULA_Mecklenburg.Vorpommern",2.56106402054135e-05,0,0,0.02
+"Without persona response times","100%","ORIENT_12",2.17211568292337e-05,0,0,0.04
+"Without persona response times","100%","ORIENT_1",1.38628407343319e-05,0,0,0.02
+"Without persona response times","100%","duration_VIG_5",1.11479852364951e-05,0,0,0.02
+"Without persona response times","100%","duration_VER_3",7.18804871199212e-06,0,0,0.04
+"Without persona response times","100%","VER_7",6.15827016737389e-06,0,0,0.02
+"Without persona response times","100%","duration_ORIENT_5",5.98961523668606e-06,0,0,0.04
+"Without persona response times","100%","duration_ORIENT_2",4.81946685994913e-06,0,0,0.02
+"Without persona response times","100%","duration_VER_2",3.37746717797017e-06,0,0,0
+"Without persona response times","100%","ORIENT_6",2.91705288158752e-06,0,0,0.02
+"Without persona response times","100%","duration_VER_4",2.91453391791876e-06,0,0,0
+"Without persona response times","100%","duration_SURVEY_START",2.23425180385302e-06,0,0,0.06
+"Without persona response times","100%","duration_ORIENT_3",1.85528943357853e-06,0,0,0.04
+"Without persona response times","100%","duration_VIG_3",1.68770783935452e-06,0,0,0
+"Without persona response times","100%","ORIENT_5",9.69431003122827e-07,0,0,0
+"Without persona response times","100%","duration_ORIENT_1",8.28472050408473e-07,0,0,0.02
+"Without persona response times","100%","duration_BIL_2",6.80598574227145e-07,0,0,0
+"Without persona response times","100%","duration_VIG_8",5.32120263743411e-07,0,0,0
+"Without persona response times","100%","duration_VIG_2",4.83106753179628e-07,0,0,0
+"Without persona response times","100%","duration_VIG_INTRO",4.20822603434896e-07,0,0,0
+"Without persona response times","100%","EVAL_VIG_3",1.13702343266051e-07,0,0,0
+"Without persona response times","20%","duration_STA",0.606168335063028,0.72,0.96,0.96
+"Without persona response times","20%","duration_ORIENT_9",0.227158245644904,0.22,1,1
+"Without persona response times","20%","duration_EVAL_VIG_4",0.123270457912312,0.06,0.66,0.66
+"Without persona response times","20%","duration_EVAL_VIG_2",0.018785957993112,0,0.48,0.56
+"Without persona response times","20%","duration_ORIENT_6",0.00925238876955944,0,0.2,0.3
+"Without persona response times","20%","duration_EVAL_VIG_6",0.00593252385192889,0,0.12,0.18
+"Without persona response times","20%","duration_EVAL_VIG_3",0.00379323706092018,0,0.04,0.08
+"Without persona response times","20%","duration_ORIENT_7",0.000851628231455358,0,0.02,0.08
+"Without persona response times","20%","duration_ORIENT_8",0.000686332569248706,0,0.06,0.06
+"Without persona response times","20%","duration_ORIENT_12",0.000637567644710206,0,0.06,0.08
+"Without persona response times","20%","duration_ERW_1",0.000626012550795621,0,0.12,0.4
+"Without persona response times","20%","duration_BIL_2",0.000511174672891986,0,0.02,0.04
+"Without persona response times","20%","duration_VER_5",0.00040611955796903,0,0.02,0.04
+"Without persona response times","20%","BIL_1_X3",0.000375424706132398,0,0,0.2
+"Without persona response times","20%","duration_ORIENT_11",0.000324782521579312,0,0.02,0.08
+"Without persona response times","20%","duration_VER_1",0.000273526978446143,0,0.02,0.16
+"Without persona response times","20%","duration_VER_6",0.000244081841795023,0,0.04,0.1
+"Without persona response times","20%","duration_ORIENT_4",0.000194423295618534,0,0.04,0.08
+"Without persona response times","20%","duration_EVAL_VIG_5",0.000142442842372761,0,0.04,0.12
+"Without persona response times","20%","duration_OPEN_1",0.000124369168477785,0,0.02,0.06
+"Without persona response times","20%","duration_EVAL_VIG_1",4.95586174077262e-05,0,0,0.02
+"Without persona response times","20%","duration_ORIENT_1",4.90420204377858e-05,0,0.04,0.06
+"Without persona response times","20%","duration_ORIENT_2",3.87663192489689e-05,0,0.02,0.06
+"Without persona response times","20%","ORIENT_7",2.59106578508739e-05,0,0,0.04
+"Without persona response times","20%","ORIENT_11",2.09522658045058e-05,0,0,0.04
+"Without persona response times","20%","duration_ERW_1_1_1",1.6938439616258e-05,0,0,0.04
+"Without persona response times","20%","VER_4",1.15620164272773e-05,0,0,0.02
+"Without persona response times","20%","EVAL_VIG_3",8.82194639270053e-06,0,0,0.02
+"Without persona response times","20%","duration_ORIENT_3",7.4804131532426e-06,0,0,0.02
+"Without persona response times","20%","ORIENT_2",4.03058817343535e-06,0,0,0.02
+"Without persona response times","20%","VER_5",3.83419372858758e-06,0,0,0
+"Without persona response times","20%","ALTb",1.98947575493854e-06,0,0,0
+"Without persona response times","20%","duration_VIG_4",1.02357644778102e-06,0,0,0.02
+"Without persona response times","20%","duration_VER_3",4.47858038241679e-07,0,0,0
+"Without persona response times","20%","duration_VER_4",2.89131857002375e-07,0,0,0
+"Without persona response times","20%","duration_ORIENT_10",1.10858584310999e-07,0,0,0
+"Without persona response times","20%","EVAL_VIG_4",8.0652448974471e-08,0,0,0
+"Without persona response times","20%","duration_VER_7",6.63783113425112e-08,0,0,0
+"Without persona response times","20%","ORIENT_6",5.20928957508737e-08,0,0,0
+"Without persona response times","20%","VER_2",9.62016343492468e-09,0,0,0
+"Without persona response times","50%","duration_STA",0.691459834927264,0.92,0.98,1
+"Without persona response times","50%","duration_ORIENT_9",0.185449357184675,0.08,1,1
+"Without persona response times","50%","duration_EVAL_VIG_4",0.074892718747151,0,0.78,0.78
+"Without persona response times","50%","duration_EVAL_VIG_2",0.0305812281951431,0,0.52,0.6
+"Without persona response times","50%","duration_ORIENT_6",0.00943508505493314,0,0.32,0.48
+"Without persona response times","50%","duration_EVAL_VIG_6",0.00139501813139481,0,0.02,0.22
+"Without persona response times","50%","duration_ERW_1",0.00108723976102989,0,0.18,0.56
+"Without persona response times","50%","BIL_1_X3",0.00106545337966842,0,0.1,0.28
+"Without persona response times","50%","duration_ORIENT_7",0.000970548023409374,0,0.08,0.2
+"Without persona response times","50%","duration_ORIENT_11",0.000484115362232804,0,0.06,0.14
+"Without persona response times","50%","duration_EVAL_VIG_3",0.000390867128474147,0,0.04,0.06
+"Without persona response times","50%","duration_ORIENT_12",0.000316781472694517,0,0.04,0.06
+"Without persona response times","50%","duration_VER_6",0.000301596884985233,0,0,0.18
+"Without persona response times","50%","duration_ORIENT_8",0.000295512098244241,0,0.04,0.04
+"Without persona response times","50%","duration_EVAL_VIG_5",0.000291295809542848,0,0.06,0.1
+"Without persona response times","50%","ORIENT_4",0.000224694143018618,0,0.02,0.16
+"Without persona response times","50%","duration_VER_4",0.000169445407902666,0,0.02,0.04
+"Without persona response times","50%","duration_ORIENT_1",0.000150211522407633,0,0.02,0.06
+"Without persona response times","50%","duration_ERW_1_1_1",0.000129562363870531,0,0.02,0.1
+"Without persona response times","50%","ORIENT_1",9.11927480143787e-05,0,0,0.1
+"Without persona response times","50%","ORIENT_7",8.86014616017938e-05,0,0.02,0.04
+"Without persona response times","50%","ERW_1_1_1_X1",8.80491018723912e-05,0,0,0.02
+"Without persona response times","50%","VER_4",7.77355378833425e-05,0,0,0.04
+"Without persona response times","50%","VER_6",7.49368176895962e-05,0,0.02,0.04
+"Without persona response times","50%","duration_ORIENT_4",6.53612210376475e-05,0,0,0.04
+"Without persona response times","50%","BULA_Mecklenburg.Vorpommern",6.35989370086604e-05,0,0,0.02
+"Without persona response times","50%","duration_VIG_5",4.95227777367001e-05,0,0,0.02
+"Without persona response times","50%","ORIENT_11",4.87950784671457e-05,0,0.02,0.04
+"Without persona response times","50%","duration_VIG_4",3.87576045580132e-05,0,0,0.02
+"Without persona response times","50%","ORIENT_12",3.29668289874181e-05,0,0,0.02
+"Without persona response times","50%","VER_5",3.23312369072153e-05,0,0,0.06
+"Without persona response times","50%","duration_BIL_2",3.08182825717081e-05,0,0,0.04
+"Without persona response times","50%","ALTb",2.76713996967417e-05,0,0.02,0.06
+"Without persona response times","50%","duration_VER_5",2.19441412766224e-05,0,0,0.02
+"Without persona response times","50%","duration_VER_1",1.9309814888902e-05,0,0.02,0.04
+"Without persona response times","50%","ALTa",1.28824204319179e-05,0,0,0.02
+"Without persona response times","50%","VER_7",1.12450611092351e-05,0,0,0.02
+"Without persona response times","50%","EVAL_VIG_4",1.02214798244347e-05,0,0.02,0.02
+"Without persona response times","50%","duration_VIG_2",4.30462375147702e-06,0,0,0.02
+"Without persona response times","50%","duration_VER_2",4.25786269942334e-06,0,0,0.02
+"Without persona response times","50%","BULA_Hamburg",4.23573992983937e-06,0,0,0.02
+"Without persona response times","50%","duration_ORIENT_3",3.79804351118484e-06,0,0,0.08
+"Without persona response times","50%","duration_ORIENT_10",3.77181301977166e-06,0,0,0
+"Without persona response times","50%","VER_2",6.71310208225114e-07,0,0,0.02
+"Without persona response times","50%","duration_ORIENT_5",6.37608388707093e-07,0,0,0
+"Without persona response times","50%","ORIENT_2",5.77084433904504e-07,0,0,0.02
+"Without persona response times","50%","duration_VER_3",5.23471787177478e-07,0,0,0
+"Without persona response times","50%","ORIENT_6",3.27737396851066e-07,0,0,0
+"Without persona response times","50%","duration_VIG_INTRO",2.65630436432555e-07,0,0,0
+"Without persona response times","50%","duration_ORIENT_2",1.21524830432188e-07,0,0,0
