@@ -1,0 +1,627 @@
+run_number,start_time,end_time,gender,age,age_group,region,bundesland,schooling_category,german_citizenship,employment_changed_last_year,record_linkage_consent,subjective_uniform_mix,quota_probability,pages_completed,status,error_message
+1,2026-12-07 10:37:38,2026-12-07 10:51:20,female,18,18-28,West,Hessen,university_entrance,True,False,True,0.11454273084609326,0.07395,46,finished,
+2,2026-12-07 10:51:20,2026-12-07 10:57:06,female,20,18-28,West,Niedersachsen,university_entrance,False,False,False,0.14493297611559847,0.07395,22,error,An answer action failed; stopped before advancing.
+3,2026-12-07 10:57:06,2026-12-07 11:18:29,female,55,49-58,West,Schleswig-Holstein,university_entrance,True,False,True,0.1883439198046215,0.09015,46,finished,
+4,2026-12-07 11:18:29,2026-12-07 11:29:10,male,32,29-38,West,Rheinland-Pfalz,university_entrance,True,False,False,0.17279550758305262,0.101,47,finished,
+5,2026-12-07 11:29:10,2026-12-07 11:42:29,female,33,29-38,West,Saarland,university_entrance,True,False,True,0.18514316135053838,0.08615,46,finished,
+6,2026-12-07 11:42:29,2026-12-07 11:58:49,male,33,29-38,East,Sachsen-Anhalt,university_entrance,True,False,True,0.1300638420915747,0.02165,46,finished,
+7,2026-12-07 11:58:49,2026-12-07 12:21:21,male,40,39-48,West,Hamburg,intermediate_secondary,True,False,True,0.18632710664182783,0.08905,46,finished,
+8,2026-12-07 12:21:21,2026-12-07 12:35:40,male,36,29-38,West,Rheinland-Pfalz,university_entrance,True,True,True,0.23533652333189536,0.101,46,finished,
+9,2026-12-07 12:35:41,2026-12-07 12:50:37,male,62,59-64,West,Niedersachsen,university_entrance,True,False,True,0.1418983312229683,0.05705,46,finished,
+10,2026-12-07 12:50:37,2026-12-07 13:25:44,male,60,59-64,East,Mecklenburg-Vorpommern,university_entrance,True,True,False,0.20891873154080404,0.01435,45,error,An answer action failed; stopped before advancing.
+1,2026-12-07 13:58:33,2026-12-07 14:02:25,female,52,49-58,East,Berlin,lower_secondary,True,no_filter,5,2015,0,True,False,0.19319867651002498,0.02005,7,interrupted,Run interrupted by the user.
+1,2026-12-07 14:02:28,2026-12-07 14:05:13,male,54,49-58,West,Saarland,university_entrance,False,no_filter,8,2022,0,True,True,0.17718752790693337,0.09065,2,interrupted,Run interrupted by the user.
+1,2026-12-07 14:05:16,2026-12-07 14:15:58,male,42,39-48,West,Nordrhein-Westfalen,university_entrance,True,no_filter,10,2021,0,False,False,0.2381292644927619,0.08905,47,finished,
+2,2026-12-07 14:15:58,2026-12-07 14:31:58,male,25,18-28,West,Niedersachsen,no_qualification,True,both_filters,8,2025,2,True,False,0.12157084250836239,0.0838,50,finished,
+3,2026-12-07 14:31:59,2026-12-07 14:44:53,female,61,59-64,East,Brandenburg,no_qualification,True,no_filter,5,2014,0,True,False,0.1202982966877303,0.01475,46,finished,
+4,2026-12-07 14:44:53,2026-12-07 14:57:02,male,64,59-64,West,Niedersachsen,intermediate_secondary,True,no_filter,11,1997,0,False,True,0.22508493194575402,0.05705,47,finished,
+5,2026-12-07 14:57:02,2026-12-07 15:06:51,female,47,39-48,West,Hessen,no_qualification,True,no_filter,12,2007,0,True,False,0.12899458943043052,0.084,46,finished,
+6,2026-12-07 15:06:51,2026-12-07 15:08:41,female,31,29-38,East,Sachsen,university_entrance,False,no_filter,4,2021,0,True,False,0.16119065622429696,0.01995,7,error,"Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x00000001045e1744 chromedriver + 3086148
+1   chromedriver                        0x000000010493adf8 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 145188
+2   chromedriver                        0x0000000104968dd4 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 333568
+3   chromedriver                        0x000000010430c77c chromedriver + 116604
+4   chromedriver                        0x0000000104988094 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 461248
+5   chromedriver                        0x0000000104987ab8 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 459748
+6   chromedriver                        0x000000010491b96c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 17048
+7   chromedriver                        0x000000010491be70 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 18332
+8   chromedriver                        0x000000010491c318 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 19524
+9   chromedriver                        0x00000001045b08c8 chromedriver + 2885832
+10  chromedriver                        0x00000001045b3b90 chromedriver + 2898832
+11  chromedriver                        0x000000010459a0c4 chromedriver + 2793668
+12  chromedriver                        0x00000001045b4458 chromedriver + 2901080
+13  chromedriver                        0x000000010458dca8 chromedriver + 2743464
+14  chromedriver                        0x000000010491b564 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 16016
+15  chromedriver                        0x0000000104308dac chromedriver + 101804
+16  dyld                                0x000000018b7e44e0 start + 6988
+"
+7,2026-12-07 15:08:42,2026-12-07 15:15:37,male,61,59-64,West,Rheinland-Pfalz,no_qualification,True,no_filter,8,2017,0,True,True,0.23710720388098924,0.05705,1,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+8,2026-12-07 15:15:38,2026-12-07 15:15:38,female,43,39-48,East,Sachsen-Anhalt,university_entrance,True,no_filter,11,2016,0,True,False,0.23132819198827576,0.02195,0,error,"Message: unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=158.0.8127.108)
+Stacktrace:
+0   chromedriver                        0x0000000100e65744 chromedriver + 3086148
+1   chromedriver                        0x00000001011bef50 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 145532
+2   chromedriver                        0x00000001011bd03c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 137576
+3   chromedriver                        0x00000001011b3e44 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 100208
+4   chromedriver                        0x00000001011b5014 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 104768
+5   chromedriver                        0x00000001011b4184 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 101040
+6   chromedriver                        0x00000001011b3cf8 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 99876
+7   chromedriver                        0x00000001011b3a90 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 99260
+8   chromedriver                        0x00000001011b23d4 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 93440
+9   chromedriver                        0x00000001011b2764 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 94352
+10  chromedriver                        0x00000001011c1b34 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 156768
+11  chromedriver                        0x00000001012280f4 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 576032
+12  chromedriver                        0x00000001011a437c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+13  chromedriver                        0x0000000101227b34 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 574560
+14  chromedriver                        0x00000001011a437c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+15  chromedriver                        0x00000001011ed798 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 336068
+16  chromedriver                        0x0000000100e348c8 chromedriver + 2885832
+17  chromedriver                        0x0000000100e37b90 chromedriver + 2898832
+18  chromedriver                        0x0000000100e1e0c4 chromedriver + 2793668
+19  chromedriver                        0x0000000100e38458 chromedriver + 2901080
+20  chromedriver                        0x0000000100e11ca8 chromedriver + 2743464
+21  chromedriver                        0x0000000100e53e34 chromedriver + 3014196
+22  chromedriver                        0x0000000100e53f94 chromedriver + 3014548
+23  chromedriver                        0x0000000100e653f4 chromedriver + 3085300
+24  libsystem_pthread.dylib             0x000000018bbafc54 _pthread_start + 132
+25  libsystem_pthread.dylib             0x000000018bbaac18 thread_start + 4
+"
+9,2026-12-07 15:15:38,2026-12-07 15:15:39,male,18,18-28,West,Saarland,university_entrance,True,no_filter,4,2024,0,True,True,0.14416828088344563,0.0838,0,error,"Message: unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=158.0.8127.108)
+Stacktrace:
+0   chromedriver                        0x0000000102cbd744 chromedriver + 3086148
+1   chromedriver                        0x0000000103016f50 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 145532
+2   chromedriver                        0x000000010301503c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 137576
+3   chromedriver                        0x000000010300be44 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 100208
+4   chromedriver                        0x000000010300d014 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 104768
+5   chromedriver                        0x000000010300c184 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 101040
+6   chromedriver                        0x000000010300bcf8 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 99876
+7   chromedriver                        0x000000010300ba90 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 99260
+8   chromedriver                        0x000000010300a3d4 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 93440
+9   chromedriver                        0x000000010300a764 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 94352
+10  chromedriver                        0x0000000103019b34 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 156768
+11  chromedriver                        0x00000001030800f4 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 576032
+12  chromedriver                        0x0000000102ffc37c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+13  chromedriver                        0x000000010307fb34 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 574560
+14  chromedriver                        0x0000000102ffc37c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+15  chromedriver                        0x0000000103045798 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 336068
+16  chromedriver                        0x0000000102c8c8c8 chromedriver + 2885832
+17  chromedriver                        0x0000000102c8fb90 chromedriver + 2898832
+18  chromedriver                        0x0000000102c760c4 chromedriver + 2793668
+19  chromedriver                        0x0000000102c90458 chromedriver + 2901080
+20  chromedriver                        0x0000000102c69ca8 chromedriver + 2743464
+21  chromedriver                        0x0000000102cabe34 chromedriver + 3014196
+22  chromedriver                        0x0000000102cabf94 chromedriver + 3014548
+23  chromedriver                        0x0000000102cbd3f4 chromedriver + 3085300
+24  libsystem_pthread.dylib             0x000000018bbafc54 _pthread_start + 132
+25  libsystem_pthread.dylib             0x000000018bbaac18 thread_start + 4
+"
+10,2026-12-07 15:15:39,2026-12-07 15:15:39,male,25,18-28,West,Niedersachsen,intermediate_secondary,True,no_filter,9,2023,0,True,False,0.1752675700365362,0.0838,0,error,"Message: unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=158.0.8127.108)
+Stacktrace:
+0   chromedriver                        0x0000000101181744 chromedriver + 3086148
+1   chromedriver                        0x00000001014daf50 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 145532
+2   chromedriver                        0x00000001014d903c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 137576
+3   chromedriver                        0x00000001014cfe44 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 100208
+4   chromedriver                        0x00000001014d1014 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 104768
+5   chromedriver                        0x00000001014d0184 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 101040
+6   chromedriver                        0x00000001014cfcf8 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 99876
+7   chromedriver                        0x00000001014cfa90 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 99260
+8   chromedriver                        0x00000001014ce3d4 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 93440
+9   chromedriver                        0x00000001014ce764 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 94352
+10  chromedriver                        0x00000001014ddb34 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 156768
+11  chromedriver                        0x00000001015440f4 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 576032
+12  chromedriver                        0x00000001014c037c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+13  chromedriver                        0x0000000101543b34 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 574560
+14  chromedriver                        0x00000001014c037c __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 36008
+15  chromedriver                        0x0000000101509798 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 336068
+16  chromedriver                        0x00000001011508c8 chromedriver + 2885832
+17  chromedriver                        0x0000000101153b90 chromedriver + 2898832
+18  chromedriver                        0x000000010113a0c4 chromedriver + 2793668
+19  chromedriver                        0x0000000101154458 chromedriver + 2901080
+20  chromedriver                        0x000000010112dca8 chromedriver + 2743464
+21  chromedriver                        0x000000010116fe34 chromedriver + 3014196
+22  chromedriver                        0x000000010116ff94 chromedriver + 3014548
+23  chromedriver                        0x00000001011813f4 chromedriver + 3085300
+24  libsystem_pthread.dylib             0x000000018bbafc54 _pthread_start + 132
+25  libsystem_pthread.dylib             0x000000018bbaac18 thread_start + 4
+"
+1,2026-12-07 15:34:54,2026-12-07 15:45:00,male,24,18-28,West,Schleswig-Holstein,university_entrance,0.1513347869835871,0.0838,46,finished,
+2,2026-12-07 15:45:01,2026-12-07 15:54:51,male,64,59-64,West,Bayern,university_entrance,0.22664727381672156,0.05705,46,finished,
+3,2026-12-07 15:54:51,2026-12-07 16:04:19,female,55,49-58,West,Bremen,intermediate_secondary,0.2447001445705189,0.09015,46,finished,
+4,2026-12-07 16:04:19,2026-12-07 16:16:44,female,36,29-38,West,Schleswig-Holstein,university_entrance,0.20787208860209805,0.08615,46,finished,
+1,2026-12-07 16:22:11,2026-12-07 16:33:42,male,51,49-58,West,Bayern,university_entrance,0.12447897079056015,0.09065,46,finished,
+2,2026-12-07 16:33:42,2026-12-07 16:42:35,male,20,18-28,East,Berlin,university_entrance,0.18295987307391182,0.0166,46,finished,
+3,2026-12-07 16:42:36,2026-12-07 16:54:01,male,51,49-58,West,Hessen,university_entrance,0.16495499342934686,0.09065,46,finished,
+4,2026-12-07 16:54:01,2026-12-07 18:20:14,male,60,59-64,West,Rheinland-Pfalz,university_entrance,0.12815618037711096,0.05705,37,error,An answer action failed; stopped before advancing.
+1,2026-12-08 10:03:55,2026-12-08 10:10:09,male,63,59-64,West,Baden-Württemberg,university_entrance,0.22177297300771467,0.05705,23,interrupted,Run interrupted by the user.
+1,2026-12-08 10:02:41,2026-12-08 10:10:10,female,39,39-48,West,Bremen,intermediate_secondary,0.18810800909953207,0.084,30,interrupted,Run interrupted by the user.
+1,2026-12-08 10:10:20,2026-12-08 10:23:18,male,61,59-64,West,Baden-Württemberg,intermediate_secondary,0.11844854420791852,0.05705,46,finished,
+1,2026-12-08 10:10:15,2026-12-08 10:24:12,female,52,49-58,West,Rheinland-Pfalz,no_qualification,0.13955872259298693,0.09015,46,finished,
+2,2026-12-08 10:23:18,2026-12-08 10:37:01,female,31,29-38,West,Hamburg,university_entrance,0.14824811118491074,0.08615,46,finished,
+2,2026-12-08 10:24:12,2026-12-08 10:39:01,female,24,18-28,East,Brandenburg,university_entrance,0.2151046825765083,0.01475,46,finished,
+3,2026-12-08 10:37:02,2026-12-08 10:50:00,male,37,29-38,West,Saarland,lower_secondary,0.1587480953510339,0.101,46,finished,
+3,2026-12-08 10:39:01,2026-12-08 10:52:53,male,45,39-48,West,Saarland,lower_secondary,0.20088156677114194,0.08905,46,finished,
+4,2026-12-08 10:50:00,2026-12-08 11:04:44,male,64,59-64,West,Hamburg,lower_secondary,0.14317621758071775,0.05705,46,finished,
+4,2026-12-08 10:52:54,2026-12-08 11:06:49,female,50,49-58,West,Saarland,university_entrance,0.15003596796398183,0.09015,46,finished,
+5,2026-12-08 11:04:45,2026-12-08 11:22:22,male,33,29-38,West,Niedersachsen,university_entrance,0.10073438438413589,0.101,46,finished,
+5,2026-12-08 11:06:50,2026-12-08 11:23:24,male,52,49-58,East,Berlin,no_qualification,0.1360851523317545,0.02055,46,finished,
+1,2026-12-08 11:30:04,2026-12-08 11:47:17,male,34,29-38,West,Nordrhein-Westfalen,university_entrance,0.21118686742163248,0.101,46,finished,
+1,2026-12-08 11:30:10,2026-12-08 11:47:58,male,31,29-38,West,Bayern,university_entrance,0.20985463829340634,0.101,46,finished,
+2,2026-12-08 11:47:17,2026-12-08 12:00:13,female,40,39-48,West,Baden-Württemberg,university_entrance,0.1864381907152325,0.084,46,finished,
+2,2026-12-08 11:47:58,2026-12-08 12:05:00,female,57,49-58,West,Baden-Württemberg,university_entrance,0.15067886493524227,0.09015,46,finished,
+3,2026-12-08 12:00:14,2026-12-08 12:16:23,female,19,18-28,West,Nordrhein-Westfalen,university_entrance,0.2465322352784326,0.07395,46,finished,
+3,2026-12-08 12:05:00,2026-12-08 12:21:57,male,47,39-48,West,Bayern,intermediate_secondary,0.14107140445891467,0.08905,46,finished,
+4,2026-12-08 12:16:24,2026-12-08 12:34:23,female,45,39-48,West,Niedersachsen,university_entrance,0.2015634805846295,0.084,46,finished,
+4,2026-12-08 12:21:58,2026-12-08 12:40:11,male,38,29-38,West,Saarland,university_entrance,0.24786641688958436,0.101,46,finished,
+5,2026-12-08 12:34:24,2026-12-08 12:51:52,female,27,18-28,West,Bayern,lower_secondary,0.22221915283202234,0.07395,46,finished,
+5,2026-12-08 12:40:12,2026-12-08 12:55:37,male,54,49-58,West,Rheinland-Pfalz,university_entrance,0.19033633691271934,0.09065,46,finished,
+1,2026-12-08 13:30:27,2026-12-08 13:41:11,female,52,49-58,West,Niedersachsen,intermediate_secondary,0.2462988271890795,0.09015,46,finished,
+1,2026-12-08 13:30:20,2026-12-08 13:45:33,male,63,59-64,West,Hessen,lower_secondary,0.13793548290005428,0.05705,46,finished,
+2,2026-12-08 13:41:11,2026-12-08 13:55:33,male,43,39-48,West,Niedersachsen,intermediate_secondary,0.1614481365203943,0.08905,46,finished,
+2,2026-12-08 13:45:33,2026-12-08 14:00:07,male,49,49-58,West,Nordrhein-Westfalen,lower_secondary,0.204499100270095,0.09065,46,finished,
+3,2026-12-08 13:55:33,2026-12-08 14:10:05,female,61,59-64,West,Hamburg,intermediate_secondary,0.1128921397099927,0.0561,46,finished,
+3,2026-12-08 14:00:07,2026-12-08 14:16:01,male,20,18-28,West,Hamburg,lower_secondary,0.20930127479389726,0.0838,46,finished,
+4,2026-12-08 14:10:05,2026-12-08 14:24:00,female,41,39-48,West,Niedersachsen,university_entrance,0.163829758873405,0.084,46,finished,
+4,2026-12-08 14:16:01,2026-12-08 14:33:29,female,46,39-48,West,Rheinland-Pfalz,intermediate_secondary,0.1593193026933235,0.084,46,finished,
+5,2026-12-08 14:24:01,2026-12-08 14:38:05,male,44,39-48,West,Bayern,university_entrance,0.1560746705998844,0.08905,46,finished,
+5,2026-12-08 14:33:29,2026-12-08 14:46:04,female,27,18-28,West,Schleswig-Holstein,intermediate_secondary,0.21089588132709375,0.07395,46,finished,
+1,2026-12-08 15:15:43,2026-12-08 15:28:17,male,23,18-28,West,Saarland,university_entrance,0.13640572139250107,0.0838,46,finished,
+1,2026-12-08 15:15:38,2026-12-08 15:30:16,female,59,59-64,West,Saarland,university_entrance,0.21495463508152635,0.0561,46,finished,
+2,2026-12-08 15:28:17,2026-12-08 15:42:03,female,60,59-64,West,Baden-Württemberg,lower_secondary,0.22133993853540507,0.0561,46,finished,
+2,2026-12-08 15:30:16,2026-12-08 15:46:06,female,62,59-64,West,Bayern,lower_secondary,0.17252141475140143,0.0561,46,finished,
+3,2026-12-08 15:42:03,2026-12-08 15:55:52,female,30,29-38,West,Nordrhein-Westfalen,university_entrance,0.2345778879372841,0.08615,46,finished,
+3,2026-12-08 15:46:06,2026-12-08 16:01:29,female,55,49-58,East,Mecklenburg-Vorpommern,intermediate_secondary,0.16965212156305554,0.02005,46,finished,
+4,2026-12-08 15:55:52,2026-12-08 16:10:29,male,40,39-48,East,Mecklenburg-Vorpommern,university_entrance,0.24561534813988856,0.0235,46,finished,
+4,2026-12-08 16:01:29,2026-12-08 16:18:24,male,61,59-64,West,Niedersachsen,intermediate_secondary,0.12707663294894211,0.05705,46,finished,
+5,2026-12-08 16:10:29,2026-12-08 16:24:59,female,52,49-58,West,Schleswig-Holstein,university_entrance,0.12146484149816515,0.09015,46,finished,
+5,2026-12-08 16:18:24,2026-12-08 16:31:20,female,63,59-64,West,Hamburg,university_entrance,0.22308726905797455,0.0561,46,finished,
+1,2026-12-09 10:20:22,2026-12-09 10:31:48,male,45,39-48,West,Hessen,university_entrance,0.2243367709124845,0.08905,46,finished,
+1,2026-12-09 10:20:20,2026-12-09 10:34:01,female,58,49-58,West,Hamburg,university_entrance,0.20269717331849685,0.09015,46,finished,
+2,2026-12-09 10:31:48,2026-12-09 10:44:37,male,49,49-58,West,Baden-Württemberg,lower_secondary,0.20450745718201147,0.09065,46,finished,
+2,2026-12-09 10:34:01,2026-12-09 10:48:58,male,28,18-28,West,Schleswig-Holstein,intermediate_secondary,0.23586377114064827,0.0838,46,finished,
+3,2026-12-09 10:44:38,2026-12-09 10:59:38,female,26,18-28,West,Bayern,intermediate_secondary,0.14797032367125884,0.07395,46,finished,
+3,2026-12-09 10:48:58,2026-12-09 11:04:29,female,47,39-48,West,Schleswig-Holstein,university_entrance,0.10291333095829729,0.084,46,finished,
+4,2026-12-09 10:59:38,2026-12-09 11:15:24,male,30,29-38,East,Sachsen-Anhalt,lower_secondary,0.13985220360630005,0.02165,46,finished,
+4,2026-12-09 11:04:29,2026-12-09 11:18:21,female,43,39-48,West,Bremen,no_qualification,0.24260248977904045,0.084,46,finished,
+5,2026-12-09 11:15:24,2026-12-09 11:30:02,male,51,49-58,West,Bayern,intermediate_secondary,0.11535111494721222,0.09065,46,finished,
+5,2026-12-09 11:18:21,2026-12-09 11:33:09,female,37,29-38,East,Mecklenburg-Vorpommern,intermediate_secondary,0.17479842691227354,0.01995,46,finished,
+1,2026-12-09 11:49:08,2026-12-09 12:02:59,female,55,49-58,West,Schleswig-Holstein,lower_secondary,0.22666772946038793,0.09015,46,finished,
+1,2026-12-09 11:49:00,2026-12-09 12:03:39,male,51,49-58,East,Mecklenburg-Vorpommern,university_entrance,0.22149159865630053,0.02055,46,finished,
+2,2026-12-09 12:03:39,2026-12-09 12:17:47,female,55,49-58,West,Rheinland-Pfalz,university_entrance,0.18965424833073857,0.09015,46,finished,
+2,2026-12-09 12:02:59,2026-12-09 12:19:47,female,59,59-64,West,Bayern,university_entrance,0.190253182290034,0.0561,46,finished,
+3,2026-12-09 12:17:48,2026-12-09 12:33:10,male,33,29-38,West,Hessen,no_qualification,0.10311398983280155,0.101,46,finished,
+3,2026-12-09 12:19:47,2026-12-09 12:34:48,female,41,39-48,West,Niedersachsen,lower_secondary,0.15134037712966605,0.084,46,finished,
+4,2026-12-09 12:33:10,2026-12-09 12:47:24,male,33,29-38,West,Nordrhein-Westfalen,intermediate_secondary,0.19130346717813812,0.101,46,finished,
+4,2026-12-09 12:34:48,2026-12-09 12:50:21,male,22,18-28,East,Berlin,university_entrance,0.19113311193125632,0.0166,46,finished,
+5,2026-12-09 12:47:25,2026-12-09 13:03:32,male,58,49-58,West,Baden-Württemberg,university_entrance,0.16964422764961465,0.09065,46,finished,
+5,2026-12-09 12:50:21,2026-12-09 13:12:07,male,29,29-38,East,Thüringen,university_entrance,0.18785786329534637,0.02165,46,finished,
+6,2026-12-09 13:03:32,2026-12-09 13:23:10,female,22,18-28,West,Saarland,university_entrance,0.12313296229654379,0.07395,46,finished,
+6,2026-12-09 13:12:07,2026-12-09 13:29:32,female,52,49-58,West,Rheinland-Pfalz,intermediate_secondary,0.19931252298506785,0.09015,46,finished,
+7,2026-12-09 13:23:10,2026-12-09 13:41:32,male,64,59-64,East,Sachsen-Anhalt,university_entrance,0.19859582982556018,0.01435,46,finished,
+7,2026-12-09 13:29:32,2026-12-09 13:48:46,female,43,39-48,East,Sachsen,university_entrance,0.18782146225555776,0.02195,46,finished,
+8,2026-12-09 13:41:32,2026-12-09 13:59:14,female,47,39-48,West,Hamburg,lower_secondary,0.21995718019948135,0.084,46,finished,
+8,2026-12-09 13:48:46,2026-12-09 14:06:51,female,28,18-28,West,Bremen,intermediate_secondary,0.1021707210429285,0.07395,46,finished,
+9,2026-12-09 13:59:14,2026-12-09 14:16:17,female,54,49-58,West,Rheinland-Pfalz,lower_secondary,0.21999956442161547,0.09015,46,finished,
+9,2026-12-09 14:06:51,2026-12-09 14:23:48,female,52,49-58,West,Schleswig-Holstein,no_qualification,0.10525830524428074,0.09015,46,finished,
+10,2026-12-09 14:16:17,2026-12-09 14:33:16,male,58,49-58,West,Rheinland-Pfalz,university_entrance,0.23278824802419304,0.09065,46,finished,
+10,2026-12-09 14:23:48,2026-12-09 14:38:10,female,23,18-28,West,Schleswig-Holstein,lower_secondary,0.23450243224423276,0.07395,46,finished,
+1,2026-12-10 09:29:09,2026-12-10 09:41:51,male,38,29-38,West,Schleswig-Holstein,university_entrance,0.1345395697948737,0.101,46,finished,
+1,2026-12-10 09:29:14,2026-12-10 09:42:26,male,19,18-28,West,Baden-Württemberg,university_entrance,0.16488509936455337,0.0838,46,finished,
+2,2026-12-10 09:41:51,2026-12-10 09:57:13,female,41,39-48,West,Nordrhein-Westfalen,intermediate_secondary,0.16181090806738999,0.084,46,finished,
+2,2026-12-10 09:42:26,2026-12-10 09:57:26,female,32,29-38,West,Nordrhein-Westfalen,intermediate_secondary,0.10846613768667926,0.08615,46,finished,
+3,2026-12-10 09:57:26,2026-12-10 10:11:45,male,59,59-64,West,Hessen,university_entrance,0.17862661895036702,0.05705,46,finished,
+3,2026-12-10 09:57:13,2026-12-10 10:12:20,male,53,49-58,West,Niedersachsen,university_entrance,0.1998313917857491,0.09065,46,finished,
+4,2026-12-10 10:11:45,2026-12-10 10:27:12,female,63,59-64,East,Berlin,intermediate_secondary,0.1755303099918588,0.01475,46,finished,
+4,2026-12-10 10:12:21,2026-12-10 10:28:34,female,59,59-64,West,Rheinland-Pfalz,intermediate_secondary,0.11913930300614903,0.0561,46,finished,
+5,2026-12-10 10:27:12,2026-12-10 10:42:09,female,22,18-28,East,Sachsen-Anhalt,university_entrance,0.22513459369385688,0.01475,46,finished,
+5,2026-12-10 10:28:34,2026-12-10 10:43:53,male,60,59-64,East,Thüringen,university_entrance,0.10600383539626781,0.01435,46,finished,
+6,2026-12-10 10:42:09,2026-12-10 10:55:00,female,49,49-58,West,Nordrhein-Westfalen,university_entrance,0.10230939935362207,0.09015,46,finished,
+6,2026-12-10 10:43:53,2026-12-10 10:59:19,male,25,18-28,West,Schleswig-Holstein,intermediate_secondary,0.11588745535486868,0.0838,46,finished,
+7,2026-12-10 10:55:00,2026-12-10 11:09:28,female,25,18-28,West,Bremen,intermediate_secondary,0.21360908979996512,0.07395,46,finished,
+7,2026-12-10 10:59:19,2026-12-10 11:14:39,female,44,39-48,West,Rheinland-Pfalz,intermediate_secondary,0.12686482967247714,0.084,46,finished,
+8,2026-12-10 11:09:28,2026-12-10 11:24:28,male,59,59-64,West,Bayern,intermediate_secondary,0.20409448871895725,0.05705,46,finished,
+8,2026-12-10 11:14:39,2026-12-10 11:30:30,male,27,18-28,West,Bayern,intermediate_secondary,0.19069661088283113,0.0838,46,finished,
+9,2026-12-10 11:24:28,2026-12-10 11:39:41,male,45,39-48,West,Nordrhein-Westfalen,university_entrance,0.11485689152797234,0.08905,46,finished,
+9,2026-12-10 11:30:30,2026-12-10 11:46:13,female,53,49-58,West,Schleswig-Holstein,intermediate_secondary,0.1995726492153259,0.09015,46,finished,
+10,2026-12-10 11:39:41,2026-12-10 11:54:11,male,30,29-38,West,Saarland,intermediate_secondary,0.1811930993598258,0.101,46,finished,
+10,2026-12-10 11:46:13,2026-12-10 11:59:38,male,25,18-28,West,Niedersachsen,university_entrance,0.17579337622866764,0.0838,46,finished,
+1,2026-12-10 13:10:12,2026-12-10 13:21:28,male,59,59-64,West,Rheinland-Pfalz,lower_secondary,0.12293813315968648,0.05705,46,finished,
+1,2026-12-10 13:10:17,2026-12-10 13:25:44,male,44,39-48,East,Sachsen,university_entrance,0.20491024642451955,0.0235,46,finished,
+2,2026-12-10 13:21:28,2026-12-10 13:38:24,female,33,29-38,West,Hessen,lower_secondary,0.21982427326895548,0.08615,46,finished,
+2,2026-12-10 13:25:44,2026-12-10 13:41:53,male,64,59-64,West,Niedersachsen,intermediate_secondary,0.21999355585953295,0.05705,46,finished,
+3,2026-12-10 13:38:27,2026-12-10 13:54:57,female,36,29-38,East,Brandenburg,university_entrance,0.10967532433714584,0.01995,46,finished,
+3,2026-12-10 13:41:54,2026-12-10 14:01:01,female,19,18-28,West,Nordrhein-Westfalen,intermediate_secondary,0.1360770826142278,0.07395,46,finished,
+4,2026-12-10 13:54:57,2026-12-10 14:11:26,male,43,39-48,West,Saarland,university_entrance,0.1809877444345066,0.08905,46,finished,
+4,2026-12-10 14:01:01,2026-12-10 14:20:24,male,60,59-64,West,Niedersachsen,intermediate_secondary,0.24840231645970876,0.05705,46,finished,
+5,2026-12-10 14:11:26,2026-12-10 14:28:27,female,27,18-28,West,Rheinland-Pfalz,university_entrance,0.12189476511936351,0.07395,46,finished,
+5,2026-12-10 14:20:24,2026-12-10 14:39:12,male,61,59-64,East,Thüringen,university_entrance,0.16610641040696492,0.01435,46,finished,
+6,2026-12-10 14:28:28,2026-12-10 14:48:42,female,29,29-38,West,Schleswig-Holstein,university_entrance,0.20066970338132809,0.08615,46,finished,
+6,2026-12-10 14:39:12,2026-12-10 14:56:26,female,50,49-58,West,Hamburg,university_entrance,0.21802894090775835,0.09015,46,finished,
+7,2026-12-10 14:48:42,2026-12-10 15:03:56,male,36,29-38,West,Rheinland-Pfalz,university_entrance,0.1778303505890153,0.101,41,error,An answer action failed; stopped before advancing.
+7,2026-12-10 14:56:26,2026-12-10 15:05:49,male,37,29-38,East,Mecklenburg-Vorpommern,intermediate_secondary,0.17498831139485874,0.02165,22,error,An answer action failed; stopped before advancing.
+8,2026-12-10 15:05:50,2026-12-10 15:06:46,female,51,49-58,West,Schleswig-Holstein,intermediate_secondary,0.16252671030932914,0.09015,2,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+9,2026-12-10 15:06:46,2026-12-10 15:06:47,female,57,49-58,West,Niedersachsen,intermediate_secondary,0.13929895782651122,0.09015,0,error,"Message: unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=159.0.8154.58)
+Stacktrace:
+0   chromedriver                        0x000000010254b944 chromedriver + 3012932
+1   chromedriver                        0x00000001028b0e44 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 148224
+2   chromedriver                        0x00000001028aeef0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 140204
+3   chromedriver                        0x00000001028a5c6c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 102696
+4   chromedriver                        0x00000001028a6e5c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 107288
+5   chromedriver                        0x00000001028a5fac __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 103528
+6   chromedriver                        0x00000001028a5b30 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 102380
+7   chromedriver                        0x00000001028a58c8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 101764
+8   chromedriver                        0x00000001028a41ac __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 95848
+9   chromedriver                        0x00000001028a453c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 96760
+10  chromedriver                        0x00000001028b3b34 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 159728
+11  chromedriver                        0x000000010291a9f4 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 581296
+12  chromedriver                        0x0000000102895d7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 37432
+13  chromedriver                        0x000000010291a434 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 579824
+14  chromedriver                        0x0000000102895d7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 37432
+15  chromedriver                        0x00000001028e0a78 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 343860
+16  chromedriver                        0x000000010250bc70 chromedriver + 2751600
+17  chromedriver                        0x000000010251e030 chromedriver + 2826288
+18  chromedriver                        0x00000001025039ec chromedriver + 2718188
+19  chromedriver                        0x000000010251e8f8 chromedriver + 2828536
+20  chromedriver                        0x00000001024f710c chromedriver + 2666764
+21  chromedriver                        0x000000010253a944 chromedriver + 2943300
+22  chromedriver                        0x000000010253aab8 chromedriver + 2943672
+23  chromedriver                        0x000000010254b4c4 chromedriver + 3011780
+24  libsystem_pthread.dylib             0x000000018bbafc54 _pthread_start + 132
+25  libsystem_pthread.dylib             0x000000018bbaac18 thread_start + 4
+"
+10,2026-12-10 15:06:47,2026-12-10 15:06:48,male,35,29-38,West,Bremen,intermediate_secondary,0.16936969654329298,0.101,0,error,"Message: unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=159.0.8154.58)
+Stacktrace:
+0   chromedriver                        0x0000000102653944 chromedriver + 3012932
+1   chromedriver                        0x00000001029b8e44 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 148224
+2   chromedriver                        0x00000001029b6ef0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 140204
+3   chromedriver                        0x00000001029adc6c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 102696
+4   chromedriver                        0x00000001029aee5c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 107288
+5   chromedriver                        0x00000001029adfac __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 103528
+6   chromedriver                        0x00000001029adb30 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 102380
+7   chromedriver                        0x00000001029ad8c8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 101764
+8   chromedriver                        0x00000001029ac1ac __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 95848
+9   chromedriver                        0x00000001029ac53c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 96760
+10  chromedriver                        0x00000001029bbb34 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 159728
+11  chromedriver                        0x0000000102a229f4 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 581296
+12  chromedriver                        0x000000010299dd7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 37432
+13  chromedriver                        0x0000000102a22434 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 579824
+14  chromedriver                        0x000000010299dd7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 37432
+15  chromedriver                        0x00000001029e8a78 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 343860
+16  chromedriver                        0x0000000102613c70 chromedriver + 2751600
+17  chromedriver                        0x0000000102626030 chromedriver + 2826288
+18  chromedriver                        0x000000010260b9ec chromedriver + 2718188
+19  chromedriver                        0x00000001026268f8 chromedriver + 2828536
+20  chromedriver                        0x00000001025ff10c chromedriver + 2666764
+21  chromedriver                        0x0000000102642944 chromedriver + 2943300
+22  chromedriver                        0x0000000102642ab8 chromedriver + 2943672
+23  chromedriver                        0x00000001026534c4 chromedriver + 3011780
+24  libsystem_pthread.dylib             0x000000018bbafc54 _pthread_start + 132
+25  libsystem_pthread.dylib             0x000000018bbaac18 thread_start + 4
+"
+8,2026-12-10 15:03:57,2026-12-10 15:06:49,female,40,39-48,West,Baden-Württemberg,university_entrance,0.13950152249214715,0.084,3,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+9,2026-12-10 15:06:49,2026-12-10 15:06:50,female,54,49-58,West,Rheinland-Pfalz,university_entrance,0.12381299747238322,0.09015,0,error,"Message: unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=159.0.8154.58)
+Stacktrace:
+0   chromedriver                        0x0000000100963944 chromedriver + 3012932
+1   chromedriver                        0x0000000100cc8e44 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 148224
+2   chromedriver                        0x0000000100cc6ef0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 140204
+3   chromedriver                        0x0000000100cbdc6c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 102696
+4   chromedriver                        0x0000000100cbee5c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 107288
+5   chromedriver                        0x0000000100cbdfac __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 103528
+6   chromedriver                        0x0000000100cbdb30 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 102380
+7   chromedriver                        0x0000000100cbd8c8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 101764
+8   chromedriver                        0x0000000100cbc1ac __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 95848
+9   chromedriver                        0x0000000100cbc53c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 96760
+10  chromedriver                        0x0000000100ccbb34 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 159728
+11  chromedriver                        0x0000000100d329f4 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 581296
+12  chromedriver                        0x0000000100cadd7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 37432
+13  chromedriver                        0x0000000100d32434 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 579824
+14  chromedriver                        0x0000000100cadd7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 37432
+15  chromedriver                        0x0000000100cf8a78 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 343860
+16  chromedriver                        0x0000000100923c70 chromedriver + 2751600
+17  chromedriver                        0x0000000100936030 chromedriver + 2826288
+18  chromedriver                        0x000000010091b9ec chromedriver + 2718188
+19  chromedriver                        0x00000001009368f8 chromedriver + 2828536
+20  chromedriver                        0x000000010090f10c chromedriver + 2666764
+21  chromedriver                        0x0000000100952944 chromedriver + 2943300
+22  chromedriver                        0x0000000100952ab8 chromedriver + 2943672
+23  chromedriver                        0x00000001009634c4 chromedriver + 3011780
+24  libsystem_pthread.dylib             0x000000018bbafc54 _pthread_start + 132
+25  libsystem_pthread.dylib             0x000000018bbaac18 thread_start + 4
+"
+10,2026-12-10 15:06:50,2026-12-10 15:06:50,male,50,49-58,West,Schleswig-Holstein,intermediate_secondary,0.18197216874887767,0.09065,0,error,"Message: unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=159.0.8154.58)
+Stacktrace:
+0   chromedriver                        0x0000000100b9b944 chromedriver + 3012932
+1   chromedriver                        0x0000000100f00e44 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 148224
+2   chromedriver                        0x0000000100efeef0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 140204
+3   chromedriver                        0x0000000100ef5c6c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 102696
+4   chromedriver                        0x0000000100ef6e5c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 107288
+5   chromedriver                        0x0000000100ef5fac __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 103528
+6   chromedriver                        0x0000000100ef5b30 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 102380
+7   chromedriver                        0x0000000100ef58c8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 101764
+8   chromedriver                        0x0000000100ef41ac __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 95848
+9   chromedriver                        0x0000000100ef453c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 96760
+10  chromedriver                        0x0000000100f03b34 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 159728
+11  chromedriver                        0x0000000100f6a9f4 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 581296
+12  chromedriver                        0x0000000100ee5d7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 37432
+13  chromedriver                        0x0000000100f6a434 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 579824
+14  chromedriver                        0x0000000100ee5d7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 37432
+15  chromedriver                        0x0000000100f30a78 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 343860
+16  chromedriver                        0x0000000100b5bc70 chromedriver + 2751600
+17  chromedriver                        0x0000000100b6e030 chromedriver + 2826288
+18  chromedriver                        0x0000000100b539ec chromedriver + 2718188
+19  chromedriver                        0x0000000100b6e8f8 chromedriver + 2828536
+20  chromedriver                        0x0000000100b4710c chromedriver + 2666764
+21  chromedriver                        0x0000000100b8a944 chromedriver + 2943300
+22  chromedriver                        0x0000000100b8aab8 chromedriver + 2943672
+23  chromedriver                        0x0000000100b9b4c4 chromedriver + 3011780
+24  libsystem_pthread.dylib             0x000000018bbafc54 _pthread_start + 132
+25  libsystem_pthread.dylib             0x000000018bbaac18 thread_start + 4
+"
+1,2026-12-10 16:08:02,2026-12-10 16:19:46,male,50,49-58,West,Bayern,intermediate_secondary,0.24080929421791503,0.09065,46,finished,
+1,2026-12-10 16:07:57,2026-12-10 16:20:48,male,31,29-38,West,Bayern,lower_secondary,0.2342009899242193,0.101,46,finished,
+2,2026-12-10 16:19:46,2026-12-10 16:33:48,female,51,49-58,West,Bremen,lower_secondary,0.19263929280829634,0.09015,46,finished,
+2,2026-12-10 16:20:48,2026-12-10 16:34:01,female,30,29-38,West,Niedersachsen,university_entrance,0.1885964676970694,0.08615,46,finished,
+3,2026-12-10 16:34:01,2026-12-10 16:48:17,female,50,49-58,East,Sachsen-Anhalt,university_entrance,0.22528622728557998,0.02005,46,finished,
+3,2026-12-10 16:33:48,2026-12-10 16:48:58,male,46,39-48,West,Saarland,lower_secondary,0.11029715381590285,0.08905,46,finished,
+4,2026-12-10 16:48:17,2026-12-10 17:02:37,male,42,39-48,East,Mecklenburg-Vorpommern,intermediate_secondary,0.1143901655935877,0.0235,46,finished,
+4,2026-12-10 16:48:58,2026-12-10 17:04:23,female,36,29-38,East,Berlin,intermediate_secondary,0.10854118915827748,0.01995,46,finished,
+5,2026-12-10 17:02:38,2026-12-10 17:16:31,female,25,18-28,West,Bayern,lower_secondary,0.2153572607701451,0.07395,46,finished,
+5,2026-12-10 17:04:24,2026-12-10 17:18:19,male,19,18-28,West,Niedersachsen,university_entrance,0.15143103373507683,0.0838,46,finished,
+6,2026-12-10 17:16:31,2026-12-10 17:31:32,male,50,49-58,West,Nordrhein-Westfalen,no_qualification,0.22076760525615857,0.09065,46,finished,
+6,2026-12-10 17:18:19,2026-12-10 17:32:09,male,44,39-48,West,Rheinland-Pfalz,lower_secondary,0.21323895069672216,0.08905,46,finished,
+7,2026-12-10 17:31:32,2026-12-10 17:45:43,female,43,39-48,West,Niedersachsen,no_qualification,0.24374997550680852,0.084,46,finished,
+7,2026-12-10 17:32:09,2026-12-10 17:46:54,male,29,29-38,West,Schleswig-Holstein,university_entrance,0.15348656474532768,0.101,46,finished,
+8,2026-12-10 17:45:43,2026-12-10 18:00:13,male,37,29-38,West,Baden-Württemberg,intermediate_secondary,0.12111213393250395,0.101,46,finished,
+8,2026-12-10 17:46:55,2026-12-10 18:02:09,male,37,29-38,West,Rheinland-Pfalz,lower_secondary,0.15293506553858657,0.101,46,finished,
+9,2026-12-10 18:00:13,2026-12-10 18:14:09,female,60,59-64,West,Niedersachsen,lower_secondary,0.24108634414994087,0.0561,46,finished,
+9,2026-12-10 18:02:09,2026-12-10 18:16:36,male,60,59-64,West,Saarland,intermediate_secondary,0.14032324375925975,0.05705,46,finished,
+10,2026-12-10 18:14:09,2026-12-10 18:29:38,male,40,39-48,West,Nordrhein-Westfalen,intermediate_secondary,0.2354499673565231,0.08905,46,finished,
+10,2026-12-10 18:16:36,2026-12-10 18:31:59,male,20,18-28,West,Baden-Württemberg,university_entrance,0.23412691896797197,0.0838,46,finished,
+1,2026-12-11 10:07:34,2026-12-11 10:19:09,male,39,39-48,West,Schleswig-Holstein,intermediate_secondary,0.11554710346545932,0.08905,46,finished,
+1,2026-12-11 10:07:30,2026-12-11 10:20:53,male,39,39-48,West,Schleswig-Holstein,intermediate_secondary,0.15449731512621726,0.08905,46,finished,
+2,2026-12-11 10:19:09,2026-12-11 10:38:04,female,19,18-28,East,Thüringen,no_qualification,0.14908505126577573,0.01475,46,finished,
+2,2026-12-11 10:20:53,2026-12-11 10:39:14,female,57,49-58,West,Hamburg,university_entrance,0.21651450109147968,0.09015,46,finished,
+3,2026-12-11 10:38:04,2026-12-11 10:54:41,female,35,29-38,West,Hamburg,university_entrance,0.15057916873107036,0.08615,46,finished,
+3,2026-12-11 10:39:14,2026-12-11 10:55:43,female,30,29-38,West,Schleswig-Holstein,intermediate_secondary,0.18721622778592906,0.08615,46,finished,
+4,2026-12-11 10:54:41,2026-12-11 11:08:42,female,33,29-38,East,Brandenburg,university_entrance,0.10355740771852603,0.01995,46,finished,
+4,2026-12-11 10:55:43,2026-12-11 11:12:13,male,37,29-38,East,Sachsen-Anhalt,university_entrance,0.23375398049867904,0.02165,46,finished,
+5,2026-12-11 11:08:42,2026-12-11 11:23:41,female,60,59-64,West,Saarland,university_entrance,0.17938674138799954,0.0561,46,finished,
+5,2026-12-11 11:12:13,2026-12-11 11:27:38,male,53,49-58,West,Schleswig-Holstein,university_entrance,0.2480196349550811,0.09065,46,finished,
+6,2026-12-11 11:23:42,2026-12-11 11:38:17,female,34,29-38,East,Berlin,intermediate_secondary,0.14493732526453001,0.01995,46,finished,
+6,2026-12-11 11:27:39,2026-12-11 11:44:13,male,54,49-58,East,Thüringen,intermediate_secondary,0.2331906825404738,0.02055,46,finished,
+7,2026-12-11 11:38:17,2026-12-11 11:53:16,female,29,29-38,West,Nordrhein-Westfalen,university_entrance,0.19212179344015873,0.08615,46,finished,
+7,2026-12-11 11:44:13,2026-12-11 11:58:51,female,40,39-48,West,Bayern,university_entrance,0.21395503624244067,0.084,46,finished,
+8,2026-12-11 11:53:17,2026-12-11 12:07:26,female,40,39-48,West,Hamburg,lower_secondary,0.15473007630925634,0.084,46,finished,
+8,2026-12-11 11:58:51,2026-12-11 12:13:48,female,50,49-58,West,Baden-Württemberg,university_entrance,0.10336555193517762,0.09015,46,finished,
+9,2026-12-11 12:07:27,2026-12-11 12:22:55,male,50,49-58,West,Schleswig-Holstein,intermediate_secondary,0.12712762503945332,0.09065,46,finished,
+9,2026-12-11 12:13:48,2026-12-11 12:28:08,male,51,49-58,East,Mecklenburg-Vorpommern,university_entrance,0.1448091201519834,0.02055,46,finished,
+10,2026-12-11 12:22:55,2026-12-11 12:39:17,female,60,59-64,East,Berlin,intermediate_secondary,0.24579674379314712,0.01475,46,finished,
+10,2026-12-11 12:28:08,2026-12-11 12:42:23,male,52,49-58,West,Niedersachsen,no_qualification,0.13063956293463255,0.09065,46,finished,
+1,2026-12-14 08:54:55,2026-12-14 08:54:56,female,37,29-38,West,Baden-Württemberg,university_entrance,0.1237700469571485,0.08615,0,error,"Message: unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=159.0.8154.58)
+Stacktrace:
+0   chromedriver                        0x0000000104e87944 chromedriver + 3012932
+1   chromedriver                        0x00000001051ece44 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 148224
+2   chromedriver                        0x00000001051eaef0 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 140204
+3   chromedriver                        0x00000001051e1c6c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 102696
+4   chromedriver                        0x00000001051e2e5c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 107288
+5   chromedriver                        0x00000001051e1fac __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 103528
+6   chromedriver                        0x00000001051e1b30 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 102380
+7   chromedriver                        0x00000001051e18c8 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 101764
+8   chromedriver                        0x00000001051e01ac __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 95848
+9   chromedriver                        0x00000001051e053c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 96760
+10  chromedriver                        0x00000001051efb34 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 159728
+11  chromedriver                        0x00000001052569f4 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 581296
+12  chromedriver                        0x00000001051d1d7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 37432
+13  chromedriver                        0x0000000105256434 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 579824
+14  chromedriver                        0x00000001051d1d7c __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 37432
+15  chromedriver                        0x000000010521ca78 __crubit_thunk_d2b312eafe2e4cda__uRNvNtCsi5y0yZgPDoA_u25web_upackage_urust_u351f7ff36parser23parse_umagic_uand_uversion + 343860
+16  chromedriver                        0x0000000104e47c70 chromedriver + 2751600
+17  chromedriver                        0x0000000104e5a030 chromedriver + 2826288
+18  chromedriver                        0x0000000104e3f9ec chromedriver + 2718188
+19  chromedriver                        0x0000000104e5a8f8 chromedriver + 2828536
+20  chromedriver                        0x0000000104e3310c chromedriver + 2666764
+21  chromedriver                        0x0000000104e76944 chromedriver + 2943300
+22  chromedriver                        0x0000000104e76ab8 chromedriver + 2943672
+23  chromedriver                        0x0000000104e874c4 chromedriver + 3011780
+24  libsystem_pthread.dylib             0x000000018bbafc54 _pthread_start + 132
+25  libsystem_pthread.dylib             0x000000018bbaac18 thread_start + 4
+"
+2,2026-12-14 08:54:56,2026-12-14 09:06:43,female,43,39-48,East,Brandenburg,intermediate_secondary,0.17105749791100167,0.02195,46,finished,
+1,2026-12-14 08:55:22,2026-12-14 09:07:36,male,30,29-38,West,Baden-Württemberg,lower_secondary,0.15395968291221535,0.101,46,finished,
+3,2026-12-14 09:06:43,2026-12-14 09:19:35,male,34,29-38,West,Schleswig-Holstein,no_qualification,0.12953034684287032,0.101,46,finished,
+2,2026-12-14 09:07:36,2026-12-14 09:20:43,male,21,18-28,West,Hessen,no_qualification,0.22870496948879893,0.0838,46,finished,
+4,2026-12-14 09:19:35,2026-12-14 09:34:47,female,46,39-48,East,Sachsen-Anhalt,university_entrance,0.21348140840519464,0.02195,46,finished,
+3,2026-12-14 09:20:43,2026-12-14 09:35:10,female,40,39-48,West,Saarland,university_entrance,0.2229706027119169,0.084,46,finished,
+5,2026-12-14 09:34:47,2026-12-14 09:50:20,female,58,49-58,West,Niedersachsen,university_entrance,0.22360932055460414,0.09015,46,finished,
+4,2026-12-14 09:35:10,2026-12-14 09:50:38,female,53,49-58,West,Rheinland-Pfalz,university_entrance,0.13332111185985382,0.09015,46,finished,
+6,2026-12-14 09:50:21,2026-12-14 10:04:26,male,48,39-48,West,Schleswig-Holstein,intermediate_secondary,0.13829374679755863,0.08905,46,finished,
+5,2026-12-14 09:50:38,2026-12-14 10:06:47,female,60,59-64,West,Hamburg,intermediate_secondary,0.22846739095832358,0.0561,46,finished,
+7,2026-12-14 10:04:26,2026-12-14 10:20:13,male,51,49-58,West,Baden-Württemberg,intermediate_secondary,0.12443563829806585,0.09065,46,finished,
+6,2026-12-14 10:06:47,2026-12-14 10:21:40,female,63,59-64,East,Thüringen,intermediate_secondary,0.17634238053016804,0.01475,46,finished,
+8,2026-12-14 10:20:13,2026-12-14 10:34:25,male,30,29-38,West,Hamburg,intermediate_secondary,0.22843314169629567,0.101,46,finished,
+7,2026-12-14 10:21:40,2026-12-14 10:36:57,female,34,29-38,West,Baden-Württemberg,no_qualification,0.16134264580745675,0.08615,46,finished,
+9,2026-12-14 10:34:25,2026-12-14 10:50:55,female,62,59-64,West,Hessen,university_entrance,0.15612775006593077,0.0561,46,finished,
+8,2026-12-14 10:36:57,2026-12-14 10:52:31,female,43,39-48,West,Hessen,no_qualification,0.1763971636641044,0.084,46,finished,
+10,2026-12-14 10:50:55,2026-12-14 11:07:32,male,50,49-58,East,Brandenburg,lower_secondary,0.14672763272742587,0.02055,46,finished,
+9,2026-12-14 10:52:31,2026-12-14 11:09:00,female,59,59-64,East,Berlin,intermediate_secondary,0.2485315578639954,0.01475,46,finished,
+10,2026-12-14 11:09:00,2026-12-14 11:19:07,male,23,18-28,West,Bremen,university_entrance,0.12597055164844317,0.0838,46,finished,
+1,2026-12-14 11:14:54,2026-12-14 11:26:23,male,34,29-38,East,Brandenburg,university_entrance,0.11003218240447185,0.02165,46,finished,
+2,2026-12-14 11:26:23,2026-12-14 11:36:51,female,35,29-38,West,Nordrhein-Westfalen,intermediate_secondary,0.10660952848761021,0.08615,46,finished,
+3,2026-12-14 11:36:51,2026-12-14 11:45:59,male,41,39-48,West,Niedersachsen,no_qualification,0.24057997686309998,0.08905,46,finished,
+4,2026-12-14 11:45:59,2026-12-14 11:59:37,male,36,29-38,West,Bremen,intermediate_secondary,0.23087640453047562,0.101,46,finished,
+5,2026-12-14 11:59:37,2026-12-14 12:10:23,male,18,18-28,West,Niedersachsen,university_entrance,0.16008566726780543,0.0838,46,finished,
+6,2026-12-14 12:10:24,2026-12-14 12:23:50,female,62,59-64,West,Hamburg,lower_secondary,0.11380929822208319,0.0561,46,finished,
+7,2026-12-14 12:23:50,2026-12-14 12:34:42,female,19,18-28,West,Hamburg,university_entrance,0.1886131438937555,0.07395,46,finished,
+8,2026-12-14 12:34:42,2026-12-14 12:45:22,female,18,18-28,East,Sachsen,lower_secondary,0.15468831784424694,0.01475,46,finished,
+9,2026-12-14 12:45:23,2026-12-14 12:55:22,female,62,59-64,West,Nordrhein-Westfalen,university_entrance,0.2290609084368363,0.0561,46,finished,
+10,2026-12-14 12:55:22,2026-12-14 13:10:58,male,39,39-48,West,Bremen,university_entrance,0.13546949197588998,0.08905,46,finished,
+1,2026-12-14 12:54:48,2026-12-14 13:11:39,male,33,29-38,West,Rheinland-Pfalz,lower_secondary,0.1367351957031412,0.101,46,finished,
+2,2026-12-14 13:11:39,2026-12-14 13:25:14,female,34,29-38,West,Baden-Württemberg,university_entrance,0.2015035863559676,0.08615,46,finished,
+1,2026-12-14 13:17:11,2026-12-14 13:31:18,female,33,29-38,West,Rheinland-Pfalz,intermediate_secondary,0.16601814212164612,0.08615,46,finished,
+3,2026-12-14 13:25:15,2026-12-14 13:41:05,male,59,59-64,West,Bayern,lower_secondary,0.14764915425165326,0.05705,46,finished,
+2,2026-12-14 13:31:18,2026-12-14 13:46:07,female,37,29-38,West,Schleswig-Holstein,lower_secondary,0.2191756091796157,0.08615,46,finished,
+4,2026-12-14 13:41:05,2026-12-14 13:55:44,female,41,39-48,West,Schleswig-Holstein,intermediate_secondary,0.1534530561438586,0.084,46,finished,
+3,2026-12-14 13:46:08,2026-12-14 14:03:45,male,35,29-38,West,Bayern,university_entrance,0.21733355858213646,0.101,46,finished,
+5,2026-12-14 13:55:44,2026-12-14 14:10:25,female,20,18-28,East,Sachsen-Anhalt,intermediate_secondary,0.17998503874509186,0.01475,46,finished,
+6,2026-12-14 14:10:25,2026-12-14 14:18:26,female,47,39-48,East,Sachsen,intermediate_secondary,0.11769491608768985,0.02195,21,error,An answer action failed; stopped before advancing.
+4,2026-12-14 14:03:45,2026-12-14 14:25:20,female,51,49-58,East,Mecklenburg-Vorpommern,intermediate_secondary,0.21220999839380272,0.02005,43,error,An answer action failed; stopped before advancing.
+7,2026-12-14 14:18:27,2026-12-14 14:44:02,male,30,29-38,East,Sachsen,intermediate_secondary,0.16995819765245015,0.02165,7,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+5,2026-12-14 14:25:21,2026-12-14 14:57:39,female,57,49-58,West,Baden-Württemberg,intermediate_secondary,0.19373284387134881,0.09015,46,finished,
+8,2026-12-14 14:44:02,2026-12-14 14:57:54,female,41,39-48,West,Saarland,lower_secondary,0.24536217547809,0.084,46,finished,
+6,2026-12-14 14:57:39,2026-12-14 15:12:15,male,32,29-38,West,Bayern,intermediate_secondary,0.20481960426251167,0.101,46,finished,
+9,2026-12-14 14:57:54,2026-12-14 15:13:11,male,23,18-28,West,Schleswig-Holstein,university_entrance,0.12329285836670056,0.0838,46,finished,
+7,2026-12-14 15:12:15,2026-12-14 15:26:48,female,45,39-48,West,Hessen,intermediate_secondary,0.1321033434258724,0.084,46,finished,
+10,2026-12-14 15:13:11,2026-12-14 15:29:25,female,59,59-64,West,Schleswig-Holstein,intermediate_secondary,0.17461573030554361,0.0561,46,finished,
+8,2026-12-14 15:26:48,2026-12-14 15:39:07,female,42,39-48,West,Hamburg,intermediate_secondary,0.21311621362147531,0.084,46,finished,
+1,2026-12-14 15:31:07,2026-12-14 15:46:27,male,51,49-58,West,Bremen,university_entrance,0.16013625321394112,0.09065,46,finished,
+9,2026-12-14 15:39:07,2026-12-14 15:56:13,male,61,59-64,West,Hessen,intermediate_secondary,0.19428742784881983,0.05705,46,finished,
+2,2026-12-14 15:46:27,2026-12-14 16:01:02,female,44,39-48,West,Baden-Württemberg,lower_secondary,0.20366663824469952,0.084,46,finished,
+10,2026-12-14 15:56:13,2026-12-14 16:11:47,male,22,18-28,West,Baden-Württemberg,intermediate_secondary,0.11398480923693849,0.0838,46,finished,
+3,2026-12-14 16:01:02,2026-12-14 16:15:49,female,31,29-38,West,Schleswig-Holstein,university_entrance,0.10587075751056994,0.08615,46,finished,
+4,2026-12-14 16:15:49,2026-12-14 16:25:30,female,50,49-58,East,Mecklenburg-Vorpommern,intermediate_secondary,0.12201954645822898,0.02005,46,finished,
+5,2026-12-14 16:25:30,2026-12-14 16:35:50,female,57,49-58,West,Baden-Württemberg,university_entrance,0.22473926032088243,0.09015,46,finished,
+6,2026-12-14 16:35:51,2026-12-14 16:46:15,male,38,29-38,West,Saarland,university_entrance,0.21658983909812474,0.101,46,finished,
+7,2026-12-14 16:46:15,2026-12-14 16:58:11,male,61,59-64,East,Thüringen,intermediate_secondary,0.11308636329124619,0.01435,46,finished,
+8,2026-12-14 16:58:11,2026-12-14 17:08:09,male,53,49-58,West,Bremen,lower_secondary,0.20553715781497456,0.09065,46,finished,
+9,2026-12-14 17:08:10,2026-12-14 17:21:51,male,30,29-38,West,Niedersachsen,university_entrance,0.10683918301380882,0.101,46,finished,
+1,2026-12-14 17:08:36,2026-12-14 17:25:51,male,34,29-38,West,Saarland,intermediate_secondary,0.14943855480616972,0.101,46,finished,
+10,2026-12-14 17:21:51,2026-12-14 17:36:00,male,54,49-58,West,Niedersachsen,lower_secondary,0.12260572685608945,0.09065,46,finished,
+2,2026-12-14 17:25:51,2026-12-14 17:39:42,female,34,29-38,West,Hamburg,university_entrance,0.2445905287680782,0.08615,46,finished,
+3,2026-12-14 17:39:42,2026-12-14 17:49:24,female,61,59-64,East,Thüringen,university_entrance,0.21497808642093227,0.01475,46,finished,
+4,2026-12-14 17:49:24,2026-12-14 18:02:16,male,62,59-64,East,Thüringen,intermediate_secondary,0.20305006888483126,0.01435,46,finished,
+5,2026-12-14 18:02:16,2026-12-14 18:11:40,female,56,49-58,West,Bremen,intermediate_secondary,0.1586314517261262,0.09015,46,finished,
+6,2026-12-14 18:11:40,2026-12-14 19:11:15,female,63,59-64,West,Saarland,university_entrance,0.24592262633053294,0.0561,35,error,An answer action failed; stopped before advancing.
+7,2026-12-14 19:11:15,2026-12-14 22:10:00,male,62,59-64,East,Berlin,intermediate_secondary,0.13080924828131194,0.01435,6,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+8,2026-12-14 22:10:00,2026-12-14 22:27:53,male,63,59-64,East,Brandenburg,university_entrance,0.23399698137472189,0.01435,1,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+9,2026-12-14 22:27:53,2026-12-14 23:20:47,female,57,49-58,West,Niedersachsen,intermediate_secondary,0.18952473167915354,0.09015,1,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+10,2026-12-14 23:20:47,2026-12-14 23:46:59,female,32,29-38,West,Nordrhein-Westfalen,university_entrance,0.1928115898053955,0.08615,1,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+1,2026-12-15 08:47:12,2026-12-15 08:59:04,male,49,49-58,West,Schleswig-Holstein,university_entrance,0.13730215660188375,0.09065,46,finished,
+1,2026-12-15 08:47:19,2026-12-15 09:01:48,male,54,49-58,West,Hamburg,university_entrance,0.11649812110825235,0.09065,46,finished,
+2,2026-12-15 08:59:05,2026-12-15 09:11:35,male,31,29-38,West,Bayern,university_entrance,0.13128094323315426,0.101,46,finished,
+2,2026-12-15 09:01:48,2026-12-15 09:15:04,female,39,39-48,West,Hessen,lower_secondary,0.24032153430432637,0.084,46,finished,
+3,2026-12-15 09:11:35,2026-12-15 09:24:46,male,22,18-28,West,Bremen,lower_secondary,0.1300158086288584,0.0838,46,finished,
+3,2026-12-15 09:15:04,2026-12-15 09:29:55,male,46,39-48,East,Berlin,intermediate_secondary,0.24171645877354542,0.0235,46,finished,
+4,2026-12-15 09:24:46,2026-12-15 09:39:50,female,39,39-48,East,Sachsen-Anhalt,lower_secondary,0.20993910251903913,0.02195,46,finished,
+4,2026-12-15 09:29:55,2026-12-15 09:44:35,female,40,39-48,East,Sachsen,intermediate_secondary,0.24838414475882553,0.02195,46,finished,
+5,2026-12-15 09:39:50,2026-12-15 09:54:33,male,30,29-38,West,Hamburg,lower_secondary,0.17497958479133077,0.101,46,finished,
+5,2026-12-15 09:44:35,2026-12-15 09:58:46,female,34,29-38,West,Nordrhein-Westfalen,no_qualification,0.1351131593218366,0.08615,46,finished,
+6,2026-12-15 09:54:33,2026-12-15 10:09:11,female,57,49-58,West,Rheinland-Pfalz,intermediate_secondary,0.14893503020836704,0.09015,46,finished,
+6,2026-12-15 09:58:47,2026-12-15 10:13:46,male,58,49-58,West,Bremen,intermediate_secondary,0.19345461072922904,0.09065,46,finished,
+7,2026-12-15 10:09:11,2026-12-15 10:23:30,male,31,29-38,West,Niedersachsen,lower_secondary,0.22211203754790737,0.101,46,finished,
+7,2026-12-15 10:13:46,2026-12-15 10:29:02,male,39,39-48,West,Rheinland-Pfalz,university_entrance,0.17288183811908464,0.08905,46,finished,
+8,2026-12-15 10:23:30,2026-12-15 10:39:44,male,34,29-38,West,Rheinland-Pfalz,university_entrance,0.2228932294903598,0.101,46,finished,
+8,2026-12-15 10:29:02,2026-12-15 10:44:10,female,33,29-38,West,Schleswig-Holstein,no_qualification,0.17175560926948247,0.08615,46,finished,
+9,2026-12-15 10:39:44,2026-12-15 10:54:54,female,52,49-58,West,Saarland,intermediate_secondary,0.2422845101926439,0.09015,46,finished,
+9,2026-12-15 10:44:10,2026-12-15 11:02:07,female,34,29-38,West,Hessen,university_entrance,0.2240436532318288,0.08615,46,finished,
+10,2026-12-15 10:54:54,2026-12-15 11:13:39,male,46,39-48,East,Berlin,intermediate_secondary,0.16568473087563107,0.0235,46,finished,
+10,2026-12-15 11:02:08,2026-12-15 11:19:40,male,52,49-58,West,Schleswig-Holstein,lower_secondary,0.24566561659738792,0.09065,46,finished,
+1,2026-12-15 11:19:50,2026-12-15 11:33:53,female,46,39-48,West,Hamburg,intermediate_secondary,0.23384326503072614,0.084,46,finished,
+2,2026-12-15 11:33:53,2026-12-15 11:45:35,male,43,39-48,West,Nordrhein-Westfalen,lower_secondary,0.14243455699511703,0.08905,46,finished,
+3,2026-12-15 11:45:35,2026-12-15 11:57:03,female,44,39-48,West,Saarland,university_entrance,0.23278827946014302,0.084,46,finished,
+4,2026-12-15 11:57:03,2026-12-15 12:08:57,female,35,29-38,East,Sachsen-Anhalt,intermediate_secondary,0.11920539019980046,0.01995,46,finished,
+1,2026-12-15 12:03:36,2026-12-15 12:19:19,male,41,39-48,West,Schleswig-Holstein,university_entrance,0.20613202317776114,0.08905,46,finished,
+5,2026-12-15 12:08:57,2026-12-15 12:23:34,male,26,18-28,West,Bayern,intermediate_secondary,0.16653950381319987,0.0838,46,finished,
+2,2026-12-15 12:19:19,2026-12-15 12:34:45,male,47,39-48,West,Hessen,lower_secondary,0.1796205420567492,0.08905,46,finished,
+6,2026-12-15 12:23:35,2026-12-15 12:40:20,male,50,49-58,East,Mecklenburg-Vorpommern,university_entrance,0.19120736829057008,0.02055,46,finished,
+3,2026-12-15 12:34:45,2026-12-15 12:50:22,male,49,49-58,West,Bayern,intermediate_secondary,0.16635936656958822,0.09065,46,finished,
+7,2026-12-15 12:40:21,2026-12-15 12:57:27,male,55,49-58,West,Bayern,lower_secondary,0.1311089002055738,0.09065,46,finished,
+8,2026-12-15 12:57:27,2026-12-15 13:03:52,male,50,49-58,West,Bayern,university_entrance,0.15116878664608185,0.09065,16,error,An answer action failed; stopped before advancing.
+4,2026-12-15 12:50:22,2026-12-15 13:11:57,male,25,18-28,West,Baden-Württemberg,university_entrance,0.2237721022162225,0.0838,41,error,An answer action failed; stopped before advancing.
+5,2026-12-15 13:11:57,2026-12-15 13:25:53,female,62,59-64,West,Bremen,lower_secondary,0.20722501901880264,0.0561,46,finished,
+9,2026-12-15 13:03:52,2026-12-15 13:27:28,male,40,39-48,West,Saarland,no_qualification,0.20590096997299873,0.08905,46,finished,
+6,2026-12-15 13:25:53,2026-12-15 13:38:34,male,41,39-48,East,Thüringen,lower_secondary,0.1606385309166004,0.0235,46,finished,
+10,2026-12-15 13:27:28,2026-12-15 13:43:33,male,46,39-48,West,Hessen,university_entrance,0.22923750535932405,0.08905,46,finished,
+7,2026-12-15 13:38:34,2026-12-15 13:51:34,female,47,39-48,West,Bremen,lower_secondary,0.12436258986594666,0.084,46,finished,
+11,2026-12-15 13:43:33,2026-12-15 14:00:46,female,29,29-38,West,Rheinland-Pfalz,university_entrance,0.12821545601651502,0.08615,46,finished,
+8,2026-12-15 13:51:35,2026-12-15 14:06:13,male,61,59-64,West,Nordrhein-Westfalen,university_entrance,0.18419117093710746,0.05705,46,finished,
+12,2026-12-15 14:00:46,2026-12-15 14:16:21,male,47,39-48,West,Saarland,lower_secondary,0.17752628469905318,0.08905,46,finished,
+9,2026-12-15 14:06:13,2026-12-15 14:23:14,female,51,49-58,West,Hamburg,lower_secondary,0.24536928067830188,0.09015,46,finished,
+13,2026-12-15 14:16:21,2026-12-15 14:33:14,male,28,18-28,West,Hamburg,intermediate_secondary,0.24214148957496345,0.0838,46,finished,
+14,2026-12-15 14:33:14,2026-12-15 14:51:18,male,61,59-64,West,Schleswig-Holstein,university_entrance,0.2428887043220266,0.05705,7,error,An answer action failed; stopped before advancing.
+10,2026-12-15 14:23:14,2026-12-15 14:51:45,male,51,49-58,West,Saarland,intermediate_secondary,0.1471357065737328,0.09065,37,error,An answer action failed; stopped before advancing.
+15,2026-12-15 14:51:18,2026-12-15 15:19:32,male,56,49-58,West,Schleswig-Holstein,university_entrance,0.16042272987238987,0.09065,46,finished,
+11,2026-12-15 14:51:45,2026-12-15 15:19:47,female,64,59-64,West,Hessen,lower_secondary,0.2283487061533222,0.0561,46,finished,
+12,2026-12-15 15:19:48,2026-12-15 15:32:48,female,40,39-48,West,Bremen,university_entrance,0.21448504178202,0.084,46,finished,
+16,2026-12-15 15:19:32,2026-12-15 15:35:59,female,38,29-38,West,Baden-Württemberg,university_entrance,0.19400625451990378,0.08615,46,finished,
+13,2026-12-15 15:32:48,2026-12-15 15:46:23,male,48,39-48,West,Bremen,lower_secondary,0.11340847638350045,0.08905,46,finished,
+17,2026-12-15 15:35:59,2026-12-15 15:51:19,male,41,39-48,West,Bremen,university_entrance,0.18587679920361655,0.08905,46,finished,
+14,2026-12-15 15:46:23,2026-12-15 16:01:40,female,30,29-38,West,Bayern,lower_secondary,0.10489151779116665,0.08615,46,finished,
+18,2026-12-15 15:51:19,2026-12-15 16:07:17,male,64,59-64,West,Hamburg,intermediate_secondary,0.1653688619854699,0.05705,46,finished,
+15,2026-12-15 16:01:40,2026-12-15 16:17:25,female,41,39-48,West,Bayern,university_entrance,0.10035000172455828,0.084,46,finished,
+19,2026-12-15 16:07:17,2026-12-15 16:22:08,female,27,18-28,East,Sachsen-Anhalt,university_entrance,0.10835021967776948,0.01475,46,finished,
+16,2026-12-15 16:17:25,2026-12-15 16:32:31,female,26,18-28,West,Schleswig-Holstein,university_entrance,0.21292904616534059,0.07395,46,finished,
+20,2026-12-15 16:22:08,2026-12-15 16:37:20,male,54,49-58,West,Rheinland-Pfalz,university_entrance,0.1193495655482005,0.09065,46,finished,
+17,2026-12-15 16:32:31,2026-12-15 16:48:06,male,60,59-64,West,Nordrhein-Westfalen,intermediate_secondary,0.1435123918623398,0.05705,46,finished,
+21,2026-12-15 16:37:21,2026-12-15 16:51:50,male,45,39-48,East,Brandenburg,intermediate_secondary,0.14374591906271042,0.0235,46,finished,
+18,2026-12-15 16:48:06,2026-12-15 17:02:16,female,52,49-58,West,Bayern,intermediate_secondary,0.17844173232550928,0.09015,46,finished,
+22,2026-12-15 16:51:50,2026-12-15 17:05:53,female,27,18-28,East,Brandenburg,university_entrance,0.10323507636664683,0.01475,46,finished,
+19,2026-12-15 17:02:16,2026-12-15 17:16:25,female,50,49-58,West,Saarland,university_entrance,0.13391226673589854,0.09015,46,finished,
+23,2026-12-15 17:05:53,2026-12-15 17:21:31,male,20,18-28,West,Bayern,lower_secondary,0.11634285101763217,0.0838,46,finished,
+20,2026-12-15 17:16:25,2026-12-15 17:32:12,female,32,29-38,West,Niedersachsen,lower_secondary,0.22074444402687265,0.08615,46,finished,
+24,2026-12-15 17:21:31,2026-12-15 17:36:06,male,34,29-38,West,Rheinland-Pfalz,intermediate_secondary,0.24033607967332749,0.101,46,finished,
+25,2026-12-15 17:36:07,2026-12-15 17:45:53,male,40,39-48,West,Bayern,university_entrance,0.24916273366321734,0.08905,46,finished,
+26,2026-12-15 17:45:53,2026-12-15 18:53:48,male,64,59-64,East,Mecklenburg-Vorpommern,intermediate_secondary,0.13944934894035374,0.01435,5,error,An answer action failed; stopped before advancing.
+27,2026-12-15 18:53:49,2026-12-15 19:55:35,male,41,39-48,West,Bremen,university_entrance,0.12389350466666985,0.08905,6,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+28,2026-12-15 19:55:35,2026-12-15 20:52:52,female,44,39-48,East,Sachsen-Anhalt,university_entrance,0.18895571569878375,0.02195,2,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+29,2026-12-15 20:52:52,2026-12-15 21:57:00,male,34,29-38,West,Rheinland-Pfalz,intermediate_secondary,0.20480511118947597,0.101,3,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+30,2026-12-15 21:57:01,2026-12-15 23:26:17,female,18,18-28,West,Bayern,lower_secondary,0.10660395632370903,0.07395,2,error,Could not advance the survey: no usable forward button. Survey completion was not confirmed.
+1,2026-12-16 09:03:54,2026-12-16 09:14:24,male,55,49-58,West,Nordrhein-Westfalen,intermediate_secondary,0.14997612803056937,0.09065,46,finished,
+1,2026-12-16 09:04:03,2026-12-16 09:18:46,male,45,39-48,West,Schleswig-Holstein,university_entrance,0.20727199458822765,0.08905,46,finished,
+2,2026-12-16 09:14:25,2026-12-16 09:28:29,male,58,49-58,West,Hamburg,university_entrance,0.14708141211546272,0.09065,46,finished,
+2,2026-12-16 09:18:46,2026-12-16 09:30:54,male,35,29-38,West,Hamburg,intermediate_secondary,0.15532228258813682,0.101,46,finished,
+3,2026-12-16 09:28:29,2026-12-16 09:41:49,male,44,39-48,West,Rheinland-Pfalz,intermediate_secondary,0.2385617776894301,0.08905,46,finished,
+3,2026-12-16 09:30:54,2026-12-16 09:46:45,male,35,29-38,East,Brandenburg,intermediate_secondary,0.23425672109667478,0.02165,46,finished,
+4,2026-12-16 09:41:49,2026-12-16 09:55:39,female,57,49-58,West,Rheinland-Pfalz,intermediate_secondary,0.10628826051915335,0.09015,46,finished,
+4,2026-12-16 09:46:45,2026-12-16 10:01:44,female,40,39-48,West,Hamburg,intermediate_secondary,0.2409911887639224,0.084,46,finished,
+5,2026-12-16 09:55:39,2026-12-16 10:11:17,female,62,59-64,East,Brandenburg,no_qualification,0.15184176624044218,0.01475,46,finished,
+5,2026-12-16 10:01:44,2026-12-16 10:15:50,male,28,18-28,West,Niedersachsen,intermediate_secondary,0.13860856045972964,0.0838,46,finished,
+6,2026-12-16 10:11:17,2026-12-16 10:25:36,female,33,29-38,West,Bayern,intermediate_secondary,0.12030984497640929,0.08615,46,finished,
+6,2026-12-16 10:15:51,2026-12-16 10:31:41,male,45,39-48,West,Bremen,university_entrance,0.2257383276884654,0.08905,46,finished,
+7,2026-12-16 10:25:36,2026-12-16 10:39:46,female,60,59-64,East,Sachsen-Anhalt,university_entrance,0.11589564583188738,0.01475,46,finished,
+7,2026-12-16 10:31:41,2026-12-16 10:47:47,female,59,59-64,East,Sachsen-Anhalt,lower_secondary,0.18736549196552088,0.01475,46,finished,
+8,2026-12-16 10:39:46,2026-12-16 10:53:59,male,31,29-38,West,Saarland,intermediate_secondary,0.12224472863286458,0.101,46,finished,
+8,2026-12-16 10:47:47,2026-12-16 11:04:08,male,30,29-38,West,Niedersachsen,university_entrance,0.1357727838078868,0.101,46,finished,
+9,2026-12-16 10:53:59,2026-12-16 11:08:55,female,52,49-58,West,Hessen,university_entrance,0.24181314115247002,0.09015,46,finished,
+9,2026-12-16 11:04:08,2026-12-16 11:18:38,female,32,29-38,West,Hessen,university_entrance,0.10075085293362424,0.08615,46,finished,
+10,2026-12-16 11:08:55,2026-12-16 11:33:35,male,55,49-58,West,Niedersachsen,lower_secondary,0.2397714577674999,0.09065,46,finished,
+10,2026-12-16 11:18:38,2026-12-16 11:42:10,male,30,29-38,West,Rheinland-Pfalz,intermediate_secondary,0.19975553384591627,0.101,46,finished,
+11,2026-12-16 11:33:35,2026-12-16 11:49:18,female,31,29-38,West,Hamburg,university_entrance,0.11305792911573925,0.08615,46,finished,
+11,2026-12-16 11:42:10,2026-12-16 12:02:48,female,62,59-64,West,Bremen,university_entrance,0.24747772257124684,0.0561,46,finished,
+12,2026-12-16 11:49:18,2026-12-16 12:07:34,female,58,49-58,West,Hessen,university_entrance,0.24052133219221208,0.09015,46,finished,
+12,2026-12-16 12:02:48,2026-12-16 12:20:27,female,44,39-48,West,Schleswig-Holstein,intermediate_secondary,0.16759775413245848,0.084,46,finished,
+13,2026-12-16 12:07:34,2026-12-16 12:24:29,male,38,29-38,West,Nordrhein-Westfalen,university_entrance,0.1325513617762532,0.101,46,finished,
+13,2026-12-16 12:20:27,2026-12-16 12:36:43,female,32,29-38,West,Baden-Württemberg,lower_secondary,0.2198986007017758,0.08615,46,finished,
+14,2026-12-16 12:24:29,2026-12-16 12:41:20,male,63,59-64,East,Berlin,lower_secondary,0.16670166497273,0.01435,46,finished,
+14,2026-12-16 12:36:43,2026-12-16 12:52:03,male,54,49-58,West,Nordrhein-Westfalen,intermediate_secondary,0.178264790988923,0.09065,46,finished,
+15,2026-12-16 12:41:20,2026-12-16 12:56:00,female,18,18-28,West,Baden-Württemberg,intermediate_secondary,0.1092109720786474,0.07395,39,error,An answer action failed; stopped before advancing.
+15,2026-12-16 12:52:03,2026-12-16 13:01:24,female,36,29-38,West,Saarland,no_qualification,0.1390858065925657,0.08615,10,error,An answer action failed; stopped before advancing.
+16,2026-12-16 12:56:00,2026-12-16 13:14:48,male,18,18-28,West,Saarland,lower_secondary,0.10440200652274541,0.0838,46,finished,
+16,2026-12-16 13:01:24,2026-12-16 13:16:15,female,62,59-64,West,Niedersachsen,university_entrance,0.17904376818524848,0.0561,46,finished,
+17,2026-12-16 13:14:48,2026-12-16 13:32:06,female,50,49-58,West,Bayern,intermediate_secondary,0.14449329045105186,0.09015,46,finished,
+17,2026-12-16 13:16:16,2026-12-16 13:32:30,female,38,29-38,East,Berlin,lower_secondary,0.2363769112231045,0.01995,46,finished,
+18,2026-12-16 13:32:06,2026-12-16 13:47:29,male,62,59-64,West,Saarland,university_entrance,0.24042837994407687,0.05705,46,finished,
+18,2026-12-16 13:32:30,2026-12-16 13:48:30,female,35,29-38,West,Saarland,intermediate_secondary,0.19201369668602492,0.08615,46,finished,
+19,2026-12-16 13:47:29,2026-12-16 14:01:23,male,40,39-48,East,Thüringen,lower_secondary,0.19592242736793983,0.0235,46,finished,
+19,2026-12-16 13:48:30,2026-12-16 14:05:23,female,42,39-48,East,Thüringen,intermediate_secondary,0.1547494768199073,0.02195,46,finished,
+20,2026-12-16 14:01:23,2026-12-16 14:16:20,male,64,59-64,West,Saarland,intermediate_secondary,0.15141482902150236,0.05705,46,finished,
+20,2026-12-16 14:05:24,2026-12-16 14:21:14,female,54,49-58,West,Schleswig-Holstein,intermediate_secondary,0.24549016782132937,0.09015,46,finished,
+21,2026-12-16 14:16:20,2026-12-16 14:27:42,female,21,18-28,East,Brandenburg,university_entrance,0.2233417147916859,0.01475,46,finished,
+22,2026-12-16 14:27:42,2026-12-16 14:36:56,female,38,29-38,West,Hessen,intermediate_secondary,0.18098119110026617,0.08615,46,finished,
+23,2026-12-16 14:36:56,2026-12-16 14:47:02,male,43,39-48,West,Schleswig-Holstein,intermediate_secondary,0.14602396183853977,0.08905,46,finished,
+24,2026-12-16 14:47:02,2026-12-16 15:00:01,female,63,59-64,East,Thüringen,no_qualification,0.1380015140950682,0.01475,46,finished,
+1,2026-12-16 14:48:27,2026-12-16 15:04:01,male,63,59-64,West,Saarland,intermediate_secondary,0.13244273464868184,0.05705,46,finished,
+25,2026-12-16 15:00:01,2026-12-16 15:13:51,male,37,29-38,East,Mecklenburg-Vorpommern,university_entrance,0.10053718227070967,0.02165,46,finished,
+2,2026-12-16 15:04:01,2026-12-16 15:19:15,male,58,49-58,West,Saarland,lower_secondary,0.14026296366459817,0.09065,46,finished,
+26,2026-12-16 15:13:51,2026-12-16 15:29:18,male,64,59-64,West,Niedersachsen,university_entrance,0.17370379419113213,0.05705,46,finished,
+3,2026-12-16 15:19:15,2026-12-16 15:33:39,female,38,29-38,West,Bayern,university_entrance,0.1616558367008662,0.08615,46,finished,
+27,2026-12-16 15:29:18,2026-12-16 15:43:57,male,22,18-28,West,Niedersachsen,university_entrance,0.20086469074049634,0.0838,46,finished,
+4,2026-12-16 15:33:39,2026-12-16 15:48:43,male,62,59-64,West,Schleswig-Holstein,intermediate_secondary,0.16659290282165223,0.05705,46,finished,
+5,2026-12-16 15:48:43,2026-12-16 15:52:13,female,37,29-38,East,Mecklenburg-Vorpommern,university_entrance,0.17385808939910746,0.01995,14,interrupted,Run interrupted by the user.
+28,2026-12-16 15:43:57,2026-12-16 15:52:14,male,55,49-58,West,Schleswig-Holstein,lower_secondary,0.16485236866463854,0.09065,25,interrupted,Run interrupted by the user.
