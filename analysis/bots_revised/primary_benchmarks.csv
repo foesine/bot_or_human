@@ -1,0 +1,26 @@
+Metric,Value,TP,FP,TN,FN,lower_95,upper_95,benchmark,definition,assessed,total
+"Accuracy",0.843809523809524,15,45,428,37,0.809879915954717,0.873807775446253,"schooling_job","Exploratory rule from OG: BIL_1 = 3 and ORIENT_4 = 2",524,525
+"Bot precision",0.25,15,45,428,37,0.147186073799004,0.378596355479544,"schooling_job","Exploratory rule from OG: BIL_1 = 3 and ORIENT_4 = 2",524,525
+"Bot recall",0.288461538461538,15,45,428,37,0.171296787330514,0.43075801461866,"schooling_job","Exploratory rule from OG: BIL_1 = 3 and ORIENT_4 = 2",524,525
+"Specificity",0.904862579281184,15,45,428,37,0.874772018728966,0.929758196091246,"schooling_job","Exploratory rule from OG: BIL_1 = 3 and ORIENT_4 = 2",524,525
+"F1",0.267857142857143,15,45,428,37,NA,NA,"schooling_job","Exploratory rule from OG: BIL_1 = 3 and ORIENT_4 = 2",524,525
+"Accuracy",0.817142857142857,42,86,387,10,0.781370016661387,0.849297557817701,"age_time","Training Youden cutoff, seconds > 20",525,525
+"Bot precision",0.328125,42,86,387,10,0.247755403678282,0.416653999085937,"age_time","Training Youden cutoff, seconds > 20",525,525
+"Bot recall",0.807692307692308,42,86,387,10,0.674658685283769,0.903732428447826,"age_time","Training Youden cutoff, seconds > 20",525,525
+"Specificity",0.818181818181818,42,86,387,10,0.780411301681036,0.851916526953152,"age_time","Training Youden cutoff, seconds > 20",525,525
+"F1",0.466666666666667,42,86,387,10,NA,NA,"age_time","Training Youden cutoff, seconds > 20",525,525
+"Accuracy",0.899047619047619,0,1,472,52,0.870035072771783,0.923462246267413,"speeding","Eligible page time below one third of the human training median, seconds 180.67",525,525
+"Bot precision",0,0,1,472,52,0,0.975,"speeding","Eligible page time below one third of the human training median, seconds 180.67",525,525
+"Bot recall",0,0,1,472,52,0,0.0684822087033196,"speeding","Eligible page time below one third of the human training median, seconds 180.67",525,525
+"Specificity",0.997885835095137,0,1,472,52,0.988277394745818,0.999946475411383,"speeding","Eligible page time below one third of the human training median, seconds 180.67",525,525
+"F1",0,0,1,472,52,NA,NA,"speeding","Eligible page time below one third of the human training median, seconds 180.67",525,525
+"Accuracy",0.822857142857143,1,42,431,51,0.787455761047416,0.854573566512646,"attention","ORIENT_9 responses 1-4 are failures, -99 is a pass",525,525
+"Bot precision",0.0232558139534884,1,42,431,51,0.000588612931593183,0.12289048270134,"attention","ORIENT_9 responses 1-4 are failures, -99 is a pass",525,525
+"Bot recall",0.0192307692307692,1,42,431,51,0.000486762415492083,0.102553544652118,"attention","ORIENT_9 responses 1-4 are failures, -99 is a pass",525,525
+"Specificity",0.911205073995772,1,42,431,51,0.881870637630849,0.935255280630288,"attention","ORIENT_9 responses 1-4 are failures, -99 is a pass",525,525
+"F1",0.0210526315789474,1,42,431,51,NA,NA,"attention","ORIENT_9 responses 1-4 are failures, -99 is a pass",525,525
+"Accuracy",0.885714285714286,2,10,463,50,0.855348557984719,0.911646222432138,"straightlining","Identical valid ratings on every trust item",519,525
+"Bot precision",0.166666666666667,2,10,463,50,0.0208625254600924,0.484137748685967,"straightlining","Identical valid ratings on every trust item",519,525
+"Bot recall",0.0384615384615385,2,10,463,50,0.00469228900927086,0.132128407276803,"straightlining","Identical valid ratings on every trust item",519,525
+"Specificity",0.978858350951374,2,10,463,50,0.961464241839029,0.989816310730862,"straightlining","Identical valid ratings on every trust item",519,525
+"F1",0.0625,2,10,463,50,NA,NA,"straightlining","Identical valid ratings on every trust item",519,525
