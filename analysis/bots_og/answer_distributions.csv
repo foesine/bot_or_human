@@ -1,0 +1,77 @@
+Feature,Response,Response_order,respondent_type,n,Share,Response_plot,Share_label
+"BIL_1
+Highest general schooling qualification","No qualification",1,"Human respondents",24,0.0101565806178587,"01___No qualification","1%"
+"BIL_1
+Highest general schooling qualification","No qualification",1,"Bots",0,0,"01___No qualification","0%"
+"BIL_1
+Highest general schooling qualification","Lower secondary",2,"Human respondents",195,0.0825222175201016,"02___Lower secondary","8%"
+"BIL_1
+Highest general schooling qualification","Lower secondary",2,"Bots",0,0,"02___Lower secondary","0%"
+"BIL_1
+Highest general schooling qualification","Intermediate secondary",3,"Human respondents",678,0.286923402454507,"03___Intermediate secondary","29%"
+"BIL_1
+Highest general schooling qualification","Intermediate secondary",3,"Bots",258,1,"03___Intermediate secondary","100%"
+"BIL_1
+Highest general schooling qualification","University entrance",4,"Human respondents",1466,0.620397799407533,"04___University entrance","62%"
+"BIL_1
+Highest general schooling qualification","University entrance",4,"Bots",0,0,"04___University entrance","0%"
+"ORIENT_4
+Importance of a recognized and respected job","Very important",1,"Human respondents",1299,0.550423728813559,"01___Very important","55%"
+"ORIENT_4
+Importance of a recognized and respected job","Very important",1,"Bots",0,0,"01___Very important","0%"
+"ORIENT_4
+Importance of a recognized and respected job","Rather important",2,"Human respondents",789,0.334322033898305,"02___Rather important","33%"
+"ORIENT_4
+Importance of a recognized and respected job","Rather important",2,"Bots",258,1,"02___Rather important","100%"
+"ORIENT_4
+Importance of a recognized and respected job","Rather unimportant",3,"Human respondents",243,0.102966101694915,"03___Rather unimportant","10%"
+"ORIENT_4
+Importance of a recognized and respected job","Rather unimportant",3,"Bots",0,0,"03___Rather unimportant","0%"
+"ORIENT_4
+Importance of a recognized and respected job","Not important",4,"Human respondents",29,0.0122881355932203,"04___Not important","1%"
+"ORIENT_4
+Importance of a recognized and respected job","Not important",4,"Bots",0,0,"04___Not important","0%"
+"VER_4
+Trust in politicians","0",0,"Human respondents",452,0.19176919813322,"00___0","19%"
+"VER_4
+Trust in politicians","0",0,"Bots",1,0.00387596899224806,"00___0","0.4%"
+"VER_4
+Trust in politicians","1",1,"Human respondents",175,0.0742469240560034,"01___1","7%"
+"VER_4
+Trust in politicians","1",1,"Bots",1,0.00387596899224806,"01___1","0.4%"
+"VER_4
+Trust in politicians","2",2,"Human respondents",250,0.106067034365719,"02___2","11%"
+"VER_4
+Trust in politicians","2",2,"Bots",1,0.00387596899224806,"02___2","0.4%"
+"VER_4
+Trust in politicians","3",3,"Human respondents",315,0.133644463300806,"03___3","13%"
+"VER_4
+Trust in politicians","3",3,"Bots",0,0,"03___3","0%"
+"VER_4
+Trust in politicians","4",4,"Human respondents",260,0.110309715740348,"04___4","11%"
+"VER_4
+Trust in politicians","4",4,"Bots",136,0.527131782945737,"04___4","53%"
+"VER_4
+Trust in politicians","5",5,"Human respondents",409,0.173525668222317,"05___5","17%"
+"VER_4
+Trust in politicians","5",5,"Bots",5,0.0193798449612403,"05___5","2%"
+"VER_4
+Trust in politicians","6",6,"Human respondents",248,0.105218498090793,"06___6","11%"
+"VER_4
+Trust in politicians","6",6,"Bots",10,0.0387596899224806,"06___6","4%"
+"VER_4
+Trust in politicians","7",7,"Human respondents",144,0.0610946117946542,"07___7","6%"
+"VER_4
+Trust in politicians","7",7,"Bots",2,0.00775193798449612,"07___7","0.8%"
+"VER_4
+Trust in politicians","8",8,"Human respondents",73,0.03097157403479,"08___8","3%"
+"VER_4
+Trust in politicians","8",8,"Bots",92,0.356589147286822,"08___8","36%"
+"VER_4
+Trust in politicians","9",9,"Human respondents",16,0.00678829019940602,"09___9","0.7%"
+"VER_4
+Trust in politicians","9",9,"Bots",5,0.0193798449612403,"09___9","2%"
+"VER_4
+Trust in politicians","10",10,"Human respondents",15,0.00636402206194315,"10___10","0.6%"
+"VER_4
+Trust in politicians","10",10,"Bots",5,0.0193798449612403,"10___10","2%"
