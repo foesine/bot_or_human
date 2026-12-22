@@ -1,0 +1,981 @@
+model,bot_fraction,Feature,mean_importance,top_predictor_share,top_five_share,top_ten_share
+"All response times","10%","duration_EVAL_VIG_3",0.217247915221974,0.24,0.7,0.86
+"All response times","10%","duration_EVAL_VIG_4",0.19981470927452,0.24,0.82,0.94
+"All response times","10%","duration_VER_6",0.145313792317255,0.24,0.64,0.9
+"All response times","10%","duration_ORIENT_6",0.12335036398921,0.2,0.58,0.96
+"All response times","10%","duration_EVAL_VIG_6",0.0746419578808837,0.04,0.4,0.64
+"All response times","10%","duration_VER_5",0.0602389666804732,0.04,0.28,0.52
+"All response times","10%","duration_ORIENT_9",0.0509621409721823,0,0.7,0.98
+"All response times","10%","duration_ORIENT_7",0.0404288297049582,0,0.26,0.7
+"All response times","10%","duration_STA",0.0206415747741032,0,0.12,0.46
+"All response times","10%","duration_VER_1",0.0119389077132224,0,0.08,0.78
+"All response times","10%","duration_EVAL_VIG_2",0.0104508269959622,0,0.12,0.18
+"All response times","10%","ERW_1_1_1_X2",0.0102014187402465,0,0.08,0.38
+"All response times","10%","duration_VER_7",0.00862060807699284,0,0.1,0.3
+"All response times","10%","duration_VER_4",0.00634133585826362,0,0.02,0.16
+"All response times","10%","duration_ORIENT_12",0.0034832931639523,0,0.04,0.14
+"All response times","10%","duration_EVAL_VIG_5",0.0029539558614751,0,0.02,0.1
+"All response times","10%","ORIENT_4",0.00186295475597222,0,0.02,0.16
+"All response times","10%","duration_VER_3",0.00115844811198249,0,0,0.08
+"All response times","10%","ORIENT_6",0.00115717736370828,0,0,0.08
+"All response times","10%","VER_6",0.00111083073669243,0,0.02,0.06
+"All response times","10%","duration_VIG_5",0.000993459784701663,0,0,0.1
+"All response times","10%","duration_OPEN_1",0.00069878775279547,0,0,0.06
+"All response times","10%","ERW_1_1_1_X1",0.000673742496971871,0,0,0.06
+"All response times","10%","ORIENT_5",0.000570209040993087,0,0,0.04
+"All response times","10%","duration_VIG_1",0.000564804209230376,0,0,0.06
+"All response times","10%","duration_BIL_1",0.000501359101181948,0,0,0.02
+"All response times","10%","duration_ALT",0.000436906773350865,0,0,0.02
+"All response times","10%","duration_VIG_3",0.000428976307833883,0,0,0.06
+"All response times","10%","duration_ORIENT_1",0.000379973669146081,0,0,0.02
+"All response times","10%","VER_7",0.000336299972882099,0,0,0
+"All response times","10%","duration_ORIENT_8",0.000291663182414978,0,0,0.02
+"All response times","10%","EVAL_VIG_2",0.000265700389840992,0,0,0.06
+"All response times","10%","duration_ERW_1",0.000245360296368105,0,0,0
+"All response times","10%","duration_VIG_8",0.000228764113098999,0,0,0
+"All response times","10%","duration_BULA",0.00018276716714148,0,0,0.02
+"All response times","10%","ORIENT_7",0.000182403166605639,0,0,0.02
+"All response times","10%","VER_4",0.000172061619841993,0,0,0
+"All response times","10%","duration_ORIENT_4",0.000118120782827083,0,0,0
+"All response times","10%","duration_VIG_6",0.000109727635655259,0,0,0
+"All response times","10%","ORIENT_3",0.000102089295854787,0,0,0.02
+"All response times","10%","duration_VIG_4",8.09289458630522e-05,0,0,0
+"All response times","10%","duration_VIG_7",7.73597554602291e-05,0,0,0
+"All response times","10%","duration_VIG_INTRO",7.63496099987218e-05,0,0,0
+"All response times","10%","duration_VIG_2",6.93687399939678e-05,0,0,0
+"All response times","10%","duration_ORIENT_11",5.52277437080719e-05,0,0,0
+"All response times","10%","EVAL_VIG_6",3.72091917552621e-05,0,0,0
+"All response times","10%","ORIENT_1",3.16867926362264e-05,0,0,0
+"All response times","10%","ORIENT_11",2.77806238033466e-05,0,0,0
+"All response times","10%","EVAL_VIG_3",2.56463589704102e-05,0,0,0
+"All response times","10%","duration_ORIENT_10",1.76984965248508e-05,0,0,0
+"All response times","10%","duration_SURVEY_START",1.76514482817971e-05,0,0,0
+"All response times","10%","VER_5",1.69026755867025e-05,0,0,0
+"All response times","10%","EVAL_VIG_5",1.48766606612844e-05,0,0,0
+"All response times","10%","duration_BIL_2",1.05100583603652e-05,0,0,0
+"All response times","10%","VER_1",7.64661209378356e-06,0,0,0
+"All response times","10%","ALTa",6.09295019044433e-06,0,0,0
+"All response times","10%","ORIENT_12",4.7318794559558e-06,0,0,0
+"All response times","10%","duration_EVAL_VIG_1",3.73741362059723e-06,0,0,0
+"All response times","10%","duration_ERW_1_1_2",3.61960087032751e-06,0,0,0
+"All response times","10%","duration_ERW_1_1_1",2.43097880641992e-06,0,0,0
+"All response times","10%","duration_GES",2.01528892570704e-06,0,0,0
+"All response times","10%","ALTb",1.9545606061506e-06,0,0,0
+"All response times","10%","VER_3",1.47200750114643e-06,0,0,0
+"All response times","10%","duration_ORIENT_5",1.06528901094848e-06,0,0,0
+"All response times","10%","ORIENT_9",9.57410717866156e-07,0,0,0
+"All response times","10%","BULA_Sachsen",7.801586054069e-07,0,0,0
+"All response times","10%","duration_VER_2",5.78344706140593e-07,0,0,0
+"All response times","10%","ORIENT_10",2.4845009867075e-07,0,0,0
+"All response times","10%","duration_ORIENT_3",1.82346501720082e-07,0,0,0
+"All response times","10%","BULA_Berlin",1.04653918023819e-07,0,0,0
+"All response times","100%","duration_EVAL_VIG_4",0.415740224270164,0.88,1,1
+"All response times","100%","duration_ORIENT_6",0.165392229079748,0.08,0.96,1
+"All response times","100%","duration_EVAL_VIG_3",0.101739246825873,0.04,0.82,1
+"All response times","100%","duration_EVAL_VIG_6",0.0813131960392822,0,0.64,0.94
+"All response times","100%","duration_ORIENT_9",0.0722577748270057,0,0.92,1
+"All response times","100%","duration_VER_6",0.0652226342271791,0,0.6,0.94
+"All response times","100%","duration_ORIENT_7",0.0262508206942273,0,0.06,1
+"All response times","100%","ORIENT_4",0.0135420824770338,0,0,0.76
+"All response times","100%","duration_VER_1",0.00990467448921769,0,0,0.76
+"All response times","100%","duration_VER_5",0.0096988661556399,0,0,0.62
+"All response times","100%","duration_STA",0.0086823181461443,0,0,0.64
+"All response times","100%","VER_5",0.00325570478364419,0,0,0.06
+"All response times","100%","ERW_1_1_1_X1",0.00304651494891915,0,0,0.08
+"All response times","100%","VER_6",0.00267430163842617,0,0,0.06
+"All response times","100%","duration_EVAL_VIG_2",0.00206858264516047,0,0,0.02
+"All response times","100%","duration_VER_7",0.00198494883454209,0,0,0.04
+"All response times","100%","duration_ERW_1_1_2",0.00125474001647147,0,0,0.02
+"All response times","100%","duration_ORIENT_8",0.0010856861527405,0,0,0
+"All response times","100%","EVAL_VIG_6",0.0010567449966695,0,0,0.02
+"All response times","100%","ORIENT_7",0.000938664010083461,0,0,0
+"All response times","100%","ALTb",0.000841214195891197,0,0,0
+"All response times","100%","ORIENT_6",0.000776649686578533,0,0,0
+"All response times","100%","duration_ORIENT_1",0.000671289033379188,0,0,0
+"All response times","100%","VER_4",0.000668118340821313,0,0,0
+"All response times","100%","duration_ORIENT_12",0.000657949980203579,0,0,0.02
+"All response times","100%","duration_VER_4",0.000656072716302623,0,0,0
+"All response times","100%","duration_OPEN_1",0.000614514016657897,0,0,0
+"All response times","100%","duration_VIG_3",0.000527355551295634,0,0,0
+"All response times","100%","duration_ALT",0.000513339354883309,0,0,0
+"All response times","100%","ORIENT_3",0.000496400417766614,0,0,0
+"All response times","100%","ORIENT_9",0.000461236460159435,0,0,0
+"All response times","100%","VER_1",0.000433203807468933,0,0,0
+"All response times","100%","ERW_1_1_1_X2",0.000431292705083907,0,0,0
+"All response times","100%","duration_BIL_2",0.000424053762756055,0,0,0
+"All response times","100%","VER_3",0.000414832872872482,0,0,0
+"All response times","100%","duration_VIG_5",0.000380745680650874,0,0,0
+"All response times","100%","duration_VER_3",0.000331646345753974,0,0,0
+"All response times","100%","ORIENT_11",0.00032583862204204,0,0,0
+"All response times","100%","BIL_1_X1",0.000306426984212277,0,0,0
+"All response times","100%","duration_BIL_1",0.000305526089114958,0,0,0
+"All response times","100%","AGE_OCT25",0.000279661204726165,0,0,0
+"All response times","100%","ORIENT_5",0.000206610707056931,0,0,0
+"All response times","100%","EVAL_VIG_2",0.000178930604734134,0,0,0
+"All response times","100%","BULA_Thüringen",0.000171706258094724,0,0,0
+"All response times","100%","BULA_Saarland",0.000165786777075658,0,0,0
+"All response times","100%","BULA_Schleswig.Holstein",0.000151525403996716,0,0,0
+"All response times","100%","duration_ORIENT_4",0.000135996834276394,0,0,0
+"All response times","100%","duration_VIG_1",0.000135429274949647,0,0,0.02
+"All response times","100%","duration_VIG_8",0.000112231033276959,0,0,0
+"All response times","100%","VER_7",9.81341384826868e-05,0,0,0
+"All response times","100%","ERW_1_1_2_X3",9.44103783678528e-05,0,0,0
+"All response times","100%","duration_ERW_1",9.26646855844091e-05,0,0,0
+"All response times","100%","ORIENT_1",7.59750910275535e-05,0,0,0
+"All response times","100%","BULA_Hamburg",5.61822178390162e-05,0,0,0
+"All response times","100%","duration_GES",5.35477878921116e-05,0,0,0
+"All response times","100%","duration_VIG_4",5.15323546743751e-05,0,0,0
+"All response times","100%","BULA_Bremen",4.95639771397235e-05,0,0,0
+"All response times","100%","duration_VIG_6",4.67122506687449e-05,0,0,0
+"All response times","100%","duration_VIG_2",4.61298065520721e-05,0,0,0
+"All response times","100%","duration_ERW_1_1_1",4.36714684564806e-05,0,0,0
+"All response times","100%","ALTa",4.33410003094583e-05,0,0,0
+"All response times","100%","ORIENT_12",3.94011002512722e-05,0,0,0
+"All response times","100%","EVAL_VIG_3",3.47447902236122e-05,0,0,0
+"All response times","100%","duration_VIG_7",3.36828426407877e-05,0,0,0
+"All response times","100%","duration_ORIENT_2",3.21814815520456e-05,0,0,0
+"All response times","100%","duration_BULA",3.0967892728074e-05,0,0,0
+"All response times","100%","duration_ORIENT_11",3.03226405892017e-05,0,0,0
+"All response times","100%","duration_ORIENT_3",1.99504468020122e-05,0,0,0
+"All response times","100%","ORIENT_2",1.97307208291811e-05,0,0,0
+"All response times","100%","ORIENT_8",1.74917230085653e-05,0,0,0
+"All response times","100%","EVAL_VIG_1",1.7178718182181e-05,0,0,0
+"All response times","100%","duration_VER_2",1.35877040844943e-05,0,0,0
+"All response times","100%","VER_2",1.22233565027995e-05,0,0,0
+"All response times","100%","duration_EVAL_VIG_5",1.16142464904105e-05,0,0,0
+"All response times","100%","ERW_1_X4",1.02992353884426e-05,0,0,0
+"All response times","100%","ERW_1_1_2_X.98",7.75880852006194e-06,0,0,0
+"All response times","100%","duration_EVAL_VIG_1",6.65937662850757e-06,0,0,0
+"All response times","100%","duration_SURVEY_START",6.52203094291241e-06,0,0,0
+"All response times","100%","OPEN_1_words",5.96736425429224e-06,0,0,0
+"All response times","100%","duration_ORIENT_10",5.76455793480081e-06,0,0,0
+"All response times","100%","BULA_Niedersachsen",2.80796826277439e-06,0,0,0
+"All response times","100%","duration_ORIENT_5",1.04301561187037e-06,0,0,0
+"All response times","100%","STA_X1",8.2590429212081e-07,0,0,0
+"All response times","100%","ORIENT_10",7.71507940147383e-07,0,0,0
+"All response times","100%","EVAL_VIG_5",4.15406295592046e-07,0,0,0
+"All response times","100%","duration_VIG_INTRO",2.59948620655348e-07,0,0,0
+"All response times","100%","BIL_1_X2",2.22964194759821e-07,0,0,0
+"All response times","100%","BIL_1_X3",1.39802799976722e-07,0,0,0
+"All response times","100%","BULA_Brandenburg",5.93071803093189e-08,0,0,0
+"All response times","20%","duration_EVAL_VIG_4",0.295257729467833,0.42,0.86,0.9
+"All response times","20%","duration_VER_6",0.158840423763024,0.2,0.68,0.86
+"All response times","20%","duration_EVAL_VIG_3",0.141924920009513,0.12,0.62,0.86
+"All response times","20%","duration_ORIENT_6",0.126632613487249,0.12,0.86,1
+"All response times","20%","duration_EVAL_VIG_6",0.0777252223578162,0.04,0.54,0.86
+"All response times","20%","duration_ORIENT_7",0.042266908065522,0.04,0.28,0.88
+"All response times","20%","duration_VER_5",0.040989790525356,0.04,0.22,0.56
+"All response times","20%","duration_STA",0.0109976180498047,0.02,0.04,0.34
+"All response times","20%","duration_ORIENT_9",0.0617822779951291,0,0.72,1
+"All response times","20%","duration_VER_1",0.011560175078427,0,0.04,0.84
+"All response times","20%","duration_VER_7",0.0099222369818093,0,0.12,0.42
+"All response times","20%","duration_EVAL_VIG_2",0.00327948298301968,0,0.02,0.04
+"All response times","20%","ORIENT_4",0.002540900538391,0,0,0.22
+"All response times","20%","VER_5",0.00239015891179048,0,0,0.12
+"All response times","20%","ORIENT_6",0.00201396461686972,0,0,0.14
+"All response times","20%","ERW_1_1_1_X1",0.00159303656938518,0,0,0.16
+"All response times","20%","duration_ORIENT_12",0.00124295809307182,0,0,0.16
+"All response times","20%","duration_VIG_5",0.000940334055663981,0,0,0.08
+"All response times","20%","VER_4",0.000889487590169188,0,0,0.04
+"All response times","20%","duration_ORIENT_8",0.000815187306001537,0,0,0.06
+"All response times","20%","ERW_1_1_1_X2",0.000605291056846993,0,0,0.02
+"All response times","20%","duration_VIG_1",0.000488739413966214,0,0,0.08
+"All response times","20%","duration_VIG_7",0.00041123377599179,0,0,0.06
+"All response times","20%","duration_OPEN_1",0.000407293123631027,0,0,0.04
+"All response times","20%","duration_VIG_8",0.000379430315844566,0,0,0.04
+"All response times","20%","ORIENT_7",0.000373279137798101,0,0,0
+"All response times","20%","duration_VER_4",0.000335884553403172,0,0,0.04
+"All response times","20%","duration_VIG_3",0.00032655208435534,0,0,0.04
+"All response times","20%","duration_VER_3",0.000275131601129567,0,0,0
+"All response times","20%","duration_ORIENT_1",0.000245221989170798,0,0,0
+"All response times","20%","EVAL_VIG_2",0.000196457050853496,0,0,0.02
+"All response times","20%","VER_3",0.000196275534525907,0,0,0
+"All response times","20%","ORIENT_3",0.000169838960637156,0,0,0.02
+"All response times","20%","BULA_Bremen",0.000148076978031831,0,0,0
+"All response times","20%","duration_VIG_2",0.000145529233764984,0,0,0
+"All response times","20%","duration_ERW_1",0.000137273347628125,0,0,0
+"All response times","20%","duration_ALT",0.000125635194956169,0,0,0
+"All response times","20%","duration_VIG_4",0.000125589216680544,0,0,0
+"All response times","20%","VER_6",0.000115212090962247,0,0,0.02
+"All response times","20%","duration_EVAL_VIG_5",0.000108795118273568,0,0,0.02
+"All response times","20%","VER_7",0.000102382561672555,0,0,0
+"All response times","20%","EVAL_VIG_6",9.64364046590663e-05,0,0,0.02
+"All response times","20%","duration_BULA",9.63008285758445e-05,0,0,0.02
+"All response times","20%","duration_ERW_1_1_2",8.98982679810686e-05,0,0,0
+"All response times","20%","VER_1",8.66036128926807e-05,0,0,0
+"All response times","20%","EVAL_VIG_3",7.49996092956911e-05,0,0,0
+"All response times","20%","ERW_1_1_2_X3",6.68093030907733e-05,0,0,0
+"All response times","20%","AGE_OCT25",4.56728736013598e-05,0,0,0
+"All response times","20%","ORIENT_9",4.54749051014649e-05,0,0,0
+"All response times","20%","ALTb",4.15687389456451e-05,0,0,0
+"All response times","20%","ORIENT_11",3.89326441741106e-05,0,0,0
+"All response times","20%","ORIENT_5",3.57353552388538e-05,0,0,0
+"All response times","20%","ORIENT_1",3.45541917877853e-05,0,0,0
+"All response times","20%","duration_ORIENT_4",3.30385559025327e-05,0,0,0
+"All response times","20%","duration_BIL_1",2.87727401406286e-05,0,0,0
+"All response times","20%","duration_VIG_6",2.53446067159582e-05,0,0,0
+"All response times","20%","duration_ORIENT_11",2.18548598146019e-05,0,0,0
+"All response times","20%","BULA_Rheinland.Pfalz",1.83254651912196e-05,0,0,0
+"All response times","20%","BIL_1_X2",1.69962330428662e-05,0,0,0
+"All response times","20%","ORIENT_2",1.6212141779716e-05,0,0,0
+"All response times","20%","BULA_Saarland",1.37796121311361e-05,0,0,0
+"All response times","20%","BULA_Hamburg",9.27623624931304e-06,0,0,0
+"All response times","20%","ORIENT_12",7.13860160093644e-06,0,0,0
+"All response times","20%","duration_BIL_2",6.96491751984108e-06,0,0,0
+"All response times","20%","duration_VER_2",6.76177071555791e-06,0,0,0
+"All response times","20%","duration_EVAL_VIG_1",5.70091888095543e-06,0,0,0
+"All response times","20%","EVAL_VIG_1",4.77091748423223e-06,0,0,0
+"All response times","20%","ALTa",4.65390262395805e-06,0,0,0
+"All response times","20%","ERW_1_1_2_X.98",6.47171244055267e-07,0,0,0
+"All response times","20%","duration_VIG_INTRO",6.2642305599457e-07,0,0,0
+"All response times","20%","duration_ERW_1_1_1",5.69122802199562e-07,0,0,0
+"All response times","20%","GES_X2",3.37469869018782e-07,0,0,0
+"All response times","20%","STA_X1",3.19806004103979e-07,0,0,0
+"All response times","20%","duration_ORIENT_5",1.76752871863123e-07,0,0,0
+"All response times","20%","duration_SURVEY_START",9.49813104808253e-08,0,0,0
+"All response times","20%","OPEN_1_words",6.68553879005821e-08,0,0,0
+"All response times","20%","ORIENT_8",3.44163459459014e-08,0,0,0
+"All response times","50%","duration_EVAL_VIG_4",0.362102882597002,0.54,0.96,0.96
+"All response times","50%","duration_ORIENT_6",0.213275018796916,0.32,0.9,0.98
+"All response times","50%","duration_VER_6",0.0956253854485345,0.06,0.62,0.86
+"All response times","50%","duration_EVAL_VIG_6",0.0838102470456763,0.06,0.62,0.88
+"All response times","50%","duration_EVAL_VIG_3",0.0860716298933967,0.02,0.62,0.84
+"All response times","50%","duration_ORIENT_9",0.0668566404174869,0,0.82,1
+"All response times","50%","duration_ORIENT_7",0.0206322921938554,0,0.16,0.84
+"All response times","50%","duration_VER_5",0.0196818537369571,0,0.18,0.62
+"All response times","50%","duration_VER_1",0.00919542024523264,0,0.04,0.7
+"All response times","50%","ORIENT_4",0.00901001848212192,0,0.02,0.58
+"All response times","50%","duration_STA",0.00592223534659188,0,0.04,0.44
+"All response times","50%","ERW_1_1_1_X1",0.00363372767937418,0,0,0.3
+"All response times","50%","duration_VER_7",0.00332522590820642,0,0,0.14
+"All response times","50%","VER_5",0.00330475653968108,0,0,0.22
+"All response times","50%","duration_EVAL_VIG_2",0.00178861790865423,0,0,0.06
+"All response times","50%","ORIENT_6",0.00162629621091537,0,0,0.1
+"All response times","50%","duration_ERW_1_1_2",0.000978668902467121,0,0,0.04
+"All response times","50%","VER_4",0.000968527008751465,0,0,0.04
+"All response times","50%","ORIENT_7",0.000888835148864473,0,0.02,0.06
+"All response times","50%","duration_ORIENT_12",0.000854887403245025,0,0,0.04
+"All response times","50%","VER_6",0.000836267102746404,0,0,0.02
+"All response times","50%","duration_ORIENT_8",0.000774431017988799,0,0,0.04
+"All response times","50%","duration_VIG_5",0.000751265701308165,0,0,0.04
+"All response times","50%","duration_OPEN_1",0.000575075813995549,0,0,0
+"All response times","50%","duration_VER_3",0.000508544348528421,0,0,0.02
+"All response times","50%","duration_VIG_3",0.00045379433474373,0,0,0.02
+"All response times","50%","ALTb",0.000437471485899201,0,0,0.04
+"All response times","50%","VER_1",0.000391298286773315,0,0,0.02
+"All response times","50%","EVAL_VIG_6",0.00036987270691952,0,0,0
+"All response times","50%","BIL_1_X1",0.000364417045789697,0,0,0.04
+"All response times","50%","duration_VER_4",0.000349931325228647,0,0,0
+"All response times","50%","ORIENT_3",0.000325208202353517,0,0,0
+"All response times","50%","AGE_OCT25",0.000325036707154991,0,0,0
+"All response times","50%","duration_VIG_1",0.000312169458414264,0,0,0.04
+"All response times","50%","VER_3",0.000302361447025563,0,0,0.02
+"All response times","50%","duration_ALT",0.000255608996500764,0,0,0
+"All response times","50%","duration_ORIENT_1",0.000250735403587882,0,0,0
+"All response times","50%","BULA_Saarland",0.000249638121392464,0,0,0
+"All response times","50%","EVAL_VIG_2",0.000213443457460884,0,0,0
+"All response times","50%","ORIENT_9",0.000194240795454478,0,0,0
+"All response times","50%","ORIENT_11",0.000194042147316319,0,0,0
+"All response times","50%","ERW_1_1_1_X2",0.00017892811020364,0,0,0
+"All response times","50%","duration_ORIENT_4",0.000138772927879014,0,0,0
+"All response times","50%","duration_ERW_1",0.000127238779874673,0,0,0
+"All response times","50%","ORIENT_5",0.000122127116217235,0,0,0
+"All response times","50%","duration_ERW_1_1_1",0.000121072709422619,0,0,0
+"All response times","50%","EVAL_VIG_3",0.000116487380816822,0,0,0
+"All response times","50%","duration_VIG_8",0.000114598954900526,0,0,0
+"All response times","50%","VER_7",0.000114562513977622,0,0,0
+"All response times","50%","BULA_Schleswig.Holstein",8.12179649948529e-05,0,0,0
+"All response times","50%","BULA_Hamburg",7.83381623824758e-05,0,0,0
+"All response times","50%","ERW_1_1_2_X3",6.45999940340319e-05,0,0,0
+"All response times","50%","BULA_Bremen",5.6994296539383e-05,0,0,0
+"All response times","50%","duration_BIL_1",5.543195696706e-05,0,0,0
+"All response times","50%","duration_VIG_4",5.51565123380495e-05,0,0,0
+"All response times","50%","duration_VIG_6",5.48636984728755e-05,0,0,0
+"All response times","50%","duration_BULA",5.17918832625492e-05,0,0,0
+"All response times","50%","duration_EVAL_VIG_5",4.62655807382854e-05,0,0,0
+"All response times","50%","ALTa",4.42070166514501e-05,0,0,0
+"All response times","50%","duration_BIL_2",4.3891927596848e-05,0,0,0
+"All response times","50%","ORIENT_1",3.6724952867033e-05,0,0,0
+"All response times","50%","duration_EVAL_VIG_1",3.58273929487977e-05,0,0,0
+"All response times","50%","duration_GES",3.54761315247884e-05,0,0,0
+"All response times","50%","BULA_Thüringen",3.43453285547381e-05,0,0,0
+"All response times","50%","duration_VIG_2",3.38733142617949e-05,0,0,0
+"All response times","50%","duration_VIG_7",2.77369954721091e-05,0,0,0
+"All response times","50%","ORIENT_10",1.71931914849567e-05,0,0,0
+"All response times","50%","duration_ORIENT_11",1.66881738170181e-05,0,0,0
+"All response times","50%","duration_SURVEY_START",1.60977415815989e-05,0,0,0
+"All response times","50%","EVAL_VIG_1",1.60922079532611e-05,0,0,0
+"All response times","50%","ORIENT_2",1.49766923831606e-05,0,0,0
+"All response times","50%","ORIENT_12",1.35853885628916e-05,0,0,0
+"All response times","50%","duration_VER_2",1.22688663152453e-05,0,0,0
+"All response times","50%","BULA_Sachsen",1.1859129304936e-05,0,0,0
+"All response times","50%","duration_ORIENT_3",9.24516049424514e-06,0,0,0
+"All response times","50%","BIL_1_X2",8.25193008085233e-06,0,0,0
+"All response times","50%","duration_VIG_INTRO",1.9278330107194e-06,0,0,0
+"All response times","50%","STA_X1",8.66457698648879e-07,0,0,0
+"All response times","50%","STA_X2",5.94215306029858e-07,0,0,0
+"All response times","50%","ERW_1_X4",5.6279909700596e-07,0,0,0
+"All response times","50%","duration_ORIENT_2",3.67767452982104e-07,0,0,0
+"All response times","50%","duration_ORIENT_5",3.52519532309916e-07,0,0,0
+"All response times","50%","duration_ORIENT_10",2.41548955169256e-07,0,0,0
+"All response times","50%","VER_2",1.17539109731256e-07,0,0,0
+"All response times","50%","GES_X1",8.29920049747554e-08,0,0,0
+"All response times","50%","BULA_Hessen",7.54224411805995e-08,0,0,0
+"Answers only","10%","ERW_1_1_1_X2",0.201299055551803,0.38,0.74,0.9
+"Answers only","10%","ORIENT_6",0.173108975996848,0.36,0.86,1
+"Answers only","10%","ORIENT_5",0.069661420004702,0.08,0.4,0.74
+"Answers only","10%","VER_6",0.0583405131448068,0.08,0.24,0.38
+"Answers only","10%","ERW_1_1_1_X1",0.0922962632906807,0.04,0.7,0.94
+"Answers only","10%","VER_7",0.0311252809771756,0.04,0.28,0.28
+"Answers only","10%","ORIENT_4",0.080335732029014,0.02,0.72,0.96
+"Answers only","10%","VER_4",0.046967144606596,0,0.38,0.7
+"Answers only","10%","EVAL_VIG_6",0.0376584292836478,0,0.1,0.9
+"Answers only","10%","EVAL_VIG_3",0.0354956287417796,0,0.1,0.74
+"Answers only","10%","EVAL_VIG_2",0.028462522046596,0,0.14,0.58
+"Answers only","10%","VER_5",0.0264573821762533,0,0.08,0.46
+"Answers only","10%","ORIENT_3",0.0219695580852489,0,0.08,0.4
+"Answers only","10%","ERW_1_1_2_X3",0.0203907087832545,0,0.08,0.44
+"Answers only","10%","ORIENT_7",0.0160413903728272,0,0.02,0.22
+"Answers only","10%","ORIENT_11",0.00775243185278421,0,0,0.06
+"Answers only","10%","ORIENT_8",0.00591774287131936,0,0,0.02
+"Answers only","10%","BULA_Bremen",0.00562070284846545,0,0.06,0.08
+"Answers only","10%","VER_1",0.00535882940247665,0,0,0.04
+"Answers only","10%","VER_2",0.00445948849239165,0,0,0.02
+"Answers only","10%","ORIENT_1",0.00300828437484179,0,0,0.04
+"Answers only","10%","BULA_Schleswig.Holstein",0.00264998206556309,0,0,0
+"Answers only","10%","ALTb",0.00246364238663843,0,0,0
+"Answers only","10%","VER_3",0.00221788951209532,0,0,0
+"Answers only","10%","ORIENT_9",0.00219067731730362,0,0.02,0.02
+"Answers only","10%","AGE_OCT25",0.00209844803518718,0,0,0
+"Answers only","10%","BIL_1_X2",0.00186633873191305,0,0,0.02
+"Answers only","10%","BIL_1_X1",0.00158753646106727,0,0,0.02
+"Answers only","10%","ERW_1_X1",0.00149546276783137,0,0,0.02
+"Answers only","10%","ALTa",0.00130704782086797,0,0,0
+"Answers only","10%","ERW_1_X4",0.00105882873789432,0,0,0
+"Answers only","10%","ORIENT_10",0.000939684565542124,0,0,0
+"Answers only","10%","BIL_1_X4",0.000902775875982893,0,0,0
+"Answers only","10%","BULA_Hamburg",0.000759615669711948,0,0,0
+"Answers only","10%","BULA_Thüringen",0.000654597427519985,0,0,0
+"Answers only","10%","BULA_Saarland",0.00064870833628288,0,0,0.02
+"Answers only","10%","BULA_Sachsen.Anhalt",0.000609663399385357,0,0,0
+"Answers only","10%","EVAL_VIG_5",0.000506093674333141,0,0,0
+"Answers only","10%","BIL_1_X3",0.000447933993335809,0,0,0
+"Answers only","10%","ERW_1_1_2_X.98",0.000445850056821058,0,0,0
+"Answers only","10%","BULA_Brandenburg",0.000398484793554486,0,0,0
+"Answers only","10%","ORIENT_12",0.000370590543717315,0,0,0
+"Answers only","10%","BULA_Sachsen",0.000347330728723766,0,0,0
+"Answers only","10%","BULA_Mecklenburg.Vorpommern",0.000330161856088149,0,0,0
+"Answers only","10%","ORIENT_2",0.000321533642791001,0,0,0
+"Answers only","10%","BULA_Niedersachsen",0.000235085595039508,0,0,0
+"Answers only","10%","GES_X1",0.000211794019857392,0,0,0
+"Answers only","10%","EVAL_VIG_4",0.000144229241691038,0,0,0
+"Answers only","10%","BULA_Berlin",0.000137809278645226,0,0,0
+"Answers only","10%","BULA_Hessen",0.000129701748491461,0,0,0
+"Answers only","10%","EVAL_VIG_1",0.000125756765626894,0,0,0
+"Answers only","10%","BULA_Nordrhein.Westfalen",0.00011879712986945,0,0,0
+"Answers only","10%","OPEN_1_words",8.34267663315051e-05,0,0,0
+"Answers only","10%","BULA_Rheinland.Pfalz",8.30979796132014e-05,0,0,0
+"Answers only","10%","BULA_Bayern",7.46215894625686e-05,0,0,0
+"Answers only","10%","OPEN_1_characters",7.14238280231137e-05,0,0,0
+"Answers only","10%","GES_X2",6.24955618104363e-05,0,0,0
+"Answers only","10%","BIL_2_X3",5.12162249894132e-05,0,0,0
+"Answers only","10%","BIL_2_X2",3.87832761140622e-05,0,0,0
+"Answers only","10%","BULA_Baden.Württemberg",3.61385569941331e-05,0,0,0
+"Answers only","10%","STA_X1",3.06719621530383e-05,0,0,0
+"Answers only","10%","ERW_1_1_1_X.98",1.29748865609886e-05,0,0,0
+"Answers only","10%","OPEN_1_answered",2.38540866601047e-06,0,0,0
+"Answers only","10%","BIL_2_X1",1.87083891515783e-06,0,0,0
+"Answers only","10%","ERW_1_X2",1.35600748142071e-06,0,0,0
+"Answers only","100%","ERW_1_1_1_X2",0.242435191054409,0.74,1,1
+"Answers only","100%","ORIENT_6",0.182864314406518,0.26,1,1
+"Answers only","100%","ORIENT_4",0.108836270570592,0,1,1
+"Answers only","100%","ERW_1_1_2_X3",0.0773243839957895,0,0.9,1
+"Answers only","100%","ERW_1_1_1_X1",0.0681727935479065,0,0.64,1
+"Answers only","100%","EVAL_VIG_6",0.0482096058101875,0,0.16,1
+"Answers only","100%","VER_4",0.042173828805796,0,0.16,0.92
+"Answers only","100%","ORIENT_3",0.0413636820027082,0,0.06,1
+"Answers only","100%","EVAL_VIG_3",0.0364497618243975,0,0,0.92
+"Answers only","100%","ORIENT_5",0.0349423049035056,0,0.08,0.7
+"Answers only","100%","ORIENT_7",0.0186395587003418,0,0,0.18
+"Answers only","100%","EVAL_VIG_2",0.0181770728270343,0,0,0.12
+"Answers only","100%","ORIENT_8",0.0126783153399572,0,0,0.06
+"Answers only","100%","ERW_1_X4",0.0123489597704039,0,0,0.1
+"Answers only","100%","VER_6",0.0122987474884377,0,0,0
+"Answers only","100%","ORIENT_11",0.0108448474826761,0,0,0
+"Answers only","100%","VER_5",0.00645520286332615,0,0,0
+"Answers only","100%","VER_2",0.00372161642875828,0,0,0
+"Answers only","100%","VER_7",0.00359331291541075,0,0,0
+"Answers only","100%","VER_3",0.00319207207963774,0,0,0
+"Answers only","100%","VER_1",0.00316461111865554,0,0,0
+"Answers only","100%","ERW_1_1_2_X.98",0.00220739062224906,0,0,0
+"Answers only","100%","ALTb",0.00148900584552372,0,0,0
+"Answers only","100%","BULA_Mecklenburg.Vorpommern",0.00144513416409529,0,0,0
+"Answers only","100%","ALTa",0.00104094756886919,0,0,0
+"Answers only","100%","AGE_OCT25",0.00101874967750655,0,0,0
+"Answers only","100%","BIL_1_X4",0.00089456471021635,0,0,0
+"Answers only","100%","ORIENT_2",0.000554878074092248,0,0,0
+"Answers only","100%","BULA_Hamburg",0.000518229225811731,0,0,0
+"Answers only","100%","BULA_Schleswig.Holstein",0.000308222987364723,0,0,0
+"Answers only","100%","BIL_2_X1",0.00029704525105511,0,0,0
+"Answers only","100%","GES_X1",0.000276638134048032,0,0,0
+"Answers only","100%","EVAL_VIG_5",0.000276485857652143,0,0,0
+"Answers only","100%","BULA_Niedersachsen",0.000268462506578,0,0,0
+"Answers only","100%","BIL_1_X2",0.000266213489729651,0,0,0
+"Answers only","100%","BIL_1_X3",0.000216519459970005,0,0,0
+"Answers only","100%","ORIENT_9",0.000196995322676167,0,0,0
+"Answers only","100%","ORIENT_1",0.000157873868175875,0,0,0
+"Answers only","100%","BULA_Sachsen.Anhalt",7.3062358244e-05,0,0,0
+"Answers only","100%","GES_X2",6.69666033498096e-05,0,0,0
+"Answers only","100%","ERW_1_X1",5.80951648765831e-05,0,0,0
+"Answers only","100%","EVAL_VIG_1",4.62952779851362e-05,0,0,0
+"Answers only","100%","ORIENT_12",4.48126318301934e-05,0,0,0
+"Answers only","100%","EVAL_VIG_4",4.31548922755303e-05,0,0,0
+"Answers only","100%","BIL_1_X1",4.19630733311236e-05,0,0,0
+"Answers only","100%","BULA_Saarland",3.758766296769e-05,0,0,0
+"Answers only","100%","ERW_1_1_2_X1",3.64474298103131e-05,0,0,0
+"Answers only","100%","ERW_1_1_1_X.98",3.19498426671823e-05,0,0,0
+"Answers only","100%","BULA_Rheinland.Pfalz",2.75585880217392e-05,0,0,0
+"Answers only","100%","BIL_2_X3",2.61070154618588e-05,0,0,0
+"Answers only","100%","STA_X1",2.58846210294057e-05,0,0,0
+"Answers only","100%","BULA_Bremen",1.92960598636746e-05,0,0,0
+"Answers only","100%","BULA_Bayern",1.86375409451897e-05,0,0,0
+"Answers only","100%","BIL_2_X2",1.69780572078088e-05,0,0,0
+"Answers only","100%","ORIENT_10",1.4768396603032e-05,0,0,0
+"Answers only","100%","OPEN_1_words",1.17025924865512e-05,0,0,0
+"Answers only","100%","STA_X2",9.24862102306825e-06,0,0,0
+"Answers only","100%","BULA_Nordrhein.Westfalen",7.08065625470529e-06,0,0,0
+"Answers only","100%","BULA_Baden.Württemberg",5.60045387400405e-06,0,0,0
+"Answers only","100%","BULA_Brandenburg",5.30280306055922e-06,0,0,0
+"Answers only","100%","OPEN_1_characters",5.0643285172102e-06,0,0,0
+"Answers only","100%","BULA_Hessen",2.62209375012231e-06,0,0,0
+"Answers only","100%","BULA_Thüringen",1.96419884703845e-06,0,0,0
+"Answers only","100%","OPEN_1_answered",1.34565525440694e-06,0,0,0
+"Answers only","100%","BULA_Berlin",6.92678399885097e-07,0,0,0
+"Answers only","20%","ERW_1_1_1_X2",0.207237001371181,0.48,0.84,0.96
+"Answers only","20%","ORIENT_6",0.176145774998611,0.46,0.92,0.98
+"Answers only","20%","ERW_1_1_1_X1",0.0843658371440806,0.02,0.72,0.92
+"Answers only","20%","ORIENT_5",0.0674375894458745,0.02,0.46,0.68
+"Answers only","20%","VER_6",0.0362357653534128,0.02,0.16,0.34
+"Answers only","20%","ORIENT_4",0.0937364217535754,0,0.84,1
+"Answers only","20%","VER_4",0.050025595569533,0,0.38,0.68
+"Answers only","20%","ERW_1_1_2_X3",0.0484945135184478,0,0.4,0.78
+"Answers only","20%","EVAL_VIG_6",0.041048754536633,0,0.12,0.98
+"Answers only","20%","EVAL_VIG_3",0.0409898806291075,0,0.08,0.88
+"Answers only","20%","ORIENT_3",0.0284963689488049,0,0.02,0.68
+"Answers only","20%","EVAL_VIG_2",0.0234152118322201,0,0.02,0.36
+"Answers only","20%","VER_5",0.0174128931298141,0,0.02,0.26
+"Answers only","20%","ORIENT_7",0.0168180631456601,0,0,0.24
+"Answers only","20%","VER_7",0.0112667521265338,0,0.02,0.14
+"Answers only","20%","ORIENT_11",0.0107094025772647,0,0,0.08
+"Answers only","20%","ORIENT_8",0.00776569316173004,0,0,0
+"Answers only","20%","VER_1",0.00753123127384351,0,0,0.02
+"Answers only","20%","ERW_1_X4",0.00690951525075967,0,0,0.02
+"Answers only","20%","VER_2",0.00341349798977874,0,0,0
+"Answers only","20%","VER_3",0.00300706204873147,0,0,0
+"Answers only","20%","ERW_1_1_2_X.98",0.00134679583604519,0,0,0
+"Answers only","20%","AGE_OCT25",0.00132308110943427,0,0,0
+"Answers only","20%","ALTb",0.00130433085911102,0,0,0
+"Answers only","20%","ALTa",0.00124389014349353,0,0,0
+"Answers only","20%","BIL_1_X4",0.0011397199022793,0,0,0
+"Answers only","20%","BULA_Schleswig.Holstein",0.000959769223284124,0,0,0
+"Answers only","20%","BULA_Bremen",0.000897610958828712,0,0,0
+"Answers only","20%","ORIENT_9",0.00086306105042871,0,0,0
+"Answers only","20%","ORIENT_1",0.000802714808077962,0,0,0
+"Answers only","20%","BIL_1_X1",0.00074939141466808,0,0,0
+"Answers only","20%","BIL_2_X3",0.000686156661137134,0,0,0
+"Answers only","20%","BULA_Hamburg",0.000660412870646303,0,0,0
+"Answers only","20%","BULA_Mecklenburg.Vorpommern",0.000637999844180157,0,0,0
+"Answers only","20%","ORIENT_2",0.000568960760746666,0,0,0
+"Answers only","20%","BIL_1_X2",0.0005560070659758,0,0,0
+"Answers only","20%","BIL_1_X3",0.000539733353882199,0,0,0
+"Answers only","20%","BULA_Thüringen",0.000471111352365946,0,0,0
+"Answers only","20%","BULA_Sachsen.Anhalt",0.000441667206832763,0,0,0
+"Answers only","20%","ORIENT_12",0.000427661819847035,0,0,0
+"Answers only","20%","BULA_Niedersachsen",0.000336853970896787,0,0,0
+"Answers only","20%","EVAL_VIG_5",0.000189080508806234,0,0,0
+"Answers only","20%","BULA_Saarland",0.000153099055604929,0,0,0
+"Answers only","20%","BIL_2_X2",0.000143982278046919,0,0,0
+"Answers only","20%","EVAL_VIG_1",0.000129486904753461,0,0,0
+"Answers only","20%","GES_X1",0.00010247861400515,0,0,0
+"Answers only","20%","BULA_Sachsen",9.74367944790903e-05,0,0,0
+"Answers only","20%","ORIENT_10",9.62461227954959e-05,0,0,0
+"Answers only","20%","EVAL_VIG_4",9.42003939076343e-05,0,0,0
+"Answers only","20%","BULA_Bayern",7.50626525125483e-05,0,0,0
+"Answers only","20%","BULA_Berlin",7.35291821997494e-05,0,0,0
+"Answers only","20%","BULA_Rheinland.Pfalz",6.0611922836272e-05,0,0,0
+"Answers only","20%","BULA_Brandenburg",5.75396952231362e-05,0,0,0
+"Answers only","20%","OPEN_1_characters",5.41469927996878e-05,0,0,0
+"Answers only","20%","BIL_2_X1",4.83829971831381e-05,0,0,0
+"Answers only","20%","ERW_1_X1",4.47380200632151e-05,0,0,0
+"Answers only","20%","STA_X1",3.66572162532894e-05,0,0,0
+"Answers only","20%","ERW_1_1_2_X1",2.84200913464361e-05,0,0,0
+"Answers only","20%","BULA_Baden.Württemberg",2.39214413280646e-05,0,0,0
+"Answers only","20%","ERW_1_1_1_X.98",1.57583857144026e-05,0,0,0
+"Answers only","20%","GES_X2",1.57517442758841e-05,0,0,0
+"Answers only","20%","BULA_Nordrhein.Westfalen",1.07931994312896e-05,0,0,0
+"Answers only","20%","BULA_Hessen",1.06018671414054e-05,0,0,0
+"Answers only","20%","OPEN_1_words",9.47964506002235e-06,0,0,0
+"Answers only","20%","STA_X2",8.83825647276127e-06,0,0,0
+"Answers only","50%","ERW_1_1_1_X2",0.230856804358685,0.62,0.96,1
+"Answers only","50%","ORIENT_6",0.177034176281313,0.34,1,1
+"Answers only","50%","ORIENT_5",0.0603377581367747,0.04,0.36,0.8
+"Answers only","50%","ORIENT_4",0.102724901418664,0,0.94,1
+"Answers only","50%","ERW_1_1_1_X1",0.0852204786857166,0,0.7,0.94
+"Answers only","50%","ERW_1_1_2_X3",0.0629859396820648,0,0.62,0.98
+"Answers only","50%","EVAL_VIG_6",0.044656239759911,0,0.06,1
+"Answers only","50%","EVAL_VIG_3",0.0392932212413743,0,0.18,0.88
+"Answers only","50%","VER_4",0.0390669700638754,0,0.12,0.74
+"Answers only","50%","ORIENT_3",0.0373980612113974,0,0.04,0.9
+"Answers only","50%","EVAL_VIG_2",0.0181021304915321,0,0,0.24
+"Answers only","50%","ORIENT_7",0.01731951650127,0,0,0.22
+"Answers only","50%","VER_6",0.0164152758955889,0,0.02,0.16
+"Answers only","50%","ORIENT_8",0.0112372543477684,0,0,0.04
+"Answers only","50%","ERW_1_X4",0.0109749563087448,0,0,0.02
+"Answers only","50%","ORIENT_11",0.0094644711505475,0,0,0.02
+"Answers only","50%","VER_5",0.00841650982418376,0,0,0.06
+"Answers only","50%","VER_7",0.00525754613124164,0,0,0
+"Answers only","50%","VER_1",0.00374281840568919,0,0,0
+"Answers only","50%","VER_2",0.00326369452730043,0,0,0
+"Answers only","50%","VER_3",0.00296603508122243,0,0,0
+"Answers only","50%","ERW_1_1_2_X.98",0.00221122765581047,0,0,0
+"Answers only","50%","BULA_Mecklenburg.Vorpommern",0.00187609241130653,0,0,0
+"Answers only","50%","ALTb",0.00111918166483617,0,0,0
+"Answers only","50%","BIL_1_X4",0.00109749126826963,0,0,0
+"Answers only","50%","AGE_OCT25",0.000924245407707869,0,0,0
+"Answers only","50%","ALTa",0.000867851399757996,0,0,0
+"Answers only","50%","BULA_Hamburg",0.000759876788323367,0,0,0
+"Answers only","50%","BULA_Schleswig.Holstein",0.000460211156713071,0,0,0
+"Answers only","50%","ORIENT_1",0.00043596079653392,0,0,0
+"Answers only","50%","ORIENT_9",0.000363107031399298,0,0,0
+"Answers only","50%","ORIENT_2",0.000350012176036309,0,0,0
+"Answers only","50%","BIL_1_X2",0.000340186853261799,0,0,0
+"Answers only","50%","BULA_Niedersachsen",0.000314684765785467,0,0,0
+"Answers only","50%","BIL_1_X1",0.000279420423239307,0,0,0
+"Answers only","50%","BIL_1_X3",0.000267857510936301,0,0,0
+"Answers only","50%","BIL_2_X1",0.000259041400535193,0,0,0
+"Answers only","50%","EVAL_VIG_5",0.000206134154727355,0,0,0
+"Answers only","50%","GES_X1",0.000154383251251287,0,0,0
+"Answers only","50%","BULA_Sachsen.Anhalt",0.000132499406680962,0,0,0
+"Answers only","50%","BIL_2_X3",0.000103550478165219,0,0,0
+"Answers only","50%","BULA_Bremen",9.48182081106336e-05,0,0,0
+"Answers only","50%","BIL_2_X2",7.31360636934743e-05,0,0,0
+"Answers only","50%","BULA_Rheinland.Pfalz",6.98818919348091e-05,0,0,0
+"Answers only","50%","EVAL_VIG_1",6.55472447769408e-05,0,0,0
+"Answers only","50%","ORIENT_10",6.29041108569552e-05,0,0,0
+"Answers only","50%","ORIENT_12",6.22908985502998e-05,0,0,0
+"Answers only","50%","ERW_1_X1",6.14789476981027e-05,0,0,0
+"Answers only","50%","GES_X2",4.29450021135892e-05,0,0,0
+"Answers only","50%","EVAL_VIG_4",4.18024077860476e-05,0,0,0
+"Answers only","50%","BULA_Thüringen",2.54589364757326e-05,0,0,0
+"Answers only","50%","ERW_1_1_2_X1",2.19474711436704e-05,0,0,0
+"Answers only","50%","STA_X1",1.98217729053451e-05,0,0,0
+"Answers only","50%","BULA_Bayern",1.96874525379665e-05,0,0,0
+"Answers only","50%","BULA_Nordrhein.Westfalen",1.78505078567936e-05,0,0,0
+"Answers only","50%","BULA_Brandenburg",1.58538957709838e-05,0,0,0
+"Answers only","50%","BULA_Saarland",1.02049689002885e-05,0,0,0
+"Answers only","50%","BULA_Berlin",8.90625018547538e-06,0,0,0
+"Answers only","50%","OPEN_1_words",6.79895249295181e-06,0,0,0
+"Answers only","50%","BULA_Baden.Württemberg",6.48992615622332e-06,0,0,0
+"Answers only","50%","ERW_1_1_2_X2",4.70065462674161e-06,0,0,0
+"Answers only","50%","STA_X2",3.30059090373832e-06,0,0,0
+"Answers only","50%","OPEN_1_characters",2.90823388511771e-06,0,0,0
+"Answers only","50%","BULA_Hessen",1.72855127495274e-06,0,0,0
+"Answers only","50%","ERW_1_1_1_X.98",1.27421167089162e-06,0,0,0
+"Answers only","50%","OPEN_1_answered",4.87341549543387e-07,0,0,0
+"Attitudes only","10%","ORIENT_6",0.238983275021868,0.58,0.96,1
+"Attitudes only","10%","ORIENT_4",0.113554109827609,0.2,0.92,1
+"Attitudes only","10%","VER_6",0.0890702688551004,0.14,0.34,0.7
+"Attitudes only","10%","ORIENT_5",0.102429659113435,0.06,0.62,0.9
+"Attitudes only","10%","VER_7",0.0627543066653325,0.02,0.36,0.56
+"Attitudes only","10%","VER_4",0.0925567670635962,0,0.68,0.96
+"Attitudes only","10%","ORIENT_11",0.055026062499188,0,0.38,0.92
+"Attitudes only","10%","ORIENT_7",0.0544699171518564,0,0.32,0.92
+"Attitudes only","10%","VER_5",0.0504247918125968,0,0.28,0.76
+"Attitudes only","10%","ORIENT_3",0.0372086024569976,0,0.06,0.88
+"Attitudes only","10%","ORIENT_8",0.0261166332684527,0,0.02,0.42
+"Attitudes only","10%","VER_2",0.0235720610552388,0,0.02,0.4
+"Attitudes only","10%","VER_1",0.0183297083728154,0,0.02,0.28
+"Attitudes only","10%","VER_3",0.0135167195933238,0,0,0.14
+"Attitudes only","10%","ORIENT_1",0.00979768001610558,0,0.02,0.12
+"Attitudes only","10%","ORIENT_10",0.00656213103689262,0,0,0.02
+"Attitudes only","10%","ORIENT_12",0.00389869764482918,0,0,0.02
+"Attitudes only","10%","ORIENT_2",0.00172860854476291,0,0,0
+"Attitudes only","100%","ORIENT_6",0.285792807741167,1,1,1
+"Attitudes only","100%","ORIENT_4",0.134175431789171,0,1,1
+"Attitudes only","100%","VER_4",0.125571682263665,0,1,1
+"Attitudes only","100%","ORIENT_5",0.099019658952429,0,0.86,1
+"Attitudes only","100%","ORIENT_11",0.0746141250583068,0,0.86,1
+"Attitudes only","100%","ORIENT_7",0.067168121925513,0,0.28,1
+"Attitudes only","100%","ORIENT_3",0.0461250185017505,0,0,1
+"Attitudes only","100%","ORIENT_8",0.0415549207040537,0,0,1
+"Attitudes only","100%","VER_6",0.0369323757808992,0,0,1
+"Attitudes only","100%","VER_7",0.0219693098591966,0,0,0.4
+"Attitudes only","100%","VER_2",0.0214961220067652,0,0,0.52
+"Attitudes only","100%","VER_5",0.016598744625535,0,0,0.08
+"Attitudes only","100%","VER_3",0.0110480582099762,0,0,0
+"Attitudes only","100%","VER_1",0.0109624915438699,0,0,0
+"Attitudes only","100%","ORIENT_1",0.00367023405443305,0,0,0
+"Attitudes only","100%","ORIENT_10",0.0011994803231822,0,0,0
+"Attitudes only","100%","ORIENT_12",0.0011809385711226,0,0,0
+"Attitudes only","100%","ORIENT_2",0.000920478088964323,0,0,0
+"Attitudes only","20%","ORIENT_6",0.256258700773136,0.84,1,1
+"Attitudes only","20%","ORIENT_5",0.113676205600132,0.06,0.74,0.9
+"Attitudes only","20%","ORIENT_4",0.114848835154318,0.04,0.98,1
+"Attitudes only","20%","VER_6",0.0688918254094061,0.04,0.34,0.7
+"Attitudes only","20%","VER_7",0.0409749609554597,0.02,0.18,0.56
+"Attitudes only","20%","VER_4",0.101959787134828,0,0.72,0.96
+"Attitudes only","20%","ORIENT_11",0.0631931463528544,0,0.48,1
+"Attitudes only","20%","ORIENT_7",0.0597237619632587,0,0.34,1
+"Attitudes only","20%","ORIENT_3",0.0415960235552227,0,0,0.94
+"Attitudes only","20%","VER_5",0.0398402697897572,0,0.2,0.58
+"Attitudes only","20%","ORIENT_8",0.0309399407560307,0,0,0.7
+"Attitudes only","20%","VER_2",0.0228781476575986,0,0,0.36
+"Attitudes only","20%","VER_1",0.0198921336144499,0,0.02,0.26
+"Attitudes only","20%","VER_3",0.0133990959654406,0,0,0
+"Attitudes only","20%","ORIENT_1",0.00698534202027628,0,0,0.04
+"Attitudes only","20%","ORIENT_12",0.00191782096331059,0,0,0
+"Attitudes only","20%","ORIENT_10",0.0016282740915367,0,0,0
+"Attitudes only","20%","ORIENT_2",0.00139572824298355,0,0,0
+"Attitudes only","50%","ORIENT_6",0.272476974521209,0.96,1,1
+"Attitudes only","50%","ORIENT_5",0.115466134693514,0.04,0.82,1
+"Attitudes only","50%","ORIENT_4",0.126342159678053,0,1,1
+"Attitudes only","50%","VER_4",0.117452036900747,0,0.88,1
+"Attitudes only","50%","ORIENT_11",0.0700409044535553,0,0.7,1
+"Attitudes only","50%","ORIENT_7",0.0627006700395064,0,0.38,1
+"Attitudes only","50%","VER_6",0.0483271298105417,0,0.1,0.96
+"Attitudes only","50%","ORIENT_3",0.0444806447229826,0,0.06,1
+"Attitudes only","50%","ORIENT_8",0.037707921969558,0,0,0.94
+"Attitudes only","50%","VER_7",0.0290697753372287,0,0.02,0.6
+"Attitudes only","50%","VER_2",0.0216228849613318,0,0,0.3
+"Attitudes only","50%","VER_5",0.0208994486330614,0,0.04,0.18
+"Attitudes only","50%","VER_1",0.0128899911169335,0,0,0.02
+"Attitudes only","50%","VER_3",0.0117933468084031,0,0,0
+"Attitudes only","50%","ORIENT_1",0.00480153848332806,0,0,0
+"Attitudes only","50%","ORIENT_12",0.00155886895473633,0,0,0
+"Attitudes only","50%","ORIENT_10",0.00128993198447054,0,0,0
+"Attitudes only","50%","ORIENT_2",0.00107963693084069,0,0,0
+"Without persona response times","10%","duration_EVAL_VIG_4",0.210805908299576,0.26,0.84,0.94
+"Without persona response times","10%","duration_EVAL_VIG_3",0.194482362751561,0.26,0.58,0.86
+"Without persona response times","10%","duration_VER_6",0.1464792237095,0.22,0.58,0.86
+"Without persona response times","10%","duration_ORIENT_6",0.140447692164398,0.16,0.74,0.92
+"Without persona response times","10%","duration_EVAL_VIG_6",0.0703248287454644,0.06,0.38,0.6
+"Without persona response times","10%","duration_VER_5",0.0551425745048442,0.04,0.3,0.52
+"Without persona response times","10%","duration_ORIENT_9",0.0513545205060235,0,0.68,1
+"Without persona response times","10%","duration_ORIENT_7",0.0364355119914756,0,0.26,0.68
+"Without persona response times","10%","duration_STA",0.025822332808127,0,0.14,0.6
+"Without persona response times","10%","duration_EVAL_VIG_2",0.01450179593212,0,0.08,0.22
+"Without persona response times","10%","duration_VER_1",0.0110853423032473,0,0.1,0.74
+"Without persona response times","10%","duration_VER_7",0.00999420095829118,0,0.06,0.28
+"Without persona response times","10%","ERW_1_1_1_X2",0.00925748462470329,0,0.08,0.34
+"Without persona response times","10%","duration_VER_4",0.00552507650750935,0,0.06,0.18
+"Without persona response times","10%","duration_EVAL_VIG_5",0.003584109100424,0,0.04,0.08
+"Without persona response times","10%","duration_ORIENT_12",0.00186072289015007,0,0.02,0.08
+"Without persona response times","10%","duration_VER_3",0.00152846835153557,0,0,0.14
+"Without persona response times","10%","VER_6",0.00142434606905229,0,0.02,0.08
+"Without persona response times","10%","ORIENT_4",0.00124417991453763,0,0.02,0.1
+"Without persona response times","10%","ORIENT_6",0.00113240968821408,0,0,0.1
+"Without persona response times","10%","ERW_1_1_1_X1",0.000975129386497228,0,0.02,0.02
+"Without persona response times","10%","duration_VIG_5",0.000954324894666567,0,0,0.06
+"Without persona response times","10%","duration_OPEN_1",0.000793800996273404,0,0,0.08
+"Without persona response times","10%","ORIENT_5",0.000521712536820197,0,0,0.04
+"Without persona response times","10%","duration_VIG_3",0.000508706783882295,0,0,0.06
+"Without persona response times","10%","duration_ERW_1",0.000402108272415669,0,0,0.04
+"Without persona response times","10%","VER_7",0.000386665329924276,0,0,0
+"Without persona response times","10%","duration_VIG_1",0.000362006466457857,0,0,0.04
+"Without persona response times","10%","EVAL_VIG_2",0.000354557968932863,0,0,0.06
+"Without persona response times","10%","ORIENT_9",0.000293937663203879,0,0,0.02
+"Without persona response times","10%","duration_ORIENT_8",0.000269801230328614,0,0,0.02
+"Without persona response times","10%","duration_ORIENT_1",0.000256650035036175,0,0,0.02
+"Without persona response times","10%","duration_VIG_8",0.000219926796680446,0,0,0
+"Without persona response times","10%","VER_4",0.000181716052341117,0,0,0.02
+"Without persona response times","10%","duration_VIG_2",0.000141335255791707,0,0,0.04
+"Without persona response times","10%","duration_ORIENT_4",0.000131269903673381,0,0,0
+"Without persona response times","10%","duration_VIG_7",0.000108453291991646,0,0,0
+"Without persona response times","10%","ORIENT_7",9.78970698991257e-05,0,0,0
+"Without persona response times","10%","duration_VIG_6",9.46481563501998e-05,0,0,0
+"Without persona response times","10%","duration_BIL_2",5.62313267268873e-05,0,0,0
+"Without persona response times","10%","VER_5",5.14479307677161e-05,0,0,0
+"Without persona response times","10%","duration_VIG_4",4.4452467950848e-05,0,0,0
+"Without persona response times","10%","duration_VIG_INTRO",4.43603405280057e-05,0,0,0
+"Without persona response times","10%","EVAL_VIG_3",3.7456078636051e-05,0,0,0
+"Without persona response times","10%","ORIENT_1",3.59214154649304e-05,0,0,0
+"Without persona response times","10%","ORIENT_3",3.0151988233939e-05,0,0,0
+"Without persona response times","10%","ORIENT_11",2.83606377249957e-05,0,0,0
+"Without persona response times","10%","duration_ORIENT_11",2.5234557893734e-05,0,0,0
+"Without persona response times","10%","duration_EVAL_VIG_1",2.21037163567793e-05,0,0,0
+"Without persona response times","10%","EVAL_VIG_5",2.06178826479998e-05,0,0,0
+"Without persona response times","10%","duration_SURVEY_START",2.01179122552246e-05,0,0,0
+"Without persona response times","10%","ALTb",1.92850113904924e-05,0,0,0
+"Without persona response times","10%","EVAL_VIG_6",1.47611797790632e-05,0,0,0
+"Without persona response times","10%","EVAL_VIG_4",1.19581803909178e-05,0,0,0
+"Without persona response times","10%","ORIENT_2",1.03356933446753e-05,0,0,0
+"Without persona response times","10%","VER_2",9.48550938750541e-06,0,0,0
+"Without persona response times","10%","duration_ERW_1_1_1",8.05732055548335e-06,0,0,0
+"Without persona response times","10%","AGE_OCT25",7.12243884576232e-06,0,0,0
+"Without persona response times","10%","duration_ERW_1_1_2",3.49989769106711e-06,0,0,0
+"Without persona response times","10%","duration_ORIENT_10",2.66933484155666e-06,0,0,0
+"Without persona response times","10%","VER_3",1.18567145777279e-06,0,0,0
+"Without persona response times","10%","BULA_Saarland",8.08570694546133e-07,0,0,0
+"Without persona response times","10%","duration_ORIENT_2",8.00982118190393e-07,0,0,0
+"Without persona response times","10%","ERW_1_1_2_X3",7.60936069691507e-07,0,0,0
+"Without persona response times","10%","duration_VER_2",6.70890325641511e-07,0,0,0
+"Without persona response times","10%","BULA_Berlin",6.47881744663602e-07,0,0,0
+"Without persona response times","10%","BULA_Rheinland.Pfalz",6.0984721073126e-07,0,0,0
+"Without persona response times","10%","BULA_Bremen",6.01407883024723e-07,0,0,0
+"Without persona response times","10%","BULA_Thüringen",5.54431280891502e-07,0,0,0
+"Without persona response times","10%","ALTa",5.41878407063894e-07,0,0,0
+"Without persona response times","10%","BULA_Hamburg",5.36957734791067e-07,0,0,0
+"Without persona response times","10%","ORIENT_12",4.22481260904866e-07,0,0,0
+"Without persona response times","10%","duration_ORIENT_5",2.77730640284455e-07,0,0,0
+"Without persona response times","10%","ORIENT_10",1.72029531280397e-07,0,0,0
+"Without persona response times","10%","VER_1",3.75703059495059e-08,0,0,0
+"Without persona response times","100%","duration_EVAL_VIG_4",0.418062389320617,0.92,1,1
+"Without persona response times","100%","duration_ORIENT_6",0.177118969302451,0.08,0.98,1
+"Without persona response times","100%","duration_EVAL_VIG_3",0.0946481236179929,0,0.78,1
+"Without persona response times","100%","duration_EVAL_VIG_6",0.0716969688717506,0,0.58,0.98
+"Without persona response times","100%","duration_VER_6",0.0699753675650261,0,0.58,0.94
+"Without persona response times","100%","duration_ORIENT_9",0.0690002283721835,0,0.92,1
+"Without persona response times","100%","duration_ORIENT_7",0.0263430818474025,0,0.16,0.98
+"Without persona response times","100%","ORIENT_4",0.0137140624646917,0,0,0.82
+"Without persona response times","100%","duration_VER_1",0.0100922767907983,0,0,0.84
+"Without persona response times","100%","duration_VER_5",0.00976137650205512,0,0,0.6
+"Without persona response times","100%","duration_STA",0.00867665609379708,0,0,0.52
+"Without persona response times","100%","VER_5",0.0032645433595047,0,0,0.1
+"Without persona response times","100%","ERW_1_1_1_X1",0.00309190212526963,0,0,0.1
+"Without persona response times","100%","VER_6",0.00290224241096585,0,0,0.04
+"Without persona response times","100%","duration_EVAL_VIG_2",0.00225307085257258,0,0,0
+"Without persona response times","100%","duration_VER_7",0.00194965289411424,0,0,0.02
+"Without persona response times","100%","duration_ERW_1_1_2",0.00131844713984451,0,0,0
+"Without persona response times","100%","duration_ORIENT_8",0.00110139761028256,0,0,0.02
+"Without persona response times","100%","ORIENT_7",0.00107610858775661,0,0,0.02
+"Without persona response times","100%","duration_ORIENT_12",0.000911141490308276,0,0,0.02
+"Without persona response times","100%","EVAL_VIG_6",0.000900354526450198,0,0,0
+"Without persona response times","100%","duration_ORIENT_1",0.000787570547484687,0,0,0
+"Without persona response times","100%","duration_VER_4",0.00076364169189004,0,0,0
+"Without persona response times","100%","ALTb",0.000741540731264057,0,0,0
+"Without persona response times","100%","VER_4",0.000684204270281157,0,0,0
+"Without persona response times","100%","duration_VIG_3",0.000671575619988621,0,0,0
+"Without persona response times","100%","duration_OPEN_1",0.000643833715526786,0,0,0
+"Without persona response times","100%","ORIENT_6",0.000632301114439422,0,0,0
+"Without persona response times","100%","ORIENT_9",0.000503096118929898,0,0,0
+"Without persona response times","100%","duration_BIL_2",0.000456896029240404,0,0,0
+"Without persona response times","100%","duration_VIG_5",0.000451265820014513,0,0,0
+"Without persona response times","100%","VER_1",0.000425016645316308,0,0,0
+"Without persona response times","100%","ORIENT_3",0.000415764944341599,0,0,0
+"Without persona response times","100%","ERW_1_1_1_X2",0.000410668868578483,0,0,0
+"Without persona response times","100%","ORIENT_11",0.000353967399645578,0,0,0
+"Without persona response times","100%","VER_3",0.000347925806991276,0,0,0
+"Without persona response times","100%","BIL_1_X1",0.000340433384679955,0,0,0
+"Without persona response times","100%","AGE_OCT25",0.00030153597788686,0,0,0
+"Without persona response times","100%","duration_VER_3",0.000270662488014446,0,0,0
+"Without persona response times","100%","ORIENT_5",0.000253552860216138,0,0,0
+"Without persona response times","100%","BULA_Saarland",0.000251014397151831,0,0,0
+"Without persona response times","100%","EVAL_VIG_2",0.000216867161814917,0,0,0
+"Without persona response times","100%","BULA_Thüringen",0.000198408954002751,0,0,0
+"Without persona response times","100%","duration_VIG_8",0.000183231921387869,0,0,0
+"Without persona response times","100%","BULA_Schleswig.Holstein",0.000172483769983408,0,0,0
+"Without persona response times","100%","duration_VIG_1",0.000170436920136697,0,0,0
+"Without persona response times","100%","VER_7",0.000168669293504967,0,0,0
+"Without persona response times","100%","duration_ERW_1",0.000152837571821206,0,0,0
+"Without persona response times","100%","duration_ORIENT_4",0.000121456828279857,0,0,0
+"Without persona response times","100%","ORIENT_1",0.00010539281537574,0,0,0
+"Without persona response times","100%","duration_VIG_4",8.37858685470987e-05,0,0,0
+"Without persona response times","100%","EVAL_VIG_3",8.31895191979676e-05,0,0,0
+"Without persona response times","100%","ERW_1_1_2_X3",7.38467329032927e-05,0,0,0
+"Without persona response times","100%","duration_VIG_2",7.24204956482737e-05,0,0,0
+"Without persona response times","100%","BULA_Bremen",6.80553429446667e-05,0,0,0
+"Without persona response times","100%","BULA_Hamburg",6.01166171541267e-05,0,0,0
+"Without persona response times","100%","duration_ERW_1_1_1",5.84556578493506e-05,0,0,0
+"Without persona response times","100%","ALTa",5.50031768972566e-05,0,0,0
+"Without persona response times","100%","duration_ORIENT_2",4.37985951520443e-05,0,0,0
+"Without persona response times","100%","duration_ORIENT_11",4.22760491449707e-05,0,0,0
+"Without persona response times","100%","duration_VIG_7",3.52606845834557e-05,0,0,0
+"Without persona response times","100%","duration_VIG_6",3.35879727665551e-05,0,0,0
+"Without persona response times","100%","ORIENT_12",2.74670799204091e-05,0,0,0
+"Without persona response times","100%","duration_VER_2",2.59703917996619e-05,0,0,0
+"Without persona response times","100%","ERW_1_X4",2.57789851107722e-05,0,0,0
+"Without persona response times","100%","duration_EVAL_VIG_1",2.14776011556758e-05,0,0,0
+"Without persona response times","100%","VER_2",2.04462733431018e-05,0,0,0
+"Without persona response times","100%","EVAL_VIG_1",1.80950909262105e-05,0,0,0
+"Without persona response times","100%","duration_EVAL_VIG_5",1.67513979721774e-05,0,0,0
+"Without persona response times","100%","duration_ORIENT_3",1.58486902981516e-05,0,0,0
+"Without persona response times","100%","duration_SURVEY_START",1.12299893723904e-05,0,0,0
+"Without persona response times","100%","duration_VIG_INTRO",1.09725985189275e-05,0,0,0
+"Without persona response times","100%","ORIENT_8",1.04274742934456e-05,0,0,0
+"Without persona response times","100%","BULA_Niedersachsen",9.10929884860957e-06,0,0,0
+"Without persona response times","100%","ORIENT_2",6.98619628698164e-06,0,0,0
+"Without persona response times","100%","duration_ORIENT_5",6.4013906958658e-06,0,0,0
+"Without persona response times","100%","BIL_1_X4",5.10371812291355e-06,0,0,0
+"Without persona response times","100%","STA_X1",1.421199620353e-06,0,0,0
+"Without persona response times","100%","STA_X2",6.7762783362708e-07,0,0,0
+"Without persona response times","100%","OPEN_1_words",5.27931826021015e-07,0,0,0
+"Without persona response times","100%","GES_X1",3.21570298927401e-07,0,0,0
+"Without persona response times","100%","EVAL_VIG_5",3.00439668281604e-07,0,0,0
+"Without persona response times","100%","BIL_1_X2",5.64809541545805e-08,0,0,0
+"Without persona response times","100%","BULA_Brandenburg",5.62002620294323e-08,0,0,0
+"Without persona response times","100%","BIL_1_X3",4.77231741774232e-08,0,0,0
+"Without persona response times","100%","GES_X2",4.00517840329281e-08,0,0,0
+"Without persona response times","100%","duration_ORIENT_10",3.34025940743145e-08,0,0,0
+"Without persona response times","100%","BULA_Hessen",2.95289355710877e-08,0,0,0
+"Without persona response times","100%","OPEN_1_characters",9.53957037406296e-09,0,0,0
+"Without persona response times","20%","duration_EVAL_VIG_4",0.289410578525843,0.42,0.9,0.96
+"Without persona response times","20%","duration_VER_6",0.165425748838264,0.22,0.62,0.9
+"Without persona response times","20%","duration_EVAL_VIG_3",0.148758882781481,0.16,0.66,0.9
+"Without persona response times","20%","duration_ORIENT_6",0.126760266318008,0.12,0.86,0.98
+"Without persona response times","20%","duration_EVAL_VIG_6",0.0762105341179845,0.04,0.46,0.8
+"Without persona response times","20%","duration_VER_5",0.041455493374518,0.02,0.2,0.58
+"Without persona response times","20%","duration_ORIENT_7",0.0383066130337953,0.02,0.3,0.72
+"Without persona response times","20%","duration_ORIENT_9",0.0590548978780693,0,0.72,0.98
+"Without persona response times","20%","duration_VER_1",0.0123089346311322,0,0.08,0.86
+"Without persona response times","20%","duration_STA",0.0103476760100638,0,0.02,0.36
+"Without persona response times","20%","duration_VER_7",0.00876708991395915,0,0.08,0.4
+"Without persona response times","20%","duration_EVAL_VIG_2",0.00334153186347284,0,0.02,0.06
+"Without persona response times","20%","ORIENT_4",0.00309237013395053,0,0.02,0.28
+"Without persona response times","20%","VER_5",0.00242672571562705,0,0.02,0.14
+"Without persona response times","20%","ORIENT_6",0.00225614404101261,0,0.04,0.14
+"Without persona response times","20%","ERW_1_1_1_X1",0.00190176077234359,0,0,0.18
+"Without persona response times","20%","duration_VIG_5",0.00111138848119581,0,0,0.1
+"Without persona response times","20%","duration_ORIENT_12",0.000909140620438833,0,0,0.06
+"Without persona response times","20%","duration_ORIENT_8",0.00080320751522252,0,0,0.06
+"Without persona response times","20%","duration_VIG_7",0.000599318940337204,0,0,0.04
+"Without persona response times","20%","VER_4",0.000551326998766378,0,0,0.04
+"Without persona response times","20%","duration_VER_4",0.000544477593175201,0,0,0.06
+"Without persona response times","20%","ERW_1_1_1_X2",0.000484304971104391,0,0,0.02
+"Without persona response times","20%","duration_VIG_1",0.000465370911414408,0,0,0.04
+"Without persona response times","20%","duration_VER_3",0.00045527727209945,0,0,0.06
+"Without persona response times","20%","duration_VIG_3",0.000354781732799345,0,0,0.04
+"Without persona response times","20%","duration_VIG_8",0.000331780302702438,0,0,0
+"Without persona response times","20%","duration_OPEN_1",0.000327660074637361,0,0,0.02
+"Without persona response times","20%","ORIENT_7",0.000326666754344762,0,0,0
+"Without persona response times","20%","duration_ERW_1_1_2",0.000325678981557911,0,0,0.04
+"Without persona response times","20%","EVAL_VIG_2",0.000303680172353406,0,0,0.06
+"Without persona response times","20%","BULA_Bremen",0.000254103176944109,0,0,0.02
+"Without persona response times","20%","duration_ORIENT_1",0.000210785261231293,0,0,0
+"Without persona response times","20%","duration_ERW_1",0.000195036480059847,0,0,0
+"Without persona response times","20%","duration_ORIENT_11",0.000187208238500154,0,0,0
+"Without persona response times","20%","VER_3",0.000170583181341359,0,0,0.02
+"Without persona response times","20%","EVAL_VIG_6",0.000148644900228865,0,0,0
+"Without persona response times","20%","EVAL_VIG_3",0.000141884018186841,0,0,0.02
+"Without persona response times","20%","VER_6",0.000119700659570602,0,0,0
+"Without persona response times","20%","ORIENT_3",0.000107687498399142,0,0,0.02
+"Without persona response times","20%","AGE_OCT25",8.32958282189372e-05,0,0,0
+"Without persona response times","20%","ORIENT_9",8.32215651093374e-05,0,0,0
+"Without persona response times","20%","VER_1",7.99963127463847e-05,0,0,0
+"Without persona response times","20%","duration_ORIENT_4",6.45043917194812e-05,0,0,0
+"Without persona response times","20%","BULA_Saarland",5.70679173644544e-05,0,0,0
+"Without persona response times","20%","duration_VIG_4",5.64759637554609e-05,0,0,0
+"Without persona response times","20%","ORIENT_5",5.07943667263907e-05,0,0,0
+"Without persona response times","20%","VER_7",4.92135548398274e-05,0,0,0
+"Without persona response times","20%","ORIENT_11",3.5101047747288e-05,0,0,0
+"Without persona response times","20%","duration_VIG_2",2.67876867823681e-05,0,0,0
+"Without persona response times","20%","ALTb",2.59595621684067e-05,0,0,0
+"Without persona response times","20%","duration_EVAL_VIG_5",2.13744163757563e-05,0,0,0
+"Without persona response times","20%","ORIENT_1",1.96507936382676e-05,0,0,0
+"Without persona response times","20%","duration_VIG_6",1.79027274604702e-05,0,0,0
+"Without persona response times","20%","duration_ERW_1_1_1",1.72791910304556e-05,0,0,0
+"Without persona response times","20%","ORIENT_12",1.06428064962564e-05,0,0,0
+"Without persona response times","20%","duration_BIL_2",8.38866205026246e-06,0,0,0
+"Without persona response times","20%","duration_VIG_INTRO",8.03479168758221e-06,0,0,0
+"Without persona response times","20%","BULA_Mecklenburg.Vorpommern",5.44842271785768e-06,0,0,0
+"Without persona response times","20%","VER_2",4.86876258054654e-06,0,0,0
+"Without persona response times","20%","EVAL_VIG_1",3.71185611198877e-06,0,0,0
+"Without persona response times","20%","ALTa",3.23202403743239e-06,0,0,0
+"Without persona response times","20%","ERW_1_1_2_X3",2.69168084952412e-06,0,0,0
+"Without persona response times","20%","BULA_Thüringen",2.20414832681994e-06,0,0,0
+"Without persona response times","20%","duration_EVAL_VIG_1",1.4616560050718e-06,0,0,0
+"Without persona response times","20%","BIL_1_X1",1.2584260469464e-06,0,0,0
+"Without persona response times","20%","duration_ORIENT_5",1.17541504193923e-06,0,0,0
+"Without persona response times","20%","BULA_Hamburg",5.56624503495517e-07,0,0,0
+"Without persona response times","20%","duration_ORIENT_10",5.46199609039232e-07,0,0,0
+"Without persona response times","20%","BULA_Schleswig.Holstein",5.43206958460307e-07,0,0,0
+"Without persona response times","20%","BULA_Hessen",5.29375377514871e-07,0,0,0
+"Without persona response times","20%","ORIENT_10",4.01596041328492e-07,0,0,0
+"Without persona response times","20%","duration_ORIENT_2",3.06346988662845e-07,0,0,0
+"Without persona response times","20%","ORIENT_8",2.34071464681915e-07,0,0,0
+"Without persona response times","20%","duration_VER_2",1.52381815692245e-07,0,0,0
+"Without persona response times","20%","duration_ORIENT_3",4.35334693766085e-08,0,0,0
+"Without persona response times","50%","duration_EVAL_VIG_4",0.349525944427793,0.56,0.96,0.96
+"Without persona response times","50%","duration_ORIENT_6",0.21244609943939,0.3,0.92,1
+"Without persona response times","50%","duration_VER_6",0.0964520382085062,0.06,0.54,0.88
+"Without persona response times","50%","duration_EVAL_VIG_6",0.0865198379806713,0.06,0.62,0.84
+"Without persona response times","50%","duration_EVAL_VIG_3",0.0929260110370913,0.02,0.6,0.84
+"Without persona response times","50%","duration_ORIENT_9",0.0657142765417799,0,0.8,1
+"Without persona response times","50%","duration_ORIENT_7",0.0250803732621908,0,0.26,0.86
+"Without persona response times","50%","duration_VER_5",0.0183909566514333,0,0.12,0.56
+"Without persona response times","50%","ORIENT_4",0.00923040223976065,0,0.06,0.6
+"Without persona response times","50%","duration_VER_1",0.00918213179934396,0,0.04,0.84
+"Without persona response times","50%","duration_STA",0.00563613777233958,0,0.02,0.48
+"Without persona response times","50%","duration_VER_7",0.00416819948375676,0,0,0.16
+"Without persona response times","50%","ERW_1_1_1_X1",0.00371504843968959,0,0,0.26
+"Without persona response times","50%","VER_5",0.00360822919004413,0,0,0.22
+"Without persona response times","50%","ORIENT_6",0.00185069798268136,0,0.02,0.08
+"Without persona response times","50%","duration_EVAL_VIG_2",0.00178986099202522,0,0,0.04
+"Without persona response times","50%","duration_ORIENT_8",0.00106359694525718,0,0.02,0.06
+"Without persona response times","50%","duration_ORIENT_12",0.000963334751412341,0,0.02,0.04
+"Without persona response times","50%","VER_4",0.000899673229841458,0,0,0
+"Without persona response times","50%","duration_ERW_1_1_2",0.000876521631063121,0,0,0.02
+"Without persona response times","50%","VER_6",0.000822268246817431,0,0,0
+"Without persona response times","50%","duration_VIG_3",0.000650672338543268,0,0,0.04
+"Without persona response times","50%","EVAL_VIG_6",0.000637842155694947,0,0,0.06
+"Without persona response times","50%","ORIENT_7",0.00056680460276607,0,0,0.04
+"Without persona response times","50%","duration_OPEN_1",0.000533657737568317,0,0,0
+"Without persona response times","50%","ALTb",0.000525703739221422,0,0,0.02
+"Without persona response times","50%","duration_VIG_5",0.000515484468683055,0,0,0
+"Without persona response times","50%","duration_VER_3",0.000473779042906238,0,0,0
+"Without persona response times","50%","duration_VIG_1",0.000425930793967944,0,0,0.04
+"Without persona response times","50%","duration_ORIENT_1",0.000361370961414691,0,0,0
+"Without persona response times","50%","EVAL_VIG_2",0.000339545199814111,0,0,0.02
+"Without persona response times","50%","ORIENT_3",0.000339196771983551,0,0,0
+"Without persona response times","50%","AGE_OCT25",0.000326008974781086,0,0,0
+"Without persona response times","50%","VER_3",0.000306988739796865,0,0,0
+"Without persona response times","50%","duration_VER_4",0.000303280166052754,0,0,0.02
+"Without persona response times","50%","BULA_Saarland",0.000232691060921809,0,0,0
+"Without persona response times","50%","VER_1",0.000232184764732315,0,0,0
+"Without persona response times","50%","BIL_1_X1",0.000219252849519188,0,0,0
+"Without persona response times","50%","ORIENT_9",0.000184669346143386,0,0,0
+"Without persona response times","50%","ORIENT_11",0.000177885414922406,0,0,0
+"Without persona response times","50%","duration_VIG_8",0.000177502453430944,0,0,0
+"Without persona response times","50%","ERW_1_1_1_X2",0.000175116867886552,0,0,0
+"Without persona response times","50%","EVAL_VIG_3",0.000125938901231303,0,0,0.02
+"Without persona response times","50%","duration_ERW_1",0.000124404000669906,0,0,0
+"Without persona response times","50%","duration_ORIENT_4",0.000107813503899385,0,0,0
+"Without persona response times","50%","ORIENT_5",9.65320889091124e-05,0,0,0
+"Without persona response times","50%","duration_VIG_7",9.01603017344347e-05,0,0,0
+"Without persona response times","50%","ALTa",8.44502703296667e-05,0,0,0
+"Without persona response times","50%","ERW_1_1_2_X3",7.59818489464934e-05,0,0,0
+"Without persona response times","50%","duration_EVAL_VIG_5",7.56768657220581e-05,0,0,0
+"Without persona response times","50%","duration_BIL_2",6.79847653695022e-05,0,0,0
+"Without persona response times","50%","VER_7",6.46308177286589e-05,0,0,0
+"Without persona response times","50%","duration_VIG_6",5.46607356808324e-05,0,0,0
+"Without persona response times","50%","ORIENT_1",5.10498829504146e-05,0,0,0
+"Without persona response times","50%","ORIENT_12",4.21641340697989e-05,0,0,0
+"Without persona response times","50%","BULA_Thüringen",3.83927110245298e-05,0,0,0
+"Without persona response times","50%","BULA_Bremen",3.77203255998454e-05,0,0,0
+"Without persona response times","50%","BULA_Hamburg",3.28384670298018e-05,0,0,0
+"Without persona response times","50%","duration_VIG_2",2.57670341886756e-05,0,0,0
+"Without persona response times","50%","duration_VIG_4",2.48511546056024e-05,0,0,0
+"Without persona response times","50%","duration_ORIENT_11",2.44109838058478e-05,0,0,0
+"Without persona response times","50%","ORIENT_10",2.25252995503061e-05,0,0,0
+"Without persona response times","50%","duration_ERW_1_1_1",2.05324734247505e-05,0,0,0
+"Without persona response times","50%","BULA_Schleswig.Holstein",2.03375575438352e-05,0,0,0
+"Without persona response times","50%","ORIENT_2",1.88343653382382e-05,0,0,0
+"Without persona response times","50%","duration_ORIENT_2",1.87781997658981e-05,0,0,0
+"Without persona response times","50%","duration_EVAL_VIG_1",1.51012460756845e-05,0,0,0
+"Without persona response times","50%","EVAL_VIG_1",1.46981376654831e-05,0,0,0
+"Without persona response times","50%","BIL_1_X2",1.152020170292e-05,0,0,0
+"Without persona response times","50%","duration_ORIENT_3",1.1390081605267e-05,0,0,0
+"Without persona response times","50%","ERW_1_1_2_X.98",5.39876906408107e-06,0,0,0
+"Without persona response times","50%","ERW_1_X4",5.37471146278782e-06,0,0,0
+"Without persona response times","50%","duration_SURVEY_START",4.29813886749347e-06,0,0,0
+"Without persona response times","50%","duration_ORIENT_10",3.9774580709113e-06,0,0,0
+"Without persona response times","50%","EVAL_VIG_4",2.77464135031575e-06,0,0,0
+"Without persona response times","50%","BULA_Rheinland.Pfalz",2.76016040459224e-06,0,0,0
+"Without persona response times","50%","VER_2",2.54496585849552e-06,0,0,0
+"Without persona response times","50%","STA_X1",2.21046347638254e-06,0,0,0
+"Without persona response times","50%","duration_ORIENT_5",1.21435599430621e-06,0,0,0
+"Without persona response times","50%","BULA_Mecklenburg.Vorpommern",9.87909952156402e-07,0,0,0
+"Without persona response times","50%","duration_VER_2",8.97647319203057e-07,0,0,0
+"Without persona response times","50%","BIL_2_X1",5.06591200276236e-07,0,0,0
+"Without persona response times","50%","duration_VIG_INTRO",4.38099724744931e-07,0,0,0
+"Without persona response times","50%","EVAL_VIG_5",2.2008514677737e-07,0,0,0
+"Without persona response times","50%","ORIENT_8",4.09423000819424e-08,0,0,0

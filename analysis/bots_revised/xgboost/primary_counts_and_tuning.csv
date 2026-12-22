@@ -1,0 +1,5 @@
+model,TP,FP,TN,FN,n_training_humans,n_training_bots,n_test_humans,n_test_bots,n_predictors,n_encoded,best_rounds,selected_lambda,cv_pr_auc
+"All response times",51,1,472,1,1890,206,473,52,87,129,106,NA,1
+"Without persona response times",50,1,472,2,1890,206,473,52,83,125,68,NA,0.999761999199174
+"Answers only",50,0,473,2,1890,206,473,52,42,84,104,NA,0.999313517237486
+"Attitudes only",48,6,467,4,1890,206,473,52,18,18,122,NA,0.98944979305656

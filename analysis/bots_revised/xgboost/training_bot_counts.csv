@@ -1,0 +1,5 @@
+bot_fraction,n_training_humans,n_training_bots,n_test_humans,n_test_bots
+"100%",1890,206,473,52
+"50%",1890,103,473,52
+"20%",1890,41,473,52
+"10%",1890,21,473,52

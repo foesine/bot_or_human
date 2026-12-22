@@ -1,0 +1,2101 @@
+test_row,source_row,observed,probability_bot,predicted,bot_source,classifier,model,split_seed,bot_fraction
+1,3,human,0.00307657173834741,human,revised,xgboost,All response times,123,100%
+2,15,human,0.00382230430841446,human,revised,xgboost,All response times,123,100%
+3,21,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+4,28,human,0.00524653820320964,human,revised,xgboost,All response times,123,100%
+5,42,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+6,43,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+7,47,human,0.00451167672872543,human,revised,xgboost,All response times,123,100%
+8,50,human,0.00494263600558043,human,revised,xgboost,All response times,123,100%
+9,53,human,0.00594996055588126,human,revised,xgboost,All response times,123,100%
+10,58,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+11,59,human,0.00304494588635862,human,revised,xgboost,All response times,123,100%
+12,65,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+13,66,human,0.00647176569327712,human,revised,xgboost,All response times,123,100%
+14,82,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+15,84,human,0.00315357884392142,human,revised,xgboost,All response times,123,100%
+16,85,human,0.00396875664591789,human,revised,xgboost,All response times,123,100%
+17,96,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+18,97,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+19,106,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+20,107,human,0.00334826810285449,human,revised,xgboost,All response times,123,100%
+21,109,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+22,110,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+23,111,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+24,113,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+25,128,human,0.00304494588635862,human,revised,xgboost,All response times,123,100%
+26,129,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+27,131,human,0.00320309074595571,human,revised,xgboost,All response times,123,100%
+28,146,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+29,157,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+30,158,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+31,169,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+32,171,human,0.00944090820848942,human,revised,xgboost,All response times,123,100%
+33,186,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+34,197,human,0.112846285104752,human,revised,xgboost,All response times,123,100%
+35,212,human,0.00326401623897254,human,revised,xgboost,All response times,123,100%
+36,219,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+37,222,human,0.0145008936524391,human,revised,xgboost,All response times,123,100%
+38,226,human,0.0146342581138015,human,revised,xgboost,All response times,123,100%
+39,231,human,0.0031421862076968,human,revised,xgboost,All response times,123,100%
+40,233,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+41,235,human,0.00452514598146081,human,revised,xgboost,All response times,123,100%
+42,244,human,0.00627016089856625,human,revised,xgboost,All response times,123,100%
+43,246,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+44,248,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+45,257,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+46,260,human,0.00426370138302445,human,revised,xgboost,All response times,123,100%
+47,265,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+48,268,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+49,272,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+50,285,human,0.00655871070921421,human,revised,xgboost,All response times,123,100%
+51,288,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+52,293,human,0.00407802779227495,human,revised,xgboost,All response times,123,100%
+53,298,human,0.00648242607712746,human,revised,xgboost,All response times,123,100%
+54,302,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+55,305,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+56,306,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+57,308,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+58,324,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+59,333,human,0.00387348607182503,human,revised,xgboost,All response times,123,100%
+60,334,human,0.007746372371912,human,revised,xgboost,All response times,123,100%
+61,338,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+62,340,human,0.00364561798051,human,revised,xgboost,All response times,123,100%
+63,345,human,0.00377707462757826,human,revised,xgboost,All response times,123,100%
+64,350,human,0.00540028838440776,human,revised,xgboost,All response times,123,100%
+65,356,human,0.00527992378920317,human,revised,xgboost,All response times,123,100%
+66,359,human,0.00328156654722989,human,revised,xgboost,All response times,123,100%
+67,360,human,0.00307657173834741,human,revised,xgboost,All response times,123,100%
+68,361,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+69,364,human,0.010412116535008,human,revised,xgboost,All response times,123,100%
+70,368,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+71,370,human,0.00483804848045111,human,revised,xgboost,All response times,123,100%
+72,371,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+73,377,human,0.00461702793836594,human,revised,xgboost,All response times,123,100%
+74,382,human,0.00304494588635862,human,revised,xgboost,All response times,123,100%
+75,388,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+76,391,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+77,404,human,0.00373834045603871,human,revised,xgboost,All response times,123,100%
+78,410,human,0.00438830768689513,human,revised,xgboost,All response times,123,100%
+79,414,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+80,416,human,0.00422849226742983,human,revised,xgboost,All response times,123,100%
+81,418,human,0.00338360946625471,human,revised,xgboost,All response times,123,100%
+82,423,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+83,427,human,0.00557438470423222,human,revised,xgboost,All response times,123,100%
+84,428,human,0.00312231713905931,human,revised,xgboost,All response times,123,100%
+85,429,human,0.0031421862076968,human,revised,xgboost,All response times,123,100%
+86,437,human,0.00932843238115311,human,revised,xgboost,All response times,123,100%
+87,438,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+88,442,human,0.00522080948576331,human,revised,xgboost,All response times,123,100%
+89,451,human,0.0564828030765057,human,revised,xgboost,All response times,123,100%
+90,453,human,0.00515986792743206,human,revised,xgboost,All response times,123,100%
+91,454,human,0.00400149961933494,human,revised,xgboost,All response times,123,100%
+92,476,human,0.00307490793056786,human,revised,xgboost,All response times,123,100%
+93,478,human,0.00336257345043123,human,revised,xgboost,All response times,123,100%
+94,483,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+95,485,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+96,486,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+97,490,human,0.00336545938625932,human,revised,xgboost,All response times,123,100%
+98,496,human,0.00384903443045914,human,revised,xgboost,All response times,123,100%
+99,500,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+100,501,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+101,508,human,0.00473148282617331,human,revised,xgboost,All response times,123,100%
+102,509,human,0.0045366482809186,human,revised,xgboost,All response times,123,100%
+103,511,human,0.00402203109115362,human,revised,xgboost,All response times,123,100%
+104,513,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+105,514,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+106,518,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+107,519,human,0.00450703874230385,human,revised,xgboost,All response times,123,100%
+108,520,human,0.00792063493281603,human,revised,xgboost,All response times,123,100%
+109,521,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+110,534,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+111,540,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+112,541,human,0.036086305975914,human,revised,xgboost,All response times,123,100%
+113,546,human,0.00662929192185402,human,revised,xgboost,All response times,123,100%
+114,569,human,0.00716994423419237,human,revised,xgboost,All response times,123,100%
+115,570,human,0.0197668764740229,human,revised,xgboost,All response times,123,100%
+116,574,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+117,585,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+118,590,human,0.00474045053124428,human,revised,xgboost,All response times,123,100%
+119,596,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+120,603,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+121,604,human,0.00759660732001066,human,revised,xgboost,All response times,123,100%
+122,609,human,0.00446884473785758,human,revised,xgboost,All response times,123,100%
+123,622,human,0.0137864211574197,human,revised,xgboost,All response times,123,100%
+124,624,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+125,630,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+126,632,human,0.00415261788293719,human,revised,xgboost,All response times,123,100%
+127,637,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+128,644,human,0.027331268414855,human,revised,xgboost,All response times,123,100%
+129,652,human,0.00349673256278038,human,revised,xgboost,All response times,123,100%
+130,655,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+131,661,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+132,664,human,0.0038515639025718,human,revised,xgboost,All response times,123,100%
+133,666,human,0.0324468240141869,human,revised,xgboost,All response times,123,100%
+134,679,human,0.00622619455680251,human,revised,xgboost,All response times,123,100%
+135,687,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+136,689,human,0.00470947893336415,human,revised,xgboost,All response times,123,100%
+137,691,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+138,694,human,0.00332286697812378,human,revised,xgboost,All response times,123,100%
+139,715,human,0.004154815338552,human,revised,xgboost,All response times,123,100%
+140,724,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+141,726,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+142,734,human,0.0035687976051122,human,revised,xgboost,All response times,123,100%
+143,735,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+144,739,human,0.00311594572849572,human,revised,xgboost,All response times,123,100%
+145,748,human,0.00784541852772236,human,revised,xgboost,All response times,123,100%
+146,749,human,0.00340127875097096,human,revised,xgboost,All response times,123,100%
+147,759,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+148,760,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+149,762,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+150,763,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+151,769,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+152,771,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+153,774,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+154,777,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+155,784,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+156,787,human,0.00525795109570026,human,revised,xgboost,All response times,123,100%
+157,795,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+158,800,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+159,801,human,0.00432505132630467,human,revised,xgboost,All response times,123,100%
+160,811,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+161,813,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+162,815,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+163,821,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+164,824,human,0.00324475136585534,human,revised,xgboost,All response times,123,100%
+165,841,human,0.00498750153928995,human,revised,xgboost,All response times,123,100%
+166,844,human,0.0177337564527988,human,revised,xgboost,All response times,123,100%
+167,849,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+168,853,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+169,861,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+170,863,human,0.00385739514604211,human,revised,xgboost,All response times,123,100%
+171,864,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+172,870,human,0.00336257345043123,human,revised,xgboost,All response times,123,100%
+173,874,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+174,881,human,0.00331768323667347,human,revised,xgboost,All response times,123,100%
+175,882,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+176,883,human,0.00307657173834741,human,revised,xgboost,All response times,123,100%
+177,885,human,0.00346044590696692,human,revised,xgboost,All response times,123,100%
+178,890,human,0.00342842401005328,human,revised,xgboost,All response times,123,100%
+179,895,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+180,900,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+181,906,human,0.00329784722998738,human,revised,xgboost,All response times,123,100%
+182,920,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+183,921,human,0.00444181729108095,human,revised,xgboost,All response times,123,100%
+184,923,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+185,934,human,0.00316600012592971,human,revised,xgboost,All response times,123,100%
+186,940,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+187,942,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+188,944,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+189,949,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+190,951,human,0.00489207729697228,human,revised,xgboost,All response times,123,100%
+191,952,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+192,954,human,0.00356463389471173,human,revised,xgboost,All response times,123,100%
+193,955,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+194,962,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+195,966,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+196,968,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+197,972,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+198,976,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+199,977,human,0.00459520285949111,human,revised,xgboost,All response times,123,100%
+200,984,human,0.00425039930269122,human,revised,xgboost,All response times,123,100%
+201,991,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+202,1008,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+203,1009,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+204,1010,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+205,1014,human,0.00307657173834741,human,revised,xgboost,All response times,123,100%
+206,1018,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+207,1027,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+208,1031,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+209,1040,human,0.00312135531567037,human,revised,xgboost,All response times,123,100%
+210,1045,human,0.00332820252515376,human,revised,xgboost,All response times,123,100%
+211,1050,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+212,1055,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+213,1062,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+214,1067,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+215,1071,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+216,1072,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+217,1074,human,0.00599752692505717,human,revised,xgboost,All response times,123,100%
+218,1091,human,0.00520127406343818,human,revised,xgboost,All response times,123,100%
+219,1094,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+220,1103,human,0.00497065298259258,human,revised,xgboost,All response times,123,100%
+221,1105,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+222,1106,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+223,1111,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+224,1114,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+225,1121,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+226,1126,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+227,1133,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+228,1137,human,0.00402632961049676,human,revised,xgboost,All response times,123,100%
+229,1138,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+230,1140,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+231,1145,human,0.00393207604065537,human,revised,xgboost,All response times,123,100%
+232,1148,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+233,1151,human,0.00514706270769239,human,revised,xgboost,All response times,123,100%
+234,1156,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+235,1159,human,0.00586422346532345,human,revised,xgboost,All response times,123,100%
+236,1168,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+237,1171,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+238,1173,human,0.00304494588635862,human,revised,xgboost,All response times,123,100%
+239,1186,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+240,1192,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+241,1194,human,0.00351733132265508,human,revised,xgboost,All response times,123,100%
+242,1197,human,0.0036624779459089,human,revised,xgboost,All response times,123,100%
+243,1201,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+244,1202,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+245,1206,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+246,1214,human,0.00354280322790146,human,revised,xgboost,All response times,123,100%
+247,1220,human,0.00307490793056786,human,revised,xgboost,All response times,123,100%
+248,1222,human,0.00388308917172253,human,revised,xgboost,All response times,123,100%
+249,1224,human,0.00482799159362912,human,revised,xgboost,All response times,123,100%
+250,1226,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+251,1228,human,0.00342990038916469,human,revised,xgboost,All response times,123,100%
+252,1236,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+253,1240,human,0.00347141432575882,human,revised,xgboost,All response times,123,100%
+254,1245,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+255,1252,human,0.00564326206222177,human,revised,xgboost,All response times,123,100%
+256,1267,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+257,1280,human,0.00681632943451405,human,revised,xgboost,All response times,123,100%
+258,1281,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+259,1283,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+260,1284,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+261,1291,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+262,1292,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+263,1294,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+264,1310,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+265,1318,human,0.00666131591424346,human,revised,xgboost,All response times,123,100%
+266,1321,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+267,1331,human,0.004384761210531,human,revised,xgboost,All response times,123,100%
+268,1338,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+269,1342,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+270,1343,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+271,1349,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+272,1361,human,0.00342990038916469,human,revised,xgboost,All response times,123,100%
+273,1369,human,0.00432475795969367,human,revised,xgboost,All response times,123,100%
+274,1377,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+275,1380,human,0.00307657173834741,human,revised,xgboost,All response times,123,100%
+276,1383,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+277,1391,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+278,1398,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+279,1399,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+280,1402,human,0.00402632961049676,human,revised,xgboost,All response times,123,100%
+281,1411,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+282,1418,human,0.00389746879227459,human,revised,xgboost,All response times,123,100%
+283,1421,human,0.0031421862076968,human,revised,xgboost,All response times,123,100%
+284,1422,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+285,1423,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+286,1428,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+287,1429,human,0.00316009460948408,human,revised,xgboost,All response times,123,100%
+288,1433,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+289,1434,human,0.00421077292412519,human,revised,xgboost,All response times,123,100%
+290,1438,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+291,1441,human,0.0361341871321201,human,revised,xgboost,All response times,123,100%
+292,1447,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+293,1462,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+294,1473,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+295,1479,human,0.00342842401005328,human,revised,xgboost,All response times,123,100%
+296,1484,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+297,1486,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+298,1491,human,0.00358314602635801,human,revised,xgboost,All response times,123,100%
+299,1494,human,0.00399280339479446,human,revised,xgboost,All response times,123,100%
+300,1504,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+301,1518,human,0.00704867439344525,human,revised,xgboost,All response times,123,100%
+302,1521,human,0.00396875664591789,human,revised,xgboost,All response times,123,100%
+303,1530,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+304,1532,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+305,1533,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+306,1543,human,0.0032734633423388,human,revised,xgboost,All response times,123,100%
+307,1544,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+308,1545,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+309,1550,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+310,1556,human,0.00518072303384543,human,revised,xgboost,All response times,123,100%
+311,1558,human,0.00544066540896893,human,revised,xgboost,All response times,123,100%
+312,1563,human,0.0122054237872362,human,revised,xgboost,All response times,123,100%
+313,1566,human,0.00514483638107777,human,revised,xgboost,All response times,123,100%
+314,1567,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+315,1570,human,0.00310613075271249,human,revised,xgboost,All response times,123,100%
+316,1571,human,0.00307657173834741,human,revised,xgboost,All response times,123,100%
+317,1580,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+318,1583,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+319,1587,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+320,1598,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+321,1601,human,0.00313088065013289,human,revised,xgboost,All response times,123,100%
+322,1606,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+323,1610,human,0.00998992566019297,human,revised,xgboost,All response times,123,100%
+324,1619,human,0.0265871174633503,human,revised,xgboost,All response times,123,100%
+325,1625,human,0.0269240885972977,human,revised,xgboost,All response times,123,100%
+326,1629,human,0.0595332682132721,human,revised,xgboost,All response times,123,100%
+327,1632,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+328,1633,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+329,1635,human,0.00316600012592971,human,revised,xgboost,All response times,123,100%
+330,1637,human,0.00390450633130968,human,revised,xgboost,All response times,123,100%
+331,1643,human,0.00384972174651921,human,revised,xgboost,All response times,123,100%
+332,1653,human,0.0239739771932364,human,revised,xgboost,All response times,123,100%
+333,1655,human,0.00304494588635862,human,revised,xgboost,All response times,123,100%
+334,1660,human,0.00350878271274269,human,revised,xgboost,All response times,123,100%
+335,1665,human,0.00398788182064891,human,revised,xgboost,All response times,123,100%
+336,1669,human,0.00527702691033483,human,revised,xgboost,All response times,123,100%
+337,1676,human,0.00624524103477597,human,revised,xgboost,All response times,123,100%
+338,1678,human,0.00310613075271249,human,revised,xgboost,All response times,123,100%
+339,1679,human,0.00390450633130968,human,revised,xgboost,All response times,123,100%
+340,1686,human,0.00445289071649313,human,revised,xgboost,All response times,123,100%
+341,1687,human,0.00566118583083153,human,revised,xgboost,All response times,123,100%
+342,1688,human,0.00333291152492166,human,revised,xgboost,All response times,123,100%
+343,1689,human,0.00602187169715762,human,revised,xgboost,All response times,123,100%
+344,1693,human,0.00336493947543204,human,revised,xgboost,All response times,123,100%
+345,1694,human,0.00548083940520883,human,revised,xgboost,All response times,123,100%
+346,1696,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+347,1700,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+348,1705,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+349,1707,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+350,1710,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+351,1718,human,0.00415209354832768,human,revised,xgboost,All response times,123,100%
+352,1726,human,0.00327379629015923,human,revised,xgboost,All response times,123,100%
+353,1730,human,0.0032431660220027,human,revised,xgboost,All response times,123,100%
+354,1734,human,0.0236173141747713,human,revised,xgboost,All response times,123,100%
+355,1741,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+356,1744,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+357,1748,human,0.0045711207203567,human,revised,xgboost,All response times,123,100%
+358,1759,human,0.0067586088553071,human,revised,xgboost,All response times,123,100%
+359,1761,human,0.00441893422976136,human,revised,xgboost,All response times,123,100%
+360,1769,human,0.00585329765453935,human,revised,xgboost,All response times,123,100%
+361,1776,human,0.0357281044125557,human,revised,xgboost,All response times,123,100%
+362,1780,human,0.00479672802612186,human,revised,xgboost,All response times,123,100%
+363,1785,human,0.00317461835220456,human,revised,xgboost,All response times,123,100%
+364,1797,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+365,1798,human,0.0138524202629924,human,revised,xgboost,All response times,123,100%
+366,1803,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+367,1807,human,0.00532034737989306,human,revised,xgboost,All response times,123,100%
+368,1810,human,0.00441376399248838,human,revised,xgboost,All response times,123,100%
+369,1816,human,0.00830327533185482,human,revised,xgboost,All response times,123,100%
+370,1818,human,0.00464479019865394,human,revised,xgboost,All response times,123,100%
+371,1822,human,0.00443028099834919,human,revised,xgboost,All response times,123,100%
+372,1826,human,0.0106414658948779,human,revised,xgboost,All response times,123,100%
+373,1830,human,0.0035687976051122,human,revised,xgboost,All response times,123,100%
+374,1832,human,0.00446281349286437,human,revised,xgboost,All response times,123,100%
+375,1834,human,0.0044887000694871,human,revised,xgboost,All response times,123,100%
+376,1843,human,0.00399943673983216,human,revised,xgboost,All response times,123,100%
+377,1846,human,0.0114995008334517,human,revised,xgboost,All response times,123,100%
+378,1850,human,0.00389500590972602,human,revised,xgboost,All response times,123,100%
+379,1854,human,0.0032431660220027,human,revised,xgboost,All response times,123,100%
+380,1856,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+381,1860,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+382,1869,human,0.00690425327047706,human,revised,xgboost,All response times,123,100%
+383,1878,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+384,1880,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+385,1883,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+386,1890,human,0.00517694931477308,human,revised,xgboost,All response times,123,100%
+387,1892,human,0.00434567360207438,human,revised,xgboost,All response times,123,100%
+388,1894,human,0.00365242082625628,human,revised,xgboost,All response times,123,100%
+389,1908,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+390,1909,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+391,1918,human,0.00373834045603871,human,revised,xgboost,All response times,123,100%
+392,1924,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+393,1925,human,0.00558617012575269,human,revised,xgboost,All response times,123,100%
+394,1938,human,0.00334494421258569,human,revised,xgboost,All response times,123,100%
+395,1939,human,0.00356462365016341,human,revised,xgboost,All response times,123,100%
+396,1940,human,0.00523577863350511,human,revised,xgboost,All response times,123,100%
+397,1942,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+398,1945,human,0.00340391765348613,human,revised,xgboost,All response times,123,100%
+399,1946,human,0.00303584733046591,human,revised,xgboost,All response times,123,100%
+400,1947,human,0.00425940938293934,human,revised,xgboost,All response times,123,100%
+401,1962,human,0.00576136913150549,human,revised,xgboost,All response times,123,100%
+402,1963,human,0.0032431660220027,human,revised,xgboost,All response times,123,100%
+403,1979,human,0.00387346954084933,human,revised,xgboost,All response times,123,100%
+404,1983,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+405,1985,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+406,1986,human,0.00361554441042244,human,revised,xgboost,All response times,123,100%
+407,1996,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+408,1998,human,0.00417128996923566,human,revised,xgboost,All response times,123,100%
+409,2008,human,0.00334826810285449,human,revised,xgboost,All response times,123,100%
+410,2021,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+411,2022,human,0.0393447205424309,human,revised,xgboost,All response times,123,100%
+412,2023,human,0.00446334946900606,human,revised,xgboost,All response times,123,100%
+413,2024,human,0.0199143402278423,human,revised,xgboost,All response times,123,100%
+414,2028,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+415,2031,human,0.00575867062434554,human,revised,xgboost,All response times,123,100%
+416,2036,human,0.00323380623012781,human,revised,xgboost,All response times,123,100%
+417,2040,human,0.00846526399254799,human,revised,xgboost,All response times,123,100%
+418,2042,human,0.00322193303145468,human,revised,xgboost,All response times,123,100%
+419,2045,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+420,2047,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+421,2050,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+422,2055,human,0.00311462348327041,human,revised,xgboost,All response times,123,100%
+423,2056,human,0.00427183276042342,human,revised,xgboost,All response times,123,100%
+424,2062,human,0.00316600012592971,human,revised,xgboost,All response times,123,100%
+425,2066,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+426,2068,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+427,2071,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+428,2075,human,0.0031421862076968,human,revised,xgboost,All response times,123,100%
+429,2095,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+430,2106,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+431,2107,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+432,2111,human,0.00427669147029519,human,revised,xgboost,All response times,123,100%
+433,2118,human,0.0042494791559875,human,revised,xgboost,All response times,123,100%
+434,2121,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+435,2136,human,0.0031421862076968,human,revised,xgboost,All response times,123,100%
+436,2140,human,0.00316600012592971,human,revised,xgboost,All response times,123,100%
+437,2146,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+438,2149,human,0.00390637060627341,human,revised,xgboost,All response times,123,100%
+439,2158,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+440,2163,human,0.0030524677131325,human,revised,xgboost,All response times,123,100%
+441,2174,human,0.00315120862796903,human,revised,xgboost,All response times,123,100%
+442,2179,human,0.86097651720047,bot,revised,xgboost,All response times,123,100%
+443,2182,human,0.00559719745069742,human,revised,xgboost,All response times,123,100%
+444,2189,human,0.00384972174651921,human,revised,xgboost,All response times,123,100%
+445,2190,human,0.00685688713565469,human,revised,xgboost,All response times,123,100%
+446,2192,human,0.0034688669256866,human,revised,xgboost,All response times,123,100%
+447,2193,human,0.00399521831423044,human,revised,xgboost,All response times,123,100%
+448,2197,human,0.00316009460948408,human,revised,xgboost,All response times,123,100%
+449,2198,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+450,2202,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+451,2209,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+452,2212,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+453,2224,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+454,2234,human,0.00518526649102569,human,revised,xgboost,All response times,123,100%
+455,2253,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+456,2257,human,0.00377835240215063,human,revised,xgboost,All response times,123,100%
+457,2266,human,0.00426400918513536,human,revised,xgboost,All response times,123,100%
+458,2277,human,0.00307657173834741,human,revised,xgboost,All response times,123,100%
+459,2286,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+460,2288,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+461,2289,human,0.0035687976051122,human,revised,xgboost,All response times,123,100%
+462,2306,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+463,2310,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+464,2314,human,0.0031421862076968,human,revised,xgboost,All response times,123,100%
+465,2315,human,0.00313088065013289,human,revised,xgboost,All response times,123,100%
+466,2316,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+467,2319,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+468,2320,human,0.00437051057815552,human,revised,xgboost,All response times,123,100%
+469,2323,human,0.00474990857765079,human,revised,xgboost,All response times,123,100%
+470,2330,human,0.00691246474161744,human,revised,xgboost,All response times,123,100%
+471,2352,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+472,2353,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+473,2362,human,0.0030077425763011,human,revised,xgboost,All response times,123,100%
+474,2366,bot,0.99234676361084,bot,revised,xgboost,All response times,123,100%
+475,2367,bot,0.996856570243835,bot,revised,xgboost,All response times,123,100%
+476,2379,bot,0.994905114173889,bot,revised,xgboost,All response times,123,100%
+477,2387,bot,0.993947982788086,bot,revised,xgboost,All response times,123,100%
+478,2389,bot,0.996807873249054,bot,revised,xgboost,All response times,123,100%
+479,2390,bot,0.995312094688416,bot,revised,xgboost,All response times,123,100%
+480,2392,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+481,2403,bot,0.996822118759155,bot,revised,xgboost,All response times,123,100%
+482,2407,bot,0.996105372905731,bot,revised,xgboost,All response times,123,100%
+483,2412,bot,0.995782256126404,bot,revised,xgboost,All response times,123,100%
+484,2417,bot,0.994265139102936,bot,revised,xgboost,All response times,123,100%
+485,2433,bot,0.995643019676208,bot,revised,xgboost,All response times,123,100%
+486,2435,bot,0.996856570243835,bot,revised,xgboost,All response times,123,100%
+487,2437,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+488,2439,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+489,2442,bot,0.990615606307983,bot,revised,xgboost,All response times,123,100%
+490,2448,bot,0.992996513843536,bot,revised,xgboost,All response times,123,100%
+491,2449,bot,0.996702492237091,bot,revised,xgboost,All response times,123,100%
+492,2450,bot,0.996351957321167,bot,revised,xgboost,All response times,123,100%
+493,2463,bot,0.995935082435608,bot,revised,xgboost,All response times,123,100%
+494,2466,bot,0.996822118759155,bot,revised,xgboost,All response times,123,100%
+495,2470,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+496,2476,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+497,2483,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+498,2487,bot,0.995846450328827,bot,revised,xgboost,All response times,123,100%
+499,2493,bot,0.996822118759155,bot,revised,xgboost,All response times,123,100%
+500,2501,bot,0.996521949768066,bot,revised,xgboost,All response times,123,100%
+501,2502,bot,0.996531188488007,bot,revised,xgboost,All response times,123,100%
+502,2503,bot,0.996583700180054,bot,revised,xgboost,All response times,123,100%
+503,2505,bot,0.992685556411743,bot,revised,xgboost,All response times,123,100%
+504,2509,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+505,2512,bot,0.996399283409119,bot,revised,xgboost,All response times,123,100%
+506,2521,bot,0.996717512607574,bot,revised,xgboost,All response times,123,100%
+507,2524,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+508,2525,bot,0.996683180332184,bot,revised,xgboost,All response times,123,100%
+509,2530,bot,0.994523406028748,bot,revised,xgboost,All response times,123,100%
+510,2532,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+511,2540,bot,0.996155560016632,bot,revised,xgboost,All response times,123,100%
+512,2551,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+513,2555,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+514,2558,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+515,2560,bot,0.993771255016327,bot,revised,xgboost,All response times,123,100%
+516,2561,bot,0.996173918247223,bot,revised,xgboost,All response times,123,100%
+517,2572,bot,0.996771037578583,bot,revised,xgboost,All response times,123,100%
+518,2584,bot,0.0262450203299522,human,revised,xgboost,All response times,123,100%
+519,2591,bot,0.996771037578583,bot,revised,xgboost,All response times,123,100%
+520,2596,bot,0.996806025505066,bot,revised,xgboost,All response times,123,100%
+521,2600,bot,0.592670023441315,bot,revised,xgboost,All response times,123,100%
+522,2615,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+523,2616,bot,0.996912479400635,bot,revised,xgboost,All response times,123,100%
+524,2618,bot,0.994695246219635,bot,revised,xgboost,All response times,123,100%
+525,2619,bot,0.993925392627716,bot,revised,xgboost,All response times,123,100%
+1,3,human,0.0183599460870028,human,revised,xgboost,Without persona response times,123,100%
+2,15,human,0.0197007618844509,human,revised,xgboost,Without persona response times,123,100%
+3,21,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+4,28,human,0.0191629491746426,human,revised,xgboost,Without persona response times,123,100%
+5,42,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+6,43,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+7,47,human,0.0203792024403811,human,revised,xgboost,Without persona response times,123,100%
+8,50,human,0.0206564906984568,human,revised,xgboost,Without persona response times,123,100%
+9,53,human,0.0196947772055864,human,revised,xgboost,Without persona response times,123,100%
+10,58,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+11,59,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+12,65,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+13,66,human,0.0282302722334862,human,revised,xgboost,Without persona response times,123,100%
+14,82,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+15,84,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+16,85,human,0.0208841040730476,human,revised,xgboost,Without persona response times,123,100%
+17,96,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+18,97,human,0.0175456702709198,human,revised,xgboost,Without persona response times,123,100%
+19,106,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+20,107,human,0.0178286787122488,human,revised,xgboost,Without persona response times,123,100%
+21,109,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+22,110,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+23,111,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+24,113,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+25,128,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+26,129,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+27,131,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+28,146,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+29,157,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+30,158,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+31,169,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+32,171,human,0.0223852768540382,human,revised,xgboost,Without persona response times,123,100%
+33,186,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+34,197,human,0.153823256492615,human,revised,xgboost,Without persona response times,123,100%
+35,212,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+36,219,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+37,222,human,0.0297311395406723,human,revised,xgboost,Without persona response times,123,100%
+38,226,human,0.0326932817697525,human,revised,xgboost,Without persona response times,123,100%
+39,231,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+40,233,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+41,235,human,0.0201723929494619,human,revised,xgboost,Without persona response times,123,100%
+42,244,human,0.0247633475810289,human,revised,xgboost,Without persona response times,123,100%
+43,246,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+44,248,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+45,257,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+46,260,human,0.020078219473362,human,revised,xgboost,Without persona response times,123,100%
+47,265,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+48,268,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+49,272,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+50,285,human,0.0246474370360374,human,revised,xgboost,Without persona response times,123,100%
+51,288,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+52,293,human,0.0188849754631519,human,revised,xgboost,Without persona response times,123,100%
+53,298,human,0.0182791687548161,human,revised,xgboost,Without persona response times,123,100%
+54,302,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+55,305,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+56,306,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+57,308,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+58,324,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+59,333,human,0.0188690200448036,human,revised,xgboost,Without persona response times,123,100%
+60,334,human,0.026276733726263,human,revised,xgboost,Without persona response times,123,100%
+61,338,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+62,340,human,0.0213539600372314,human,revised,xgboost,Without persona response times,123,100%
+63,345,human,0.0175722241401672,human,revised,xgboost,Without persona response times,123,100%
+64,350,human,0.0198552906513214,human,revised,xgboost,Without persona response times,123,100%
+65,356,human,0.018530098721385,human,revised,xgboost,Without persona response times,123,100%
+66,359,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+67,360,human,0.0183599460870028,human,revised,xgboost,Without persona response times,123,100%
+68,361,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+69,364,human,0.0276779606938362,human,revised,xgboost,Without persona response times,123,100%
+70,368,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+71,370,human,0.0183351058512926,human,revised,xgboost,Without persona response times,123,100%
+72,371,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+73,377,human,0.0202918034046888,human,revised,xgboost,Without persona response times,123,100%
+74,382,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+75,388,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+76,391,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+77,404,human,0.0214717481285334,human,revised,xgboost,Without persona response times,123,100%
+78,410,human,0.0175722241401672,human,revised,xgboost,Without persona response times,123,100%
+79,414,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+80,416,human,0.0185940936207771,human,revised,xgboost,Without persona response times,123,100%
+81,418,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+82,423,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+83,427,human,0.0214602760970593,human,revised,xgboost,Without persona response times,123,100%
+84,428,human,0.0183599460870028,human,revised,xgboost,Without persona response times,123,100%
+85,429,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+86,437,human,0.0427742563188076,human,revised,xgboost,Without persona response times,123,100%
+87,438,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+88,442,human,0.0247520133852959,human,revised,xgboost,Without persona response times,123,100%
+89,451,human,0.141101598739624,human,revised,xgboost,Without persona response times,123,100%
+90,453,human,0.0181499887257814,human,revised,xgboost,Without persona response times,123,100%
+91,454,human,0.0186836775392294,human,revised,xgboost,Without persona response times,123,100%
+92,476,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+93,478,human,0.0178286787122488,human,revised,xgboost,Without persona response times,123,100%
+94,483,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+95,485,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+96,486,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+97,490,human,0.0171128455549479,human,revised,xgboost,Without persona response times,123,100%
+98,496,human,0.0177271794527769,human,revised,xgboost,Without persona response times,123,100%
+99,500,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+100,501,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+101,508,human,0.0207032449543476,human,revised,xgboost,Without persona response times,123,100%
+102,509,human,0.0186320915818214,human,revised,xgboost,Without persona response times,123,100%
+103,511,human,0.0193090941756964,human,revised,xgboost,Without persona response times,123,100%
+104,513,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+105,514,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+106,518,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+107,519,human,0.0202902536839247,human,revised,xgboost,Without persona response times,123,100%
+108,520,human,0.0310580711811781,human,revised,xgboost,Without persona response times,123,100%
+109,521,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+110,534,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+111,540,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+112,541,human,0.130649909377098,human,revised,xgboost,Without persona response times,123,100%
+113,546,human,0.0253880955278873,human,revised,xgboost,Without persona response times,123,100%
+114,569,human,0.0249967928975821,human,revised,xgboost,Without persona response times,123,100%
+115,570,human,0.0663169696927071,human,revised,xgboost,Without persona response times,123,100%
+116,574,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+117,585,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+118,590,human,0.0202538054436445,human,revised,xgboost,Without persona response times,123,100%
+119,596,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+120,603,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+121,604,human,0.0265114791691303,human,revised,xgboost,Without persona response times,123,100%
+122,609,human,0.020101061090827,human,revised,xgboost,Without persona response times,123,100%
+123,622,human,0.048071876168251,human,revised,xgboost,Without persona response times,123,100%
+124,624,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+125,630,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+126,632,human,0.0175722241401672,human,revised,xgboost,Without persona response times,123,100%
+127,637,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+128,644,human,0.0443600602447987,human,revised,xgboost,Without persona response times,123,100%
+129,652,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+130,655,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+131,661,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+132,664,human,0.0193095449358225,human,revised,xgboost,Without persona response times,123,100%
+133,666,human,0.060332827270031,human,revised,xgboost,Without persona response times,123,100%
+134,679,human,0.0257586017251015,human,revised,xgboost,Without persona response times,123,100%
+135,687,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+136,689,human,0.0186266992241144,human,revised,xgboost,Without persona response times,123,100%
+137,691,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+138,694,human,0.0173881649971008,human,revised,xgboost,Without persona response times,123,100%
+139,715,human,0.0178286787122488,human,revised,xgboost,Without persona response times,123,100%
+140,724,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+141,726,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+142,734,human,0.0171233955770731,human,revised,xgboost,Without persona response times,123,100%
+143,735,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+144,739,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+145,748,human,0.0251950435340405,human,revised,xgboost,Without persona response times,123,100%
+146,749,human,0.0186471287161112,human,revised,xgboost,Without persona response times,123,100%
+147,759,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+148,760,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+149,762,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+150,763,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+151,769,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+152,771,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+153,774,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+154,777,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+155,784,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+156,787,human,0.0202046278864145,human,revised,xgboost,Without persona response times,123,100%
+157,795,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+158,800,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+159,801,human,0.0277123730629683,human,revised,xgboost,Without persona response times,123,100%
+160,811,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+161,813,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+162,815,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+163,821,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+164,824,human,0.0171128455549479,human,revised,xgboost,Without persona response times,123,100%
+165,841,human,0.0191882532089949,human,revised,xgboost,Without persona response times,123,100%
+166,844,human,0.0485993251204491,human,revised,xgboost,Without persona response times,123,100%
+167,849,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+168,853,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+169,861,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+170,863,human,0.0202538054436445,human,revised,xgboost,Without persona response times,123,100%
+171,864,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+172,870,human,0.0178286787122488,human,revised,xgboost,Without persona response times,123,100%
+173,874,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+174,881,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+175,882,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+176,883,human,0.0183599460870028,human,revised,xgboost,Without persona response times,123,100%
+177,885,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+178,890,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+179,895,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+180,900,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+181,906,human,0.0188660770654678,human,revised,xgboost,Without persona response times,123,100%
+182,920,human,0.0184077732264996,human,revised,xgboost,Without persona response times,123,100%
+183,921,human,0.0193863250315189,human,revised,xgboost,Without persona response times,123,100%
+184,923,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+185,934,human,0.0194642823189497,human,revised,xgboost,Without persona response times,123,100%
+186,940,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+187,942,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+188,944,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+189,949,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+190,951,human,0.0176747962832451,human,revised,xgboost,Without persona response times,123,100%
+191,952,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+192,954,human,0.0175633672624826,human,revised,xgboost,Without persona response times,123,100%
+193,955,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+194,962,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+195,966,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+196,968,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+197,972,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+198,976,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+199,977,human,0.0188849754631519,human,revised,xgboost,Without persona response times,123,100%
+200,984,human,0.0194131471216679,human,revised,xgboost,Without persona response times,123,100%
+201,991,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+202,1008,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+203,1009,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+204,1010,human,0.0175456702709198,human,revised,xgboost,Without persona response times,123,100%
+205,1014,human,0.0223911106586456,human,revised,xgboost,Without persona response times,123,100%
+206,1018,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+207,1027,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+208,1031,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+209,1040,human,0.0175456702709198,human,revised,xgboost,Without persona response times,123,100%
+210,1045,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+211,1050,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+212,1055,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+213,1062,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+214,1067,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+215,1071,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+216,1072,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+217,1074,human,0.0227900184690952,human,revised,xgboost,Without persona response times,123,100%
+218,1091,human,0.0263135805726051,human,revised,xgboost,Without persona response times,123,100%
+219,1094,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+220,1103,human,0.0272802114486694,human,revised,xgboost,Without persona response times,123,100%
+221,1105,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+222,1106,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+223,1111,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+224,1114,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+225,1121,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+226,1126,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+227,1133,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+228,1137,human,0.0232812035828829,human,revised,xgboost,Without persona response times,123,100%
+229,1138,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+230,1140,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+231,1145,human,0.0180640239268541,human,revised,xgboost,Without persona response times,123,100%
+232,1148,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+233,1151,human,0.0269867610186338,human,revised,xgboost,Without persona response times,123,100%
+234,1156,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+235,1159,human,0.0270056612789631,human,revised,xgboost,Without persona response times,123,100%
+236,1168,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+237,1171,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+238,1173,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+239,1186,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+240,1192,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+241,1194,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+242,1197,human,0.0177872441709042,human,revised,xgboost,Without persona response times,123,100%
+243,1201,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+244,1202,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+245,1206,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+246,1214,human,0.0171128455549479,human,revised,xgboost,Without persona response times,123,100%
+247,1220,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+248,1222,human,0.0201494842767715,human,revised,xgboost,Without persona response times,123,100%
+249,1224,human,0.0205230992287397,human,revised,xgboost,Without persona response times,123,100%
+250,1226,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+251,1228,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+252,1236,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+253,1240,human,0.0172128174453974,human,revised,xgboost,Without persona response times,123,100%
+254,1245,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+255,1252,human,0.0186627544462681,human,revised,xgboost,Without persona response times,123,100%
+256,1267,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+257,1280,human,0.0197491198778152,human,revised,xgboost,Without persona response times,123,100%
+258,1281,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+259,1283,human,0.0175456702709198,human,revised,xgboost,Without persona response times,123,100%
+260,1284,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+261,1291,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+262,1292,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+263,1294,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+264,1310,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+265,1318,human,0.0221222005784512,human,revised,xgboost,Without persona response times,123,100%
+266,1321,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+267,1331,human,0.0193169359117746,human,revised,xgboost,Without persona response times,123,100%
+268,1338,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+269,1342,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+270,1343,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+271,1349,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+272,1361,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+273,1369,human,0.019557124003768,human,revised,xgboost,Without persona response times,123,100%
+274,1377,human,0.0190283060073853,human,revised,xgboost,Without persona response times,123,100%
+275,1380,human,0.0183599460870028,human,revised,xgboost,Without persona response times,123,100%
+276,1383,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+277,1391,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+278,1398,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+279,1399,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+280,1402,human,0.0232812035828829,human,revised,xgboost,Without persona response times,123,100%
+281,1411,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+282,1418,human,0.0187106672674418,human,revised,xgboost,Without persona response times,123,100%
+283,1421,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+284,1422,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+285,1423,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+286,1428,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+287,1429,human,0.0175456702709198,human,revised,xgboost,Without persona response times,123,100%
+288,1433,human,0.0190283060073853,human,revised,xgboost,Without persona response times,123,100%
+289,1434,human,0.0183908026665449,human,revised,xgboost,Without persona response times,123,100%
+290,1438,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+291,1441,human,0.0752407759428024,human,revised,xgboost,Without persona response times,123,100%
+292,1447,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+293,1462,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+294,1473,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+295,1479,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+296,1484,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+297,1486,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+298,1491,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+299,1494,human,0.020523875951767,human,revised,xgboost,Without persona response times,123,100%
+300,1504,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+301,1518,human,0.0252314452081919,human,revised,xgboost,Without persona response times,123,100%
+302,1521,human,0.0208841040730476,human,revised,xgboost,Without persona response times,123,100%
+303,1530,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+304,1532,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+305,1533,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+306,1543,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+307,1544,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+308,1545,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+309,1550,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+310,1556,human,0.0186320915818214,human,revised,xgboost,Without persona response times,123,100%
+311,1558,human,0.0200169067829847,human,revised,xgboost,Without persona response times,123,100%
+312,1563,human,0.0294647477567196,human,revised,xgboost,Without persona response times,123,100%
+313,1566,human,0.0193863250315189,human,revised,xgboost,Without persona response times,123,100%
+314,1567,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+315,1570,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+316,1571,human,0.0190902426838875,human,revised,xgboost,Without persona response times,123,100%
+317,1580,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+318,1583,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+319,1587,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+320,1598,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+321,1601,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+322,1606,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+323,1610,human,0.0319165512919426,human,revised,xgboost,Without persona response times,123,100%
+324,1619,human,0.0435745753347874,human,revised,xgboost,Without persona response times,123,100%
+325,1625,human,0.0795554593205452,human,revised,xgboost,Without persona response times,123,100%
+326,1629,human,0.0857150554656982,human,revised,xgboost,Without persona response times,123,100%
+327,1632,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+328,1633,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+329,1635,human,0.0172609202563763,human,revised,xgboost,Without persona response times,123,100%
+330,1637,human,0.0191771779209375,human,revised,xgboost,Without persona response times,123,100%
+331,1643,human,0.0183590035885572,human,revised,xgboost,Without persona response times,123,100%
+332,1653,human,0.0410028696060181,human,revised,xgboost,Without persona response times,123,100%
+333,1655,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+334,1660,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+335,1665,human,0.0216964930295944,human,revised,xgboost,Without persona response times,123,100%
+336,1669,human,0.0208383221179247,human,revised,xgboost,Without persona response times,123,100%
+337,1676,human,0.0226178765296936,human,revised,xgboost,Without persona response times,123,100%
+338,1678,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+339,1679,human,0.0191771779209375,human,revised,xgboost,Without persona response times,123,100%
+340,1686,human,0.0202538054436445,human,revised,xgboost,Without persona response times,123,100%
+341,1687,human,0.0220573674887419,human,revised,xgboost,Without persona response times,123,100%
+342,1688,human,0.0175633672624826,human,revised,xgboost,Without persona response times,123,100%
+343,1689,human,0.0195826962590218,human,revised,xgboost,Without persona response times,123,100%
+344,1693,human,0.0173881649971008,human,revised,xgboost,Without persona response times,123,100%
+345,1694,human,0.0191776119172573,human,revised,xgboost,Without persona response times,123,100%
+346,1696,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+347,1700,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+348,1705,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+349,1707,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+350,1710,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+351,1718,human,0.018566220998764,human,revised,xgboost,Without persona response times,123,100%
+352,1726,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+353,1730,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+354,1734,human,0.0401685014367104,human,revised,xgboost,Without persona response times,123,100%
+355,1741,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+356,1744,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+357,1748,human,0.0193863250315189,human,revised,xgboost,Without persona response times,123,100%
+358,1759,human,0.0252698492258787,human,revised,xgboost,Without persona response times,123,100%
+359,1761,human,0.0200794618576765,human,revised,xgboost,Without persona response times,123,100%
+360,1769,human,0.0202677343040705,human,revised,xgboost,Without persona response times,123,100%
+361,1776,human,0.0610549189150333,human,revised,xgboost,Without persona response times,123,100%
+362,1780,human,0.0192521139979363,human,revised,xgboost,Without persona response times,123,100%
+363,1785,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+364,1797,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+365,1798,human,0.0363224297761917,human,revised,xgboost,Without persona response times,123,100%
+366,1803,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+367,1807,human,0.0231668911874294,human,revised,xgboost,Without persona response times,123,100%
+368,1810,human,0.0186518896371126,human,revised,xgboost,Without persona response times,123,100%
+369,1816,human,0.047505185008049,human,revised,xgboost,Without persona response times,123,100%
+370,1818,human,0.0198552906513214,human,revised,xgboost,Without persona response times,123,100%
+371,1822,human,0.0191782768815756,human,revised,xgboost,Without persona response times,123,100%
+372,1826,human,0.043761633336544,human,revised,xgboost,Without persona response times,123,100%
+373,1830,human,0.0171233955770731,human,revised,xgboost,Without persona response times,123,100%
+374,1832,human,0.0181639883667231,human,revised,xgboost,Without persona response times,123,100%
+375,1834,human,0.0203551650047302,human,revised,xgboost,Without persona response times,123,100%
+376,1843,human,0.0191191211342812,human,revised,xgboost,Without persona response times,123,100%
+377,1846,human,0.0260635055601597,human,revised,xgboost,Without persona response times,123,100%
+378,1850,human,0.0191139634698629,human,revised,xgboost,Without persona response times,123,100%
+379,1854,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+380,1856,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+381,1860,human,0.0190283060073853,human,revised,xgboost,Without persona response times,123,100%
+382,1869,human,0.0233045164495707,human,revised,xgboost,Without persona response times,123,100%
+383,1878,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+384,1880,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+385,1883,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+386,1890,human,0.0220892205834389,human,revised,xgboost,Without persona response times,123,100%
+387,1892,human,0.0251843091100454,human,revised,xgboost,Without persona response times,123,100%
+388,1894,human,0.0173881649971008,human,revised,xgboost,Without persona response times,123,100%
+389,1908,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+390,1909,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+391,1918,human,0.0202538054436445,human,revised,xgboost,Without persona response times,123,100%
+392,1924,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+393,1925,human,0.0225042700767517,human,revised,xgboost,Without persona response times,123,100%
+394,1938,human,0.0175633672624826,human,revised,xgboost,Without persona response times,123,100%
+395,1939,human,0.0189782064408064,human,revised,xgboost,Without persona response times,123,100%
+396,1940,human,0.0205865744501352,human,revised,xgboost,Without persona response times,123,100%
+397,1942,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+398,1945,human,0.0172609202563763,human,revised,xgboost,Without persona response times,123,100%
+399,1946,human,0.01821493729949,human,revised,xgboost,Without persona response times,123,100%
+400,1947,human,0.018530098721385,human,revised,xgboost,Without persona response times,123,100%
+401,1962,human,0.019147951155901,human,revised,xgboost,Without persona response times,123,100%
+402,1963,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+403,1979,human,0.0170263927429914,human,revised,xgboost,Without persona response times,123,100%
+404,1983,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+405,1985,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+406,1986,human,0.0171233955770731,human,revised,xgboost,Without persona response times,123,100%
+407,1996,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+408,1998,human,0.0186320915818214,human,revised,xgboost,Without persona response times,123,100%
+409,2008,human,0.0178286787122488,human,revised,xgboost,Without persona response times,123,100%
+410,2021,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+411,2022,human,0.0962185487151146,human,revised,xgboost,Without persona response times,123,100%
+412,2023,human,0.0200798325240612,human,revised,xgboost,Without persona response times,123,100%
+413,2024,human,0.0400917530059814,human,revised,xgboost,Without persona response times,123,100%
+414,2028,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+415,2031,human,0.0235083308070898,human,revised,xgboost,Without persona response times,123,100%
+416,2036,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+417,2040,human,0.0183441787958145,human,revised,xgboost,Without persona response times,123,100%
+418,2042,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+419,2045,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+420,2047,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+421,2050,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+422,2055,human,0.0183599460870028,human,revised,xgboost,Without persona response times,123,100%
+423,2056,human,0.0193090941756964,human,revised,xgboost,Without persona response times,123,100%
+424,2062,human,0.0172609202563763,human,revised,xgboost,Without persona response times,123,100%
+425,2066,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+426,2068,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+427,2071,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+428,2075,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+429,2095,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+430,2106,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+431,2107,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+432,2111,human,0.0197421573102474,human,revised,xgboost,Without persona response times,123,100%
+433,2118,human,0.0212333705276251,human,revised,xgboost,Without persona response times,123,100%
+434,2121,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+435,2136,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+436,2140,human,0.0172609202563763,human,revised,xgboost,Without persona response times,123,100%
+437,2146,human,0.0190283060073853,human,revised,xgboost,Without persona response times,123,100%
+438,2149,human,0.0171233955770731,human,revised,xgboost,Without persona response times,123,100%
+439,2158,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+440,2163,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+441,2174,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+442,2179,human,0.760746717453003,bot,revised,xgboost,Without persona response times,123,100%
+443,2182,human,0.0220944117754698,human,revised,xgboost,Without persona response times,123,100%
+444,2189,human,0.0183590035885572,human,revised,xgboost,Without persona response times,123,100%
+445,2190,human,0.0198405366390944,human,revised,xgboost,Without persona response times,123,100%
+446,2192,human,0.0170263927429914,human,revised,xgboost,Without persona response times,123,100%
+447,2193,human,0.0199188161641359,human,revised,xgboost,Without persona response times,123,100%
+448,2197,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+449,2198,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+450,2202,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+451,2209,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+452,2212,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+453,2224,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+454,2234,human,0.0192704163491726,human,revised,xgboost,Without persona response times,123,100%
+455,2253,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+456,2257,human,0.019379585981369,human,revised,xgboost,Without persona response times,123,100%
+457,2266,human,0.0176856871694326,human,revised,xgboost,Without persona response times,123,100%
+458,2277,human,0.0183599460870028,human,revised,xgboost,Without persona response times,123,100%
+459,2286,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+460,2288,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+461,2289,human,0.0174922645092011,human,revised,xgboost,Without persona response times,123,100%
+462,2306,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+463,2310,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+464,2314,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+465,2315,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+466,2316,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+467,2319,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+468,2320,human,0.018726471811533,human,revised,xgboost,Without persona response times,123,100%
+469,2323,human,0.0196983758360147,human,revised,xgboost,Without persona response times,123,100%
+470,2330,human,0.0217177215963602,human,revised,xgboost,Without persona response times,123,100%
+471,2352,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+472,2353,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+473,2362,human,0.0168734453618526,human,revised,xgboost,Without persona response times,123,100%
+474,2366,bot,0.972156465053558,bot,revised,xgboost,Without persona response times,123,100%
+475,2367,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+476,2379,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+477,2387,bot,0.979248940944672,bot,revised,xgboost,Without persona response times,123,100%
+478,2389,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+479,2390,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+480,2392,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+481,2403,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+482,2407,bot,0.981066703796387,bot,revised,xgboost,Without persona response times,123,100%
+483,2412,bot,0.980799317359924,bot,revised,xgboost,Without persona response times,123,100%
+484,2417,bot,0.979248940944672,bot,revised,xgboost,Without persona response times,123,100%
+485,2433,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+486,2435,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+487,2437,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+488,2439,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+489,2442,bot,0.964089453220367,bot,revised,xgboost,Without persona response times,123,100%
+490,2448,bot,0.979248940944672,bot,revised,xgboost,Without persona response times,123,100%
+491,2449,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+492,2450,bot,0.980412006378174,bot,revised,xgboost,Without persona response times,123,100%
+493,2463,bot,0.982136309146881,bot,revised,xgboost,Without persona response times,123,100%
+494,2466,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+495,2470,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+496,2476,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+497,2483,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+498,2487,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+499,2493,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+500,2501,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+501,2502,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+502,2503,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+503,2505,bot,0.980094790458679,bot,revised,xgboost,Without persona response times,123,100%
+504,2509,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+505,2512,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+506,2521,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+507,2524,bot,0.982136309146881,bot,revised,xgboost,Without persona response times,123,100%
+508,2525,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+509,2530,bot,0.976057171821594,bot,revised,xgboost,Without persona response times,123,100%
+510,2532,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+511,2540,bot,0.982136309146881,bot,revised,xgboost,Without persona response times,123,100%
+512,2551,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+513,2555,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+514,2558,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+515,2560,bot,0.979248940944672,bot,revised,xgboost,Without persona response times,123,100%
+516,2561,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+517,2572,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+518,2584,bot,0.0680461823940277,human,revised,xgboost,Without persona response times,123,100%
+519,2591,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+520,2596,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+521,2600,bot,0.350661724805832,human,revised,xgboost,Without persona response times,123,100%
+522,2615,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+523,2616,bot,0.982737362384796,bot,revised,xgboost,Without persona response times,123,100%
+524,2618,bot,0.97849977016449,bot,revised,xgboost,Without persona response times,123,100%
+525,2619,bot,0.974528074264526,bot,revised,xgboost,Without persona response times,123,100%
+1,3,human,0.00445019593462348,human,revised,xgboost,Answers only,123,100%
+2,15,human,0.00352828670293093,human,revised,xgboost,Answers only,123,100%
+3,21,human,0.00366734643466771,human,revised,xgboost,Answers only,123,100%
+4,28,human,0.00373585522174835,human,revised,xgboost,Answers only,123,100%
+5,42,human,0.019140187650919,human,revised,xgboost,Answers only,123,100%
+6,43,human,0.00391233107075095,human,revised,xgboost,Answers only,123,100%
+7,47,human,0.0114659266546369,human,revised,xgboost,Answers only,123,100%
+8,50,human,0.0035843790974468,human,revised,xgboost,Answers only,123,100%
+9,53,human,0.00489122280851007,human,revised,xgboost,Answers only,123,100%
+10,58,human,0.0434062294661999,human,revised,xgboost,Answers only,123,100%
+11,59,human,0.00539337517693639,human,revised,xgboost,Answers only,123,100%
+12,65,human,0.00364671950228512,human,revised,xgboost,Answers only,123,100%
+13,66,human,0.00445456895977259,human,revised,xgboost,Answers only,123,100%
+14,82,human,0.00310478312894702,human,revised,xgboost,Answers only,123,100%
+15,84,human,0.0108130360022187,human,revised,xgboost,Answers only,123,100%
+16,85,human,0.00318434019573033,human,revised,xgboost,Answers only,123,100%
+17,96,human,0.0037780471611768,human,revised,xgboost,Answers only,123,100%
+18,97,human,0.0559576526284218,human,revised,xgboost,Answers only,123,100%
+19,106,human,0.00883976463228464,human,revised,xgboost,Answers only,123,100%
+20,107,human,0.00522917602211237,human,revised,xgboost,Answers only,123,100%
+21,109,human,0.00381237803958356,human,revised,xgboost,Answers only,123,100%
+22,110,human,0.00311634596437216,human,revised,xgboost,Answers only,123,100%
+23,111,human,0.00355726038105786,human,revised,xgboost,Answers only,123,100%
+24,113,human,0.0716723948717117,human,revised,xgboost,Answers only,123,100%
+25,128,human,0.0191026888787746,human,revised,xgboost,Answers only,123,100%
+26,129,human,0.00615524360910058,human,revised,xgboost,Answers only,123,100%
+27,131,human,0.00859050359576941,human,revised,xgboost,Answers only,123,100%
+28,146,human,0.00495476601645351,human,revised,xgboost,Answers only,123,100%
+29,157,human,0.00306649412959814,human,revised,xgboost,Answers only,123,100%
+30,158,human,0.00379626755602658,human,revised,xgboost,Answers only,123,100%
+31,169,human,0.00392459938302636,human,revised,xgboost,Answers only,123,100%
+32,171,human,0.00661207502707839,human,revised,xgboost,Answers only,123,100%
+33,186,human,0.0037523356731981,human,revised,xgboost,Answers only,123,100%
+34,197,human,0.00550185423344374,human,revised,xgboost,Answers only,123,100%
+35,212,human,0.00729363318532705,human,revised,xgboost,Answers only,123,100%
+36,219,human,0.00395736517384648,human,revised,xgboost,Answers only,123,100%
+37,222,human,0.00476555153727531,human,revised,xgboost,Answers only,123,100%
+38,226,human,0.0046640932559967,human,revised,xgboost,Answers only,123,100%
+39,231,human,0.00977209862321615,human,revised,xgboost,Answers only,123,100%
+40,233,human,0.00531783699989319,human,revised,xgboost,Answers only,123,100%
+41,235,human,0.00321376277133822,human,revised,xgboost,Answers only,123,100%
+42,244,human,0.00408024387434125,human,revised,xgboost,Answers only,123,100%
+43,246,human,0.00388749246485531,human,revised,xgboost,Answers only,123,100%
+44,248,human,0.00792398490011692,human,revised,xgboost,Answers only,123,100%
+45,257,human,0.0966577529907227,human,revised,xgboost,Answers only,123,100%
+46,260,human,0.00325895170681179,human,revised,xgboost,Answers only,123,100%
+47,265,human,0.00325396959669888,human,revised,xgboost,Answers only,123,100%
+48,268,human,0.00380195397883654,human,revised,xgboost,Answers only,123,100%
+49,272,human,0.00525919068604708,human,revised,xgboost,Answers only,123,100%
+50,285,human,0.0329675935208797,human,revised,xgboost,Answers only,123,100%
+51,288,human,0.00663668196648359,human,revised,xgboost,Answers only,123,100%
+52,293,human,0.0334888435900211,human,revised,xgboost,Answers only,123,100%
+53,298,human,0.0260879900306463,human,revised,xgboost,Answers only,123,100%
+54,302,human,0.00393368396908045,human,revised,xgboost,Answers only,123,100%
+55,305,human,0.00313518918119371,human,revised,xgboost,Answers only,123,100%
+56,306,human,0.00349435582756996,human,revised,xgboost,Answers only,123,100%
+57,308,human,0.0325139500200748,human,revised,xgboost,Answers only,123,100%
+58,324,human,0.00347809842787683,human,revised,xgboost,Answers only,123,100%
+59,333,human,0.00434220070019364,human,revised,xgboost,Answers only,123,100%
+60,334,human,0.00626944797113538,human,revised,xgboost,Answers only,123,100%
+61,338,human,0.00494984118267894,human,revised,xgboost,Answers only,123,100%
+62,340,human,0.00518436077982187,human,revised,xgboost,Answers only,123,100%
+63,345,human,0.00523930368945003,human,revised,xgboost,Answers only,123,100%
+64,350,human,0.0062308250926435,human,revised,xgboost,Answers only,123,100%
+65,356,human,0.00415908452123404,human,revised,xgboost,Answers only,123,100%
+66,359,human,0.00714455777779222,human,revised,xgboost,Answers only,123,100%
+67,360,human,0.00430945307016373,human,revised,xgboost,Answers only,123,100%
+68,361,human,0.00431859213858843,human,revised,xgboost,Answers only,123,100%
+69,364,human,0.00475549791008234,human,revised,xgboost,Answers only,123,100%
+70,368,human,0.00438951374962926,human,revised,xgboost,Answers only,123,100%
+71,370,human,0.00487321335822344,human,revised,xgboost,Answers only,123,100%
+72,371,human,0.0321678668260574,human,revised,xgboost,Answers only,123,100%
+73,377,human,0.00540511542931199,human,revised,xgboost,Answers only,123,100%
+74,382,human,0.00650482112541795,human,revised,xgboost,Answers only,123,100%
+75,388,human,0.00416038045659661,human,revised,xgboost,Answers only,123,100%
+76,391,human,0.00509745022282004,human,revised,xgboost,Answers only,123,100%
+77,404,human,0.00539197865873575,human,revised,xgboost,Answers only,123,100%
+78,410,human,0.0040414254181087,human,revised,xgboost,Answers only,123,100%
+79,414,human,0.00719813862815499,human,revised,xgboost,Answers only,123,100%
+80,416,human,0.00324738770723343,human,revised,xgboost,Answers only,123,100%
+81,418,human,0.00604353658854961,human,revised,xgboost,Answers only,123,100%
+82,423,human,0.00455876393243671,human,revised,xgboost,Answers only,123,100%
+83,427,human,0.00367370620369911,human,revised,xgboost,Answers only,123,100%
+84,428,human,0.00313518918119371,human,revised,xgboost,Answers only,123,100%
+85,429,human,0.00877690128982067,human,revised,xgboost,Answers only,123,100%
+86,437,human,0.00500651123002172,human,revised,xgboost,Answers only,123,100%
+87,438,human,0.00472345529124141,human,revised,xgboost,Answers only,123,100%
+88,442,human,0.00383074535056949,human,revised,xgboost,Answers only,123,100%
+89,451,human,0.00334093114361167,human,revised,xgboost,Answers only,123,100%
+90,453,human,0.0897411704063416,human,revised,xgboost,Answers only,123,100%
+91,454,human,0.00412151124328375,human,revised,xgboost,Answers only,123,100%
+92,476,human,0.00332630006596446,human,revised,xgboost,Answers only,123,100%
+93,478,human,0.00428833859041333,human,revised,xgboost,Answers only,123,100%
+94,483,human,0.0049821469001472,human,revised,xgboost,Answers only,123,100%
+95,485,human,0.00770337786525488,human,revised,xgboost,Answers only,123,100%
+96,486,human,0.00540720531716943,human,revised,xgboost,Answers only,123,100%
+97,490,human,0.00952458195388317,human,revised,xgboost,Answers only,123,100%
+98,496,human,0.00539260031655431,human,revised,xgboost,Answers only,123,100%
+99,500,human,0.00359125225804746,human,revised,xgboost,Answers only,123,100%
+100,501,human,0.0035555181093514,human,revised,xgboost,Answers only,123,100%
+101,508,human,0.00669111358001828,human,revised,xgboost,Answers only,123,100%
+102,509,human,0.0116558996960521,human,revised,xgboost,Answers only,123,100%
+103,511,human,0.00321002537384629,human,revised,xgboost,Answers only,123,100%
+104,513,human,0.00331254838965833,human,revised,xgboost,Answers only,123,100%
+105,514,human,0.00314615597017109,human,revised,xgboost,Answers only,123,100%
+106,518,human,0.00382051826454699,human,revised,xgboost,Answers only,123,100%
+107,519,human,0.00933433044701815,human,revised,xgboost,Answers only,123,100%
+108,520,human,0.00393779668956995,human,revised,xgboost,Answers only,123,100%
+109,521,human,0.0473873354494572,human,revised,xgboost,Answers only,123,100%
+110,534,human,0.00602252874523401,human,revised,xgboost,Answers only,123,100%
+111,540,human,0.00353845907375217,human,revised,xgboost,Answers only,123,100%
+112,541,human,0.00307791749946773,human,revised,xgboost,Answers only,123,100%
+113,546,human,0.0150717217475176,human,revised,xgboost,Answers only,123,100%
+114,569,human,0.0153419496491551,human,revised,xgboost,Answers only,123,100%
+115,570,human,0.463624984025955,human,revised,xgboost,Answers only,123,100%
+116,574,human,0.00551147945225239,human,revised,xgboost,Answers only,123,100%
+117,585,human,0.0123597225174308,human,revised,xgboost,Answers only,123,100%
+118,590,human,0.0104520916938782,human,revised,xgboost,Answers only,123,100%
+119,596,human,0.00337000284343958,human,revised,xgboost,Answers only,123,100%
+120,603,human,0.00313518918119371,human,revised,xgboost,Answers only,123,100%
+121,604,human,0.0050966301932931,human,revised,xgboost,Answers only,123,100%
+122,609,human,0.00517308758571744,human,revised,xgboost,Answers only,123,100%
+123,622,human,0.00340411672368646,human,revised,xgboost,Answers only,123,100%
+124,624,human,0.00346662779338658,human,revised,xgboost,Answers only,123,100%
+125,630,human,0.0058019021525979,human,revised,xgboost,Answers only,123,100%
+126,632,human,0.00717312190681696,human,revised,xgboost,Answers only,123,100%
+127,637,human,0.0130866030231118,human,revised,xgboost,Answers only,123,100%
+128,644,human,0.0123177086934447,human,revised,xgboost,Answers only,123,100%
+129,652,human,0.00570547208189964,human,revised,xgboost,Answers only,123,100%
+130,655,human,0.00456669228151441,human,revised,xgboost,Answers only,123,100%
+131,661,human,0.00330001069232821,human,revised,xgboost,Answers only,123,100%
+132,664,human,0.00466180266812444,human,revised,xgboost,Answers only,123,100%
+133,666,human,0.00940667372196913,human,revised,xgboost,Answers only,123,100%
+134,679,human,0.0036997189745307,human,revised,xgboost,Answers only,123,100%
+135,687,human,0.0186656061559916,human,revised,xgboost,Answers only,123,100%
+136,689,human,0.00448470469564199,human,revised,xgboost,Answers only,123,100%
+137,691,human,0.00614152289927006,human,revised,xgboost,Answers only,123,100%
+138,694,human,0.003736607497558,human,revised,xgboost,Answers only,123,100%
+139,715,human,0.00684528518468142,human,revised,xgboost,Answers only,123,100%
+140,724,human,0.0351800620555878,human,revised,xgboost,Answers only,123,100%
+141,726,human,0.0334543772041798,human,revised,xgboost,Answers only,123,100%
+142,734,human,0.00503669446334243,human,revised,xgboost,Answers only,123,100%
+143,735,human,0.00543807074427605,human,revised,xgboost,Answers only,123,100%
+144,739,human,0.00561677291989327,human,revised,xgboost,Answers only,123,100%
+145,748,human,0.010406251065433,human,revised,xgboost,Answers only,123,100%
+146,749,human,0.0039407960139215,human,revised,xgboost,Answers only,123,100%
+147,759,human,0.00533543340861797,human,revised,xgboost,Answers only,123,100%
+148,760,human,0.00508353300392628,human,revised,xgboost,Answers only,123,100%
+149,762,human,0.00379560398869216,human,revised,xgboost,Answers only,123,100%
+150,763,human,0.0328725390136242,human,revised,xgboost,Answers only,123,100%
+151,769,human,0.00775035377591848,human,revised,xgboost,Answers only,123,100%
+152,771,human,0.00397274550050497,human,revised,xgboost,Answers only,123,100%
+153,774,human,0.00392234092578292,human,revised,xgboost,Answers only,123,100%
+154,777,human,0.00423330394551158,human,revised,xgboost,Answers only,123,100%
+155,784,human,0.0491287373006344,human,revised,xgboost,Answers only,123,100%
+156,787,human,0.010478425770998,human,revised,xgboost,Answers only,123,100%
+157,795,human,0.00334391579963267,human,revised,xgboost,Answers only,123,100%
+158,800,human,0.00310478312894702,human,revised,xgboost,Answers only,123,100%
+159,801,human,0.00579566461965442,human,revised,xgboost,Answers only,123,100%
+160,811,human,0.00347093120217323,human,revised,xgboost,Answers only,123,100%
+161,813,human,0.00311377085745335,human,revised,xgboost,Answers only,123,100%
+162,815,human,0.00637382688000798,human,revised,xgboost,Answers only,123,100%
+163,821,human,0.00391526054590941,human,revised,xgboost,Answers only,123,100%
+164,824,human,0.00347030116245151,human,revised,xgboost,Answers only,123,100%
+165,841,human,0.00477564614266157,human,revised,xgboost,Answers only,123,100%
+166,844,human,0.0036320227663964,human,revised,xgboost,Answers only,123,100%
+167,849,human,0.003766730427742,human,revised,xgboost,Answers only,123,100%
+168,853,human,0.0043060090392828,human,revised,xgboost,Answers only,123,100%
+169,861,human,0.00509355077520013,human,revised,xgboost,Answers only,123,100%
+170,863,human,0.00374397775158286,human,revised,xgboost,Answers only,123,100%
+171,864,human,0.0031577383633703,human,revised,xgboost,Answers only,123,100%
+172,870,human,0.00314585794694722,human,revised,xgboost,Answers only,123,100%
+173,874,human,0.00306064519099891,human,revised,xgboost,Answers only,123,100%
+174,881,human,0.00368107529357076,human,revised,xgboost,Answers only,123,100%
+175,882,human,0.00438439892604947,human,revised,xgboost,Answers only,123,100%
+176,883,human,0.0273181069642305,human,revised,xgboost,Answers only,123,100%
+177,885,human,0.00338896038010716,human,revised,xgboost,Answers only,123,100%
+178,890,human,0.00315655767917633,human,revised,xgboost,Answers only,123,100%
+179,895,human,0.00536827137693763,human,revised,xgboost,Answers only,123,100%
+180,900,human,0.00501307332888246,human,revised,xgboost,Answers only,123,100%
+181,906,human,0.00386387389153242,human,revised,xgboost,Answers only,123,100%
+182,920,human,0.00795343052595854,human,revised,xgboost,Answers only,123,100%
+183,921,human,0.015499041415751,human,revised,xgboost,Answers only,123,100%
+184,923,human,0.0117041794583201,human,revised,xgboost,Answers only,123,100%
+185,934,human,0.00411392468959093,human,revised,xgboost,Answers only,123,100%
+186,940,human,0.308091223239899,human,revised,xgboost,Answers only,123,100%
+187,942,human,0.0044225649908185,human,revised,xgboost,Answers only,123,100%
+188,944,human,0.00635763956233859,human,revised,xgboost,Answers only,123,100%
+189,949,human,0.0038217178080231,human,revised,xgboost,Answers only,123,100%
+190,951,human,0.00331009668298066,human,revised,xgboost,Answers only,123,100%
+191,952,human,0.0381318405270577,human,revised,xgboost,Answers only,123,100%
+192,954,human,0.0032587458845228,human,revised,xgboost,Answers only,123,100%
+193,955,human,0.00378566281870008,human,revised,xgboost,Answers only,123,100%
+194,962,human,0.00347704254090786,human,revised,xgboost,Answers only,123,100%
+195,966,human,0.00391612527891994,human,revised,xgboost,Answers only,123,100%
+196,968,human,0.00456984108313918,human,revised,xgboost,Answers only,123,100%
+197,972,human,0.0391584634780884,human,revised,xgboost,Answers only,123,100%
+198,976,human,0.00443120207637548,human,revised,xgboost,Answers only,123,100%
+199,977,human,0.00878454186022282,human,revised,xgboost,Answers only,123,100%
+200,984,human,0.00341291166841984,human,revised,xgboost,Answers only,123,100%
+201,991,human,0.0155578693374991,human,revised,xgboost,Answers only,123,100%
+202,1008,human,0.0117246871814132,human,revised,xgboost,Answers only,123,100%
+203,1009,human,0.00431196624413133,human,revised,xgboost,Answers only,123,100%
+204,1010,human,0.00479226186871529,human,revised,xgboost,Answers only,123,100%
+205,1014,human,0.00361926341429353,human,revised,xgboost,Answers only,123,100%
+206,1018,human,0.00422431016340852,human,revised,xgboost,Answers only,123,100%
+207,1027,human,0.00390906725078821,human,revised,xgboost,Answers only,123,100%
+208,1031,human,0.00447561871260405,human,revised,xgboost,Answers only,123,100%
+209,1040,human,0.00421539973467588,human,revised,xgboost,Answers only,123,100%
+210,1045,human,0.0188753604888916,human,revised,xgboost,Answers only,123,100%
+211,1050,human,0.00434458442032337,human,revised,xgboost,Answers only,123,100%
+212,1055,human,0.00400431733578444,human,revised,xgboost,Answers only,123,100%
+213,1062,human,0.00750887207686901,human,revised,xgboost,Answers only,123,100%
+214,1067,human,0.00573856290429831,human,revised,xgboost,Answers only,123,100%
+215,1071,human,0.00309171061962843,human,revised,xgboost,Answers only,123,100%
+216,1072,human,0.00509363785386086,human,revised,xgboost,Answers only,123,100%
+217,1074,human,0.0360532067716122,human,revised,xgboost,Answers only,123,100%
+218,1091,human,0.00437167659401894,human,revised,xgboost,Answers only,123,100%
+219,1094,human,0.00335996970534325,human,revised,xgboost,Answers only,123,100%
+220,1103,human,0.00386011158116162,human,revised,xgboost,Answers only,123,100%
+221,1105,human,0.00499630253762007,human,revised,xgboost,Answers only,123,100%
+222,1106,human,0.00763129256665707,human,revised,xgboost,Answers only,123,100%
+223,1111,human,0.00425373669713736,human,revised,xgboost,Answers only,123,100%
+224,1114,human,0.0307085365056992,human,revised,xgboost,Answers only,123,100%
+225,1121,human,0.00385441863909364,human,revised,xgboost,Answers only,123,100%
+226,1126,human,0.00368609605357051,human,revised,xgboost,Answers only,123,100%
+227,1133,human,0.00462274439632893,human,revised,xgboost,Answers only,123,100%
+228,1137,human,0.0535169392824173,human,revised,xgboost,Answers only,123,100%
+229,1138,human,0.00316835450939834,human,revised,xgboost,Answers only,123,100%
+230,1140,human,0.00339518254622817,human,revised,xgboost,Answers only,123,100%
+231,1145,human,0.00650067487731576,human,revised,xgboost,Answers only,123,100%
+232,1148,human,0.0358172655105591,human,revised,xgboost,Answers only,123,100%
+233,1151,human,0.0602161660790443,human,revised,xgboost,Answers only,123,100%
+234,1156,human,0.00414329161867499,human,revised,xgboost,Answers only,123,100%
+235,1159,human,0.00880084559321404,human,revised,xgboost,Answers only,123,100%
+236,1168,human,0.0140501521527767,human,revised,xgboost,Answers only,123,100%
+237,1171,human,0.00305580720305443,human,revised,xgboost,Answers only,123,100%
+238,1173,human,0.00372481090016663,human,revised,xgboost,Answers only,123,100%
+239,1186,human,0.00878202635794878,human,revised,xgboost,Answers only,123,100%
+240,1192,human,0.00623879302293062,human,revised,xgboost,Answers only,123,100%
+241,1194,human,0.00983521807938814,human,revised,xgboost,Answers only,123,100%
+242,1197,human,0.0116771114990115,human,revised,xgboost,Answers only,123,100%
+243,1201,human,0.00313518918119371,human,revised,xgboost,Answers only,123,100%
+244,1202,human,0.00384850963018835,human,revised,xgboost,Answers only,123,100%
+245,1206,human,0.00343285710550845,human,revised,xgboost,Answers only,123,100%
+246,1214,human,0.0319006070494652,human,revised,xgboost,Answers only,123,100%
+247,1220,human,0.00461536506190896,human,revised,xgboost,Answers only,123,100%
+248,1222,human,0.00433299317955971,human,revised,xgboost,Answers only,123,100%
+249,1224,human,0.00984254386276007,human,revised,xgboost,Answers only,123,100%
+250,1226,human,0.00487386109307408,human,revised,xgboost,Answers only,123,100%
+251,1228,human,0.00760100455954671,human,revised,xgboost,Answers only,123,100%
+252,1236,human,0.00556569825857878,human,revised,xgboost,Answers only,123,100%
+253,1240,human,0.00427761115133762,human,revised,xgboost,Answers only,123,100%
+254,1245,human,0.00492631224915385,human,revised,xgboost,Answers only,123,100%
+255,1252,human,0.00774012925103307,human,revised,xgboost,Answers only,123,100%
+256,1267,human,0.00531398924067617,human,revised,xgboost,Answers only,123,100%
+257,1280,human,0.00475459266453981,human,revised,xgboost,Answers only,123,100%
+258,1281,human,0.00774797797203064,human,revised,xgboost,Answers only,123,100%
+259,1283,human,0.00536670861765742,human,revised,xgboost,Answers only,123,100%
+260,1284,human,0.00362432259134948,human,revised,xgboost,Answers only,123,100%
+261,1291,human,0.00317276711575687,human,revised,xgboost,Answers only,123,100%
+262,1292,human,0.00511661963537335,human,revised,xgboost,Answers only,123,100%
+263,1294,human,0.008078932762146,human,revised,xgboost,Answers only,123,100%
+264,1310,human,0.0515585020184517,human,revised,xgboost,Answers only,123,100%
+265,1318,human,0.00596932740882039,human,revised,xgboost,Answers only,123,100%
+266,1321,human,0.0105956885963678,human,revised,xgboost,Answers only,123,100%
+267,1331,human,0.00349490228109062,human,revised,xgboost,Answers only,123,100%
+268,1338,human,0.00609938055276871,human,revised,xgboost,Answers only,123,100%
+269,1342,human,0.00339248892851174,human,revised,xgboost,Answers only,123,100%
+270,1343,human,0.00903491582721472,human,revised,xgboost,Answers only,123,100%
+271,1349,human,0.00349539541639388,human,revised,xgboost,Answers only,123,100%
+272,1361,human,0.00625070929527283,human,revised,xgboost,Answers only,123,100%
+273,1369,human,0.00488125812262297,human,revised,xgboost,Answers only,123,100%
+274,1377,human,0.00362274376675487,human,revised,xgboost,Answers only,123,100%
+275,1380,human,0.00467692781239748,human,revised,xgboost,Answers only,123,100%
+276,1383,human,0.0130886286497116,human,revised,xgboost,Answers only,123,100%
+277,1391,human,0.0044222311116755,human,revised,xgboost,Answers only,123,100%
+278,1398,human,0.00310274702496827,human,revised,xgboost,Answers only,123,100%
+279,1399,human,0.00840479508042336,human,revised,xgboost,Answers only,123,100%
+280,1402,human,0.00520607503131032,human,revised,xgboost,Answers only,123,100%
+281,1411,human,0.0040704719722271,human,revised,xgboost,Answers only,123,100%
+282,1418,human,0.0187858380377293,human,revised,xgboost,Answers only,123,100%
+283,1421,human,0.0212520938366652,human,revised,xgboost,Answers only,123,100%
+284,1422,human,0.00528009934350848,human,revised,xgboost,Answers only,123,100%
+285,1423,human,0.00495575601235032,human,revised,xgboost,Answers only,123,100%
+286,1428,human,0.00312724686227739,human,revised,xgboost,Answers only,123,100%
+287,1429,human,0.0085059329867363,human,revised,xgboost,Answers only,123,100%
+288,1433,human,0.00355640682391822,human,revised,xgboost,Answers only,123,100%
+289,1434,human,0.00345441466197372,human,revised,xgboost,Answers only,123,100%
+290,1438,human,0.00520360842347145,human,revised,xgboost,Answers only,123,100%
+291,1441,human,0.00399403646588326,human,revised,xgboost,Answers only,123,100%
+292,1447,human,0.0047707986086607,human,revised,xgboost,Answers only,123,100%
+293,1462,human,0.0031399093568325,human,revised,xgboost,Answers only,123,100%
+294,1473,human,0.00496528344228864,human,revised,xgboost,Answers only,123,100%
+295,1479,human,0.00319685926660895,human,revised,xgboost,Answers only,123,100%
+296,1484,human,0.0176427438855171,human,revised,xgboost,Answers only,123,100%
+297,1486,human,0.00372538808733225,human,revised,xgboost,Answers only,123,100%
+298,1491,human,0.00321373203769326,human,revised,xgboost,Answers only,123,100%
+299,1494,human,0.0401376560330391,human,revised,xgboost,Answers only,123,100%
+300,1504,human,0.00504114758223295,human,revised,xgboost,Answers only,123,100%
+301,1518,human,0.0234250817447901,human,revised,xgboost,Answers only,123,100%
+302,1521,human,0.00326916575431824,human,revised,xgboost,Answers only,123,100%
+303,1530,human,0.00318434019573033,human,revised,xgboost,Answers only,123,100%
+304,1532,human,0.0083282133564353,human,revised,xgboost,Answers only,123,100%
+305,1533,human,0.00356195052154362,human,revised,xgboost,Answers only,123,100%
+306,1543,human,0.00785211008042097,human,revised,xgboost,Answers only,123,100%
+307,1544,human,0.00779961701482534,human,revised,xgboost,Answers only,123,100%
+308,1545,human,0.00328124058432877,human,revised,xgboost,Answers only,123,100%
+309,1550,human,0.00336812646128237,human,revised,xgboost,Answers only,123,100%
+310,1556,human,0.0124483164399862,human,revised,xgboost,Answers only,123,100%
+311,1558,human,0.0043417802080512,human,revised,xgboost,Answers only,123,100%
+312,1563,human,0.0319861583411694,human,revised,xgboost,Answers only,123,100%
+313,1566,human,0.00324502727016807,human,revised,xgboost,Answers only,123,100%
+314,1567,human,0.00317960768006742,human,revised,xgboost,Answers only,123,100%
+315,1570,human,0.0047566625289619,human,revised,xgboost,Answers only,123,100%
+316,1571,human,0.0100763645023108,human,revised,xgboost,Answers only,123,100%
+317,1580,human,0.00559205375611782,human,revised,xgboost,Answers only,123,100%
+318,1583,human,0.0036930707283318,human,revised,xgboost,Answers only,123,100%
+319,1587,human,0.0118323396891356,human,revised,xgboost,Answers only,123,100%
+320,1598,human,0.0261538755148649,human,revised,xgboost,Answers only,123,100%
+321,1601,human,0.00469552120193839,human,revised,xgboost,Answers only,123,100%
+322,1606,human,0.0045045530423522,human,revised,xgboost,Answers only,123,100%
+323,1610,human,0.00472960807383061,human,revised,xgboost,Answers only,123,100%
+324,1619,human,0.00883474014699459,human,revised,xgboost,Answers only,123,100%
+325,1625,human,0.0072208484634757,human,revised,xgboost,Answers only,123,100%
+326,1629,human,0.0242756903171539,human,revised,xgboost,Answers only,123,100%
+327,1632,human,0.18630738556385,human,revised,xgboost,Answers only,123,100%
+328,1633,human,0.00506796222180128,human,revised,xgboost,Answers only,123,100%
+329,1635,human,0.00745632266625762,human,revised,xgboost,Answers only,123,100%
+330,1637,human,0.00535235134884715,human,revised,xgboost,Answers only,123,100%
+331,1643,human,0.00493896240368486,human,revised,xgboost,Answers only,123,100%
+332,1653,human,0.0106527367606759,human,revised,xgboost,Answers only,123,100%
+333,1655,human,0.0071518742479384,human,revised,xgboost,Answers only,123,100%
+334,1660,human,0.00422654952853918,human,revised,xgboost,Answers only,123,100%
+335,1665,human,0.00373447616584599,human,revised,xgboost,Answers only,123,100%
+336,1669,human,0.00572653952986002,human,revised,xgboost,Answers only,123,100%
+337,1676,human,0.00379096786491573,human,revised,xgboost,Answers only,123,100%
+338,1678,human,0.0047610211186111,human,revised,xgboost,Answers only,123,100%
+339,1679,human,0.00533921038731933,human,revised,xgboost,Answers only,123,100%
+340,1686,human,0.0113309044390917,human,revised,xgboost,Answers only,123,100%
+341,1687,human,0.00743393320590258,human,revised,xgboost,Answers only,123,100%
+342,1688,human,0.00418818974867463,human,revised,xgboost,Answers only,123,100%
+343,1689,human,0.00371579732745886,human,revised,xgboost,Answers only,123,100%
+344,1693,human,0.00345315760932863,human,revised,xgboost,Answers only,123,100%
+345,1694,human,0.00393238989636302,human,revised,xgboost,Answers only,123,100%
+346,1696,human,0.00653430726379156,human,revised,xgboost,Answers only,123,100%
+347,1700,human,0.00345027889125049,human,revised,xgboost,Answers only,123,100%
+348,1705,human,0.0192905776202679,human,revised,xgboost,Answers only,123,100%
+349,1707,human,0.00329454941675067,human,revised,xgboost,Answers only,123,100%
+350,1710,human,0.00475282873958349,human,revised,xgboost,Answers only,123,100%
+351,1718,human,0.0131810577586293,human,revised,xgboost,Answers only,123,100%
+352,1726,human,0.0300303511321545,human,revised,xgboost,Answers only,123,100%
+353,1730,human,0.00914508197456598,human,revised,xgboost,Answers only,123,100%
+354,1734,human,0.00329281482845545,human,revised,xgboost,Answers only,123,100%
+355,1741,human,0.00487820850685239,human,revised,xgboost,Answers only,123,100%
+356,1744,human,0.00353111978620291,human,revised,xgboost,Answers only,123,100%
+357,1748,human,0.0032263002358377,human,revised,xgboost,Answers only,123,100%
+358,1759,human,0.0411798022687435,human,revised,xgboost,Answers only,123,100%
+359,1761,human,0.00365338590927422,human,revised,xgboost,Answers only,123,100%
+360,1769,human,0.0031937959138304,human,revised,xgboost,Answers only,123,100%
+361,1776,human,0.0036278422921896,human,revised,xgboost,Answers only,123,100%
+362,1780,human,0.00387188978493214,human,revised,xgboost,Answers only,123,100%
+363,1785,human,0.0039893458597362,human,revised,xgboost,Answers only,123,100%
+364,1797,human,0.00396041665226221,human,revised,xgboost,Answers only,123,100%
+365,1798,human,0.00338290072977543,human,revised,xgboost,Answers only,123,100%
+366,1803,human,0.00417242711409926,human,revised,xgboost,Answers only,123,100%
+367,1807,human,0.00470740720629692,human,revised,xgboost,Answers only,123,100%
+368,1810,human,0.0046998686157167,human,revised,xgboost,Answers only,123,100%
+369,1816,human,0.0139479180797935,human,revised,xgboost,Answers only,123,100%
+370,1818,human,0.00709468824788928,human,revised,xgboost,Answers only,123,100%
+371,1822,human,0.00546874292194843,human,revised,xgboost,Answers only,123,100%
+372,1826,human,0.277362287044525,human,revised,xgboost,Answers only,123,100%
+373,1830,human,0.00305580720305443,human,revised,xgboost,Answers only,123,100%
+374,1832,human,0.00394558487460017,human,revised,xgboost,Answers only,123,100%
+375,1834,human,0.00834081321954727,human,revised,xgboost,Answers only,123,100%
+376,1843,human,0.00313518918119371,human,revised,xgboost,Answers only,123,100%
+377,1846,human,0.0071216681972146,human,revised,xgboost,Answers only,123,100%
+378,1850,human,0.003868113970384,human,revised,xgboost,Answers only,123,100%
+379,1854,human,0.00596413528546691,human,revised,xgboost,Answers only,123,100%
+380,1856,human,0.00544561399146915,human,revised,xgboost,Answers only,123,100%
+381,1860,human,0.00372904422692955,human,revised,xgboost,Answers only,123,100%
+382,1869,human,0.00815342925488949,human,revised,xgboost,Answers only,123,100%
+383,1878,human,0.00720552634447813,human,revised,xgboost,Answers only,123,100%
+384,1880,human,0.00365997687913477,human,revised,xgboost,Answers only,123,100%
+385,1883,human,0.00393802486360073,human,revised,xgboost,Answers only,123,100%
+386,1890,human,0.00394664192572236,human,revised,xgboost,Answers only,123,100%
+387,1892,human,0.00680135376751423,human,revised,xgboost,Answers only,123,100%
+388,1894,human,0.00431838119402528,human,revised,xgboost,Answers only,123,100%
+389,1908,human,0.0043801567517221,human,revised,xgboost,Answers only,123,100%
+390,1909,human,0.00304728886112571,human,revised,xgboost,Answers only,123,100%
+391,1918,human,0.0128827570006251,human,revised,xgboost,Answers only,123,100%
+392,1924,human,0.00336696766316891,human,revised,xgboost,Answers only,123,100%
+393,1925,human,0.00556166144087911,human,revised,xgboost,Answers only,123,100%
+394,1938,human,0.0104943877086043,human,revised,xgboost,Answers only,123,100%
+395,1939,human,0.0110832704231143,human,revised,xgboost,Answers only,123,100%
+396,1940,human,0.00536552490666509,human,revised,xgboost,Answers only,123,100%
+397,1942,human,0.00325065082870424,human,revised,xgboost,Answers only,123,100%
+398,1945,human,0.00305358250625432,human,revised,xgboost,Answers only,123,100%
+399,1946,human,0.00379426265135407,human,revised,xgboost,Answers only,123,100%
+400,1947,human,0.00805596075952053,human,revised,xgboost,Answers only,123,100%
+401,1962,human,0.00486125657334924,human,revised,xgboost,Answers only,123,100%
+402,1963,human,0.00432302337139845,human,revised,xgboost,Answers only,123,100%
+403,1979,human,0.00377173139713705,human,revised,xgboost,Answers only,123,100%
+404,1983,human,0.00466421945020556,human,revised,xgboost,Answers only,123,100%
+405,1985,human,0.00335595151409507,human,revised,xgboost,Answers only,123,100%
+406,1986,human,0.00401968834921718,human,revised,xgboost,Answers only,123,100%
+407,1996,human,0.0037586335092783,human,revised,xgboost,Answers only,123,100%
+408,1998,human,0.00585889117792249,human,revised,xgboost,Answers only,123,100%
+409,2008,human,0.00364310224540532,human,revised,xgboost,Answers only,123,100%
+410,2021,human,0.00377345900051296,human,revised,xgboost,Answers only,123,100%
+411,2022,human,0.0047769108787179,human,revised,xgboost,Answers only,123,100%
+412,2023,human,0.00472525088116527,human,revised,xgboost,Answers only,123,100%
+413,2024,human,0.00475515238940716,human,revised,xgboost,Answers only,123,100%
+414,2028,human,0.00329281482845545,human,revised,xgboost,Answers only,123,100%
+415,2031,human,0.00333430711179972,human,revised,xgboost,Answers only,123,100%
+416,2036,human,0.00378208723850548,human,revised,xgboost,Answers only,123,100%
+417,2040,human,0.00370605522766709,human,revised,xgboost,Answers only,123,100%
+418,2042,human,0.00351078575477004,human,revised,xgboost,Answers only,123,100%
+419,2045,human,0.366197526454926,human,revised,xgboost,Answers only,123,100%
+420,2047,human,0.0071567720733583,human,revised,xgboost,Answers only,123,100%
+421,2050,human,0.00320849684067071,human,revised,xgboost,Answers only,123,100%
+422,2055,human,0.00501277623698115,human,revised,xgboost,Answers only,123,100%
+423,2056,human,0.00321002537384629,human,revised,xgboost,Answers only,123,100%
+424,2062,human,0.00533067295327783,human,revised,xgboost,Answers only,123,100%
+425,2066,human,0.00579899828881025,human,revised,xgboost,Answers only,123,100%
+426,2068,human,0.00322607951238751,human,revised,xgboost,Answers only,123,100%
+427,2071,human,0.00322874239645898,human,revised,xgboost,Answers only,123,100%
+428,2075,human,0.0197778306901455,human,revised,xgboost,Answers only,123,100%
+429,2095,human,0.00318545149639249,human,revised,xgboost,Answers only,123,100%
+430,2106,human,0.00662114564329386,human,revised,xgboost,Answers only,123,100%
+431,2107,human,0.00379182142205536,human,revised,xgboost,Answers only,123,100%
+432,2111,human,0.00416392832994461,human,revised,xgboost,Answers only,123,100%
+433,2118,human,0.00531137362122536,human,revised,xgboost,Answers only,123,100%
+434,2121,human,0.00322128809057176,human,revised,xgboost,Answers only,123,100%
+435,2136,human,0.0264408588409424,human,revised,xgboost,Answers only,123,100%
+436,2140,human,0.0245919469743967,human,revised,xgboost,Answers only,123,100%
+437,2146,human,0.00314585794694722,human,revised,xgboost,Answers only,123,100%
+438,2149,human,0.00788848288357258,human,revised,xgboost,Answers only,123,100%
+439,2158,human,0.00460149720311165,human,revised,xgboost,Answers only,123,100%
+440,2163,human,0.00617527775466442,human,revised,xgboost,Answers only,123,100%
+441,2174,human,0.00773498509079218,human,revised,xgboost,Answers only,123,100%
+442,2179,human,0.00990324281156063,human,revised,xgboost,Answers only,123,100%
+443,2182,human,0.0164504908025265,human,revised,xgboost,Answers only,123,100%
+444,2189,human,0.00404062122106552,human,revised,xgboost,Answers only,123,100%
+445,2190,human,0.00443957187235355,human,revised,xgboost,Answers only,123,100%
+446,2192,human,0.00414568278938532,human,revised,xgboost,Answers only,123,100%
+447,2193,human,0.00832835957407951,human,revised,xgboost,Answers only,123,100%
+448,2197,human,0.00344181293621659,human,revised,xgboost,Answers only,123,100%
+449,2198,human,0.00367995444685221,human,revised,xgboost,Answers only,123,100%
+450,2202,human,0.00569449132308364,human,revised,xgboost,Answers only,123,100%
+451,2209,human,0.00359455705620348,human,revised,xgboost,Answers only,123,100%
+452,2212,human,0.00455334642902017,human,revised,xgboost,Answers only,123,100%
+453,2224,human,0.00364548992365599,human,revised,xgboost,Answers only,123,100%
+454,2234,human,0.00388513156212866,human,revised,xgboost,Answers only,123,100%
+455,2253,human,0.00457947980612516,human,revised,xgboost,Answers only,123,100%
+456,2257,human,0.00437855999916792,human,revised,xgboost,Answers only,123,100%
+457,2266,human,0.0359069481492043,human,revised,xgboost,Answers only,123,100%
+458,2277,human,0.0233093239367008,human,revised,xgboost,Answers only,123,100%
+459,2286,human,0.00513356784358621,human,revised,xgboost,Answers only,123,100%
+460,2288,human,0.00418685982003808,human,revised,xgboost,Answers only,123,100%
+461,2289,human,0.00347030116245151,human,revised,xgboost,Answers only,123,100%
+462,2306,human,0.00451060198247433,human,revised,xgboost,Answers only,123,100%
+463,2310,human,0.00451103458181024,human,revised,xgboost,Answers only,123,100%
+464,2314,human,0.00444575352594256,human,revised,xgboost,Answers only,123,100%
+465,2315,human,0.00325944600626826,human,revised,xgboost,Answers only,123,100%
+466,2316,human,0.00347739923745394,human,revised,xgboost,Answers only,123,100%
+467,2319,human,0.00411866651847959,human,revised,xgboost,Answers only,123,100%
+468,2320,human,0.00858288444578648,human,revised,xgboost,Answers only,123,100%
+469,2323,human,0.00748709449544549,human,revised,xgboost,Answers only,123,100%
+470,2330,human,0.0115802651271224,human,revised,xgboost,Answers only,123,100%
+471,2352,human,0.0398885272443295,human,revised,xgboost,Answers only,123,100%
+472,2353,human,0.018664862960577,human,revised,xgboost,Answers only,123,100%
+473,2362,human,0.0210561715066433,human,revised,xgboost,Answers only,123,100%
+474,2366,bot,0.0650418102741242,human,revised,xgboost,Answers only,123,100%
+475,2367,bot,0.991459965705872,bot,revised,xgboost,Answers only,123,100%
+476,2379,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+477,2387,bot,0.905804753303528,bot,revised,xgboost,Answers only,123,100%
+478,2389,bot,0.9942347407341,bot,revised,xgboost,Answers only,123,100%
+479,2390,bot,0.992651283740997,bot,revised,xgboost,Answers only,123,100%
+480,2392,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+481,2403,bot,0.983565509319305,bot,revised,xgboost,Answers only,123,100%
+482,2407,bot,0.9942347407341,bot,revised,xgboost,Answers only,123,100%
+483,2412,bot,0.35403236746788,human,revised,xgboost,Answers only,123,100%
+484,2417,bot,0.62330436706543,bot,revised,xgboost,Answers only,123,100%
+485,2433,bot,0.99441397190094,bot,revised,xgboost,Answers only,123,100%
+486,2435,bot,0.992318868637085,bot,revised,xgboost,Answers only,123,100%
+487,2437,bot,0.99441397190094,bot,revised,xgboost,Answers only,123,100%
+488,2439,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+489,2442,bot,0.992245614528656,bot,revised,xgboost,Answers only,123,100%
+490,2448,bot,0.925246834754944,bot,revised,xgboost,Answers only,123,100%
+491,2449,bot,0.992651283740997,bot,revised,xgboost,Answers only,123,100%
+492,2450,bot,0.989094793796539,bot,revised,xgboost,Answers only,123,100%
+493,2463,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+494,2466,bot,0.958089888095856,bot,revised,xgboost,Answers only,123,100%
+495,2470,bot,0.99271023273468,bot,revised,xgboost,Answers only,123,100%
+496,2476,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+497,2483,bot,0.991578817367554,bot,revised,xgboost,Answers only,123,100%
+498,2487,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+499,2493,bot,0.940689206123352,bot,revised,xgboost,Answers only,123,100%
+500,2501,bot,0.992651283740997,bot,revised,xgboost,Answers only,123,100%
+501,2502,bot,0.992050230503082,bot,revised,xgboost,Answers only,123,100%
+502,2503,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+503,2505,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+504,2509,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+505,2512,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+506,2521,bot,0.992651283740997,bot,revised,xgboost,Answers only,123,100%
+507,2524,bot,0.9942347407341,bot,revised,xgboost,Answers only,123,100%
+508,2525,bot,0.988650798797607,bot,revised,xgboost,Answers only,123,100%
+509,2530,bot,0.994408130645752,bot,revised,xgboost,Answers only,123,100%
+510,2532,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+511,2540,bot,0.992059826850891,bot,revised,xgboost,Answers only,123,100%
+512,2551,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+513,2555,bot,0.99441397190094,bot,revised,xgboost,Answers only,123,100%
+514,2558,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+515,2560,bot,0.882879972457886,bot,revised,xgboost,Answers only,123,100%
+516,2561,bot,0.992716908454895,bot,revised,xgboost,Answers only,123,100%
+517,2572,bot,0.994625747203827,bot,revised,xgboost,Answers only,123,100%
+518,2584,bot,0.986684262752533,bot,revised,xgboost,Answers only,123,100%
+519,2591,bot,0.994540154933929,bot,revised,xgboost,Answers only,123,100%
+520,2596,bot,0.992172718048096,bot,revised,xgboost,Answers only,123,100%
+521,2600,bot,0.537206947803497,bot,revised,xgboost,Answers only,123,100%
+522,2615,bot,0.993571162223816,bot,revised,xgboost,Answers only,123,100%
+523,2616,bot,0.991604924201965,bot,revised,xgboost,Answers only,123,100%
+524,2618,bot,0.994540154933929,bot,revised,xgboost,Answers only,123,100%
+525,2619,bot,0.994421541690826,bot,revised,xgboost,Answers only,123,100%
+1,3,human,0.00471411878243089,human,revised,xgboost,Attitudes only,123,100%
+2,15,human,0.00140815880149603,human,revised,xgboost,Attitudes only,123,100%
+3,21,human,0.094024159014225,human,revised,xgboost,Attitudes only,123,100%
+4,28,human,0.00237984163686633,human,revised,xgboost,Attitudes only,123,100%
+5,42,human,0.00445502623915672,human,revised,xgboost,Attitudes only,123,100%
+6,43,human,0.00479139108210802,human,revised,xgboost,Attitudes only,123,100%
+7,47,human,0.0319464467465878,human,revised,xgboost,Attitudes only,123,100%
+8,50,human,0.00524318963289261,human,revised,xgboost,Attitudes only,123,100%
+9,53,human,0.00285370764322579,human,revised,xgboost,Attitudes only,123,100%
+10,58,human,0.0484084486961365,human,revised,xgboost,Attitudes only,123,100%
+11,59,human,0.0154275353997946,human,revised,xgboost,Attitudes only,123,100%
+12,65,human,0.00275269476696849,human,revised,xgboost,Attitudes only,123,100%
+13,66,human,0.00210956134833395,human,revised,xgboost,Attitudes only,123,100%
+14,82,human,0.00288787228055298,human,revised,xgboost,Attitudes only,123,100%
+15,84,human,0.00401960592716932,human,revised,xgboost,Attitudes only,123,100%
+16,85,human,0.00156292598694563,human,revised,xgboost,Attitudes only,123,100%
+17,96,human,0.00256166514009237,human,revised,xgboost,Attitudes only,123,100%
+18,97,human,0.155946761369705,human,revised,xgboost,Attitudes only,123,100%
+19,106,human,0.00145590573083609,human,revised,xgboost,Attitudes only,123,100%
+20,107,human,0.00247798836790025,human,revised,xgboost,Attitudes only,123,100%
+21,109,human,0.0036301645450294,human,revised,xgboost,Attitudes only,123,100%
+22,110,human,0.00155529601033777,human,revised,xgboost,Attitudes only,123,100%
+23,111,human,0.00169290439225733,human,revised,xgboost,Attitudes only,123,100%
+24,113,human,0.00590093759819865,human,revised,xgboost,Attitudes only,123,100%
+25,128,human,0.00309924315661192,human,revised,xgboost,Attitudes only,123,100%
+26,129,human,0.00319812819361687,human,revised,xgboost,Attitudes only,123,100%
+27,131,human,0.00219429028220475,human,revised,xgboost,Attitudes only,123,100%
+28,146,human,0.00652955425903201,human,revised,xgboost,Attitudes only,123,100%
+29,157,human,0.00194924348033965,human,revised,xgboost,Attitudes only,123,100%
+30,158,human,0.0159578491002321,human,revised,xgboost,Attitudes only,123,100%
+31,169,human,0.00281206844374537,human,revised,xgboost,Attitudes only,123,100%
+32,171,human,0.00323374453000724,human,revised,xgboost,Attitudes only,123,100%
+33,186,human,0.00232247193343937,human,revised,xgboost,Attitudes only,123,100%
+34,197,human,0.00350731634534895,human,revised,xgboost,Attitudes only,123,100%
+35,212,human,0.00188267778139561,human,revised,xgboost,Attitudes only,123,100%
+36,219,human,0.00197574589401484,human,revised,xgboost,Attitudes only,123,100%
+37,222,human,0.00457939505577087,human,revised,xgboost,Attitudes only,123,100%
+38,226,human,0.00252971518784761,human,revised,xgboost,Attitudes only,123,100%
+39,231,human,0.00869644992053509,human,revised,xgboost,Attitudes only,123,100%
+40,233,human,0.00138499250169843,human,revised,xgboost,Attitudes only,123,100%
+41,235,human,0.00341800507158041,human,revised,xgboost,Attitudes only,123,100%
+42,244,human,0.00329470774158835,human,revised,xgboost,Attitudes only,123,100%
+43,246,human,0.00272909994237125,human,revised,xgboost,Attitudes only,123,100%
+44,248,human,0.00351399881765246,human,revised,xgboost,Attitudes only,123,100%
+45,257,human,0.0234819538891315,human,revised,xgboost,Attitudes only,123,100%
+46,260,human,0.00141882128082216,human,revised,xgboost,Attitudes only,123,100%
+47,265,human,0.00454698549583554,human,revised,xgboost,Attitudes only,123,100%
+48,268,human,0.00999089609831572,human,revised,xgboost,Attitudes only,123,100%
+49,272,human,0.0635208114981651,human,revised,xgboost,Attitudes only,123,100%
+50,285,human,0.5329310297966,bot,revised,xgboost,Attitudes only,123,100%
+51,288,human,0.00150412996299565,human,revised,xgboost,Attitudes only,123,100%
+52,293,human,0.0222005993127823,human,revised,xgboost,Attitudes only,123,100%
+53,298,human,0.00191044330131263,human,revised,xgboost,Attitudes only,123,100%
+54,302,human,0.00150085706263781,human,revised,xgboost,Attitudes only,123,100%
+55,305,human,0.00225430936552584,human,revised,xgboost,Attitudes only,123,100%
+56,306,human,0.0037269473541528,human,revised,xgboost,Attitudes only,123,100%
+57,308,human,0.573183417320252,bot,revised,xgboost,Attitudes only,123,100%
+58,324,human,0.004930654540658,human,revised,xgboost,Attitudes only,123,100%
+59,333,human,0.00626850966364145,human,revised,xgboost,Attitudes only,123,100%
+60,334,human,0.00263032759539783,human,revised,xgboost,Attitudes only,123,100%
+61,338,human,0.0131615046411753,human,revised,xgboost,Attitudes only,123,100%
+62,340,human,0.003769924165681,human,revised,xgboost,Attitudes only,123,100%
+63,345,human,0.00139379559550434,human,revised,xgboost,Attitudes only,123,100%
+64,350,human,0.00151445751544088,human,revised,xgboost,Attitudes only,123,100%
+65,356,human,0.00519334059208632,human,revised,xgboost,Attitudes only,123,100%
+66,359,human,0.00160279311239719,human,revised,xgboost,Attitudes only,123,100%
+67,360,human,0.00536342058330774,human,revised,xgboost,Attitudes only,123,100%
+68,361,human,0.00714302202686667,human,revised,xgboost,Attitudes only,123,100%
+69,364,human,0.002966633066535,human,revised,xgboost,Attitudes only,123,100%
+70,368,human,0.00255373120307922,human,revised,xgboost,Attitudes only,123,100%
+71,370,human,0.00162485567852855,human,revised,xgboost,Attitudes only,123,100%
+72,371,human,0.00708055682480335,human,revised,xgboost,Attitudes only,123,100%
+73,377,human,0.00421055080369115,human,revised,xgboost,Attitudes only,123,100%
+74,382,human,0.00328820943832397,human,revised,xgboost,Attitudes only,123,100%
+75,388,human,0.00261198659427464,human,revised,xgboost,Attitudes only,123,100%
+76,391,human,0.942934215068817,bot,revised,xgboost,Attitudes only,123,100%
+77,404,human,0.0181291680783033,human,revised,xgboost,Attitudes only,123,100%
+78,410,human,0.00193583301734179,human,revised,xgboost,Attitudes only,123,100%
+79,414,human,0.00312457978725433,human,revised,xgboost,Attitudes only,123,100%
+80,416,human,0.00217777141369879,human,revised,xgboost,Attitudes only,123,100%
+81,418,human,0.00329053099267185,human,revised,xgboost,Attitudes only,123,100%
+82,423,human,0.00855032727122307,human,revised,xgboost,Attitudes only,123,100%
+83,427,human,0.00177901377901435,human,revised,xgboost,Attitudes only,123,100%
+84,428,human,0.00160523201338947,human,revised,xgboost,Attitudes only,123,100%
+85,429,human,0.00636327499523759,human,revised,xgboost,Attitudes only,123,100%
+86,437,human,0.00428535230457783,human,revised,xgboost,Attitudes only,123,100%
+87,438,human,0.00249567581340671,human,revised,xgboost,Attitudes only,123,100%
+88,442,human,0.00238934624940157,human,revised,xgboost,Attitudes only,123,100%
+89,451,human,0.00217936863191426,human,revised,xgboost,Attitudes only,123,100%
+90,453,human,0.0410201512277126,human,revised,xgboost,Attitudes only,123,100%
+91,454,human,0.0043814005330205,human,revised,xgboost,Attitudes only,123,100%
+92,476,human,0.00232454226352274,human,revised,xgboost,Attitudes only,123,100%
+93,478,human,0.00123446329962462,human,revised,xgboost,Attitudes only,123,100%
+94,483,human,0.00158737017773092,human,revised,xgboost,Attitudes only,123,100%
+95,485,human,0.0405455976724625,human,revised,xgboost,Attitudes only,123,100%
+96,486,human,0.0195543672889471,human,revised,xgboost,Attitudes only,123,100%
+97,490,human,0.0255664847791195,human,revised,xgboost,Attitudes only,123,100%
+98,496,human,0.00304951053112745,human,revised,xgboost,Attitudes only,123,100%
+99,500,human,0.0212833024561405,human,revised,xgboost,Attitudes only,123,100%
+100,501,human,0.00367830251343548,human,revised,xgboost,Attitudes only,123,100%
+101,508,human,0.00504097575321794,human,revised,xgboost,Attitudes only,123,100%
+102,509,human,0.0344651862978935,human,revised,xgboost,Attitudes only,123,100%
+103,511,human,0.00149738183245063,human,revised,xgboost,Attitudes only,123,100%
+104,513,human,0.00275332713499665,human,revised,xgboost,Attitudes only,123,100%
+105,514,human,0.00176247104536742,human,revised,xgboost,Attitudes only,123,100%
+106,518,human,0.00243711401708424,human,revised,xgboost,Attitudes only,123,100%
+107,519,human,0.00118185137398541,human,revised,xgboost,Attitudes only,123,100%
+108,520,human,0.0013827228685841,human,revised,xgboost,Attitudes only,123,100%
+109,521,human,0.00803352519869804,human,revised,xgboost,Attitudes only,123,100%
+110,534,human,0.0300599243491888,human,revised,xgboost,Attitudes only,123,100%
+111,540,human,0.00209509418345988,human,revised,xgboost,Attitudes only,123,100%
+112,541,human,0.00142337591387331,human,revised,xgboost,Attitudes only,123,100%
+113,546,human,0.00525337876752019,human,revised,xgboost,Attitudes only,123,100%
+114,569,human,0.0178757663816214,human,revised,xgboost,Attitudes only,123,100%
+115,570,human,0.0201520696282387,human,revised,xgboost,Attitudes only,123,100%
+116,574,human,0.00212663109414279,human,revised,xgboost,Attitudes only,123,100%
+117,585,human,0.00210904143750668,human,revised,xgboost,Attitudes only,123,100%
+118,590,human,0.0221331883221865,human,revised,xgboost,Attitudes only,123,100%
+119,596,human,0.00209367903880775,human,revised,xgboost,Attitudes only,123,100%
+120,603,human,0.00189168378710747,human,revised,xgboost,Attitudes only,123,100%
+121,604,human,0.00466852262616158,human,revised,xgboost,Attitudes only,123,100%
+122,609,human,0.00472198519855738,human,revised,xgboost,Attitudes only,123,100%
+123,622,human,0.0073171341791749,human,revised,xgboost,Attitudes only,123,100%
+124,624,human,0.00239736610092223,human,revised,xgboost,Attitudes only,123,100%
+125,630,human,0.00296988151967526,human,revised,xgboost,Attitudes only,123,100%
+126,632,human,0.00235117739066482,human,revised,xgboost,Attitudes only,123,100%
+127,637,human,0.0155255552381277,human,revised,xgboost,Attitudes only,123,100%
+128,644,human,0.00181501230690628,human,revised,xgboost,Attitudes only,123,100%
+129,652,human,0.00585267087444663,human,revised,xgboost,Attitudes only,123,100%
+130,655,human,0.00289025157690048,human,revised,xgboost,Attitudes only,123,100%
+131,661,human,0.00162633450236171,human,revised,xgboost,Attitudes only,123,100%
+132,664,human,0.00269932602532208,human,revised,xgboost,Attitudes only,123,100%
+133,666,human,0.00374023918993771,human,revised,xgboost,Attitudes only,123,100%
+134,679,human,0.0055496827699244,human,revised,xgboost,Attitudes only,123,100%
+135,687,human,0.00737239001318812,human,revised,xgboost,Attitudes only,123,100%
+136,689,human,0.00200556148774922,human,revised,xgboost,Attitudes only,123,100%
+137,691,human,0.018377898260951,human,revised,xgboost,Attitudes only,123,100%
+138,694,human,0.00498041464015842,human,revised,xgboost,Attitudes only,123,100%
+139,715,human,0.00170925818383694,human,revised,xgboost,Attitudes only,123,100%
+140,724,human,0.0731526017189026,human,revised,xgboost,Attitudes only,123,100%
+141,726,human,0.00263201049529016,human,revised,xgboost,Attitudes only,123,100%
+142,734,human,0.00424860557541251,human,revised,xgboost,Attitudes only,123,100%
+143,735,human,0.0181309971958399,human,revised,xgboost,Attitudes only,123,100%
+144,739,human,0.00184105336666107,human,revised,xgboost,Attitudes only,123,100%
+145,748,human,0.0174414217472076,human,revised,xgboost,Attitudes only,123,100%
+146,749,human,0.00404932908713818,human,revised,xgboost,Attitudes only,123,100%
+147,759,human,0.00429524388164282,human,revised,xgboost,Attitudes only,123,100%
+148,760,human,0.0026745533104986,human,revised,xgboost,Attitudes only,123,100%
+149,762,human,0.00690949661657214,human,revised,xgboost,Attitudes only,123,100%
+150,763,human,0.284168660640717,human,revised,xgboost,Attitudes only,123,100%
+151,769,human,0.00152387050911784,human,revised,xgboost,Attitudes only,123,100%
+152,771,human,0.00296139507554472,human,revised,xgboost,Attitudes only,123,100%
+153,774,human,0.00197717105038464,human,revised,xgboost,Attitudes only,123,100%
+154,777,human,0.00439728982746601,human,revised,xgboost,Attitudes only,123,100%
+155,784,human,0.0368148386478424,human,revised,xgboost,Attitudes only,123,100%
+156,787,human,0.00775957806035876,human,revised,xgboost,Attitudes only,123,100%
+157,795,human,0.00322880246676505,human,revised,xgboost,Attitudes only,123,100%
+158,800,human,0.00318318256177008,human,revised,xgboost,Attitudes only,123,100%
+159,801,human,0.00291218096390367,human,revised,xgboost,Attitudes only,123,100%
+160,811,human,0.00135049037635326,human,revised,xgboost,Attitudes only,123,100%
+161,813,human,0.00212465273216367,human,revised,xgboost,Attitudes only,123,100%
+162,815,human,0.00288292532786727,human,revised,xgboost,Attitudes only,123,100%
+163,821,human,0.0103229330852628,human,revised,xgboost,Attitudes only,123,100%
+164,824,human,0.00186660629697144,human,revised,xgboost,Attitudes only,123,100%
+165,841,human,0.00212409580126405,human,revised,xgboost,Attitudes only,123,100%
+166,844,human,0.00493159517645836,human,revised,xgboost,Attitudes only,123,100%
+167,849,human,0.0023209189530462,human,revised,xgboost,Attitudes only,123,100%
+168,853,human,0.00140377518255264,human,revised,xgboost,Attitudes only,123,100%
+169,861,human,0.00165714498143643,human,revised,xgboost,Attitudes only,123,100%
+170,863,human,0.00195739325135946,human,revised,xgboost,Attitudes only,123,100%
+171,864,human,0.00171866046730429,human,revised,xgboost,Attitudes only,123,100%
+172,870,human,0.00313934683799744,human,revised,xgboost,Attitudes only,123,100%
+173,874,human,0.00143661792390049,human,revised,xgboost,Attitudes only,123,100%
+174,881,human,0.00207428238354623,human,revised,xgboost,Attitudes only,123,100%
+175,882,human,0.00155395572073758,human,revised,xgboost,Attitudes only,123,100%
+176,883,human,0.11550310254097,human,revised,xgboost,Attitudes only,123,100%
+177,885,human,0.00308623653836548,human,revised,xgboost,Attitudes only,123,100%
+178,890,human,0.00191030581481755,human,revised,xgboost,Attitudes only,123,100%
+179,895,human,0.00268977927044034,human,revised,xgboost,Attitudes only,123,100%
+180,900,human,0.0064461356960237,human,revised,xgboost,Attitudes only,123,100%
+181,906,human,0.00444902200251818,human,revised,xgboost,Attitudes only,123,100%
+182,920,human,0.00371512491255999,human,revised,xgboost,Attitudes only,123,100%
+183,921,human,0.12231669574976,human,revised,xgboost,Attitudes only,123,100%
+184,923,human,0.0100957565009594,human,revised,xgboost,Attitudes only,123,100%
+185,934,human,0.001473413198255,human,revised,xgboost,Attitudes only,123,100%
+186,940,human,0.06798255443573,human,revised,xgboost,Attitudes only,123,100%
+187,942,human,0.00253883004188538,human,revised,xgboost,Attitudes only,123,100%
+188,944,human,0.00838844571262598,human,revised,xgboost,Attitudes only,123,100%
+189,949,human,0.0065886196680367,human,revised,xgboost,Attitudes only,123,100%
+190,951,human,0.00130556500516832,human,revised,xgboost,Attitudes only,123,100%
+191,952,human,0.0770207643508911,human,revised,xgboost,Attitudes only,123,100%
+192,954,human,0.0036775094922632,human,revised,xgboost,Attitudes only,123,100%
+193,955,human,0.0068916087038815,human,revised,xgboost,Attitudes only,123,100%
+194,962,human,0.00156089663505554,human,revised,xgboost,Attitudes only,123,100%
+195,966,human,0.00180776743218303,human,revised,xgboost,Attitudes only,123,100%
+196,968,human,0.00274772918783128,human,revised,xgboost,Attitudes only,123,100%
+197,972,human,0.00597625831142068,human,revised,xgboost,Attitudes only,123,100%
+198,976,human,0.00520875258371234,human,revised,xgboost,Attitudes only,123,100%
+199,977,human,0.00302920723333955,human,revised,xgboost,Attitudes only,123,100%
+200,984,human,0.00296694738790393,human,revised,xgboost,Attitudes only,123,100%
+201,991,human,0.00170259445440024,human,revised,xgboost,Attitudes only,123,100%
+202,1008,human,0.0101272277534008,human,revised,xgboost,Attitudes only,123,100%
+203,1009,human,0.0021358726080507,human,revised,xgboost,Attitudes only,123,100%
+204,1010,human,0.00580417737364769,human,revised,xgboost,Attitudes only,123,100%
+205,1014,human,0.00174674543086439,human,revised,xgboost,Attitudes only,123,100%
+206,1018,human,0.00199640402570367,human,revised,xgboost,Attitudes only,123,100%
+207,1027,human,0.00126222055405378,human,revised,xgboost,Attitudes only,123,100%
+208,1031,human,0.00298979855142534,human,revised,xgboost,Attitudes only,123,100%
+209,1040,human,0.00250514154322445,human,revised,xgboost,Attitudes only,123,100%
+210,1045,human,0.00488374847918749,human,revised,xgboost,Attitudes only,123,100%
+211,1050,human,0.010942729189992,human,revised,xgboost,Attitudes only,123,100%
+212,1055,human,0.00138962850905955,human,revised,xgboost,Attitudes only,123,100%
+213,1062,human,0.00483600096777082,human,revised,xgboost,Attitudes only,123,100%
+214,1067,human,0.0112298587337136,human,revised,xgboost,Attitudes only,123,100%
+215,1071,human,0.00172855006530881,human,revised,xgboost,Attitudes only,123,100%
+216,1072,human,0.00371698755770922,human,revised,xgboost,Attitudes only,123,100%
+217,1074,human,0.0977906361222267,human,revised,xgboost,Attitudes only,123,100%
+218,1091,human,0.00293904729187489,human,revised,xgboost,Attitudes only,123,100%
+219,1094,human,0.00147693988401443,human,revised,xgboost,Attitudes only,123,100%
+220,1103,human,0.0220913831144571,human,revised,xgboost,Attitudes only,123,100%
+221,1105,human,0.00791001133620739,human,revised,xgboost,Attitudes only,123,100%
+222,1106,human,0.00579200591892004,human,revised,xgboost,Attitudes only,123,100%
+223,1111,human,0.00127295369748026,human,revised,xgboost,Attitudes only,123,100%
+224,1114,human,0.00999706238508224,human,revised,xgboost,Attitudes only,123,100%
+225,1121,human,0.00385166448540986,human,revised,xgboost,Attitudes only,123,100%
+226,1126,human,0.00362307787872851,human,revised,xgboost,Attitudes only,123,100%
+227,1133,human,0.00381502835080028,human,revised,xgboost,Attitudes only,123,100%
+228,1137,human,0.00158256886061281,human,revised,xgboost,Attitudes only,123,100%
+229,1138,human,0.00188883277587593,human,revised,xgboost,Attitudes only,123,100%
+230,1140,human,0.0083366297185421,human,revised,xgboost,Attitudes only,123,100%
+231,1145,human,0.159350737929344,human,revised,xgboost,Attitudes only,123,100%
+232,1148,human,0.00527629116550088,human,revised,xgboost,Attitudes only,123,100%
+233,1151,human,0.10582859069109,human,revised,xgboost,Attitudes only,123,100%
+234,1156,human,0.00448761368170381,human,revised,xgboost,Attitudes only,123,100%
+235,1159,human,0.00238141347654164,human,revised,xgboost,Attitudes only,123,100%
+236,1168,human,0.0323249660432339,human,revised,xgboost,Attitudes only,123,100%
+237,1171,human,0.00132761953864247,human,revised,xgboost,Attitudes only,123,100%
+238,1173,human,0.00641049351543188,human,revised,xgboost,Attitudes only,123,100%
+239,1186,human,0.324666559696198,human,revised,xgboost,Attitudes only,123,100%
+240,1192,human,0.00348659534938633,human,revised,xgboost,Attitudes only,123,100%
+241,1194,human,0.00236302288249135,human,revised,xgboost,Attitudes only,123,100%
+242,1197,human,0.0018069363432005,human,revised,xgboost,Attitudes only,123,100%
+243,1201,human,0.00132708984892815,human,revised,xgboost,Attitudes only,123,100%
+244,1202,human,0.0140115097165108,human,revised,xgboost,Attitudes only,123,100%
+245,1206,human,0.00339734344743192,human,revised,xgboost,Attitudes only,123,100%
+246,1214,human,0.302633196115494,human,revised,xgboost,Attitudes only,123,100%
+247,1220,human,0.00420879386365414,human,revised,xgboost,Attitudes only,123,100%
+248,1222,human,0.0376170426607132,human,revised,xgboost,Attitudes only,123,100%
+249,1224,human,0.099017009139061,human,revised,xgboost,Attitudes only,123,100%
+250,1226,human,0.0043550031259656,human,revised,xgboost,Attitudes only,123,100%
+251,1228,human,0.00499399192631245,human,revised,xgboost,Attitudes only,123,100%
+252,1236,human,0.0219258517026901,human,revised,xgboost,Attitudes only,123,100%
+253,1240,human,0.00400062929838896,human,revised,xgboost,Attitudes only,123,100%
+254,1245,human,0.0015974051784724,human,revised,xgboost,Attitudes only,123,100%
+255,1252,human,0.0027045258320868,human,revised,xgboost,Attitudes only,123,100%
+256,1267,human,0.00362247182056308,human,revised,xgboost,Attitudes only,123,100%
+257,1280,human,0.00362968840636313,human,revised,xgboost,Attitudes only,123,100%
+258,1281,human,0.00462508387863636,human,revised,xgboost,Attitudes only,123,100%
+259,1283,human,0.00203496031463146,human,revised,xgboost,Attitudes only,123,100%
+260,1284,human,0.00201661814935505,human,revised,xgboost,Attitudes only,123,100%
+261,1291,human,0.0383775159716606,human,revised,xgboost,Attitudes only,123,100%
+262,1292,human,0.00389883178286254,human,revised,xgboost,Attitudes only,123,100%
+263,1294,human,0.00332546560093761,human,revised,xgboost,Attitudes only,123,100%
+264,1310,human,0.187408581376076,human,revised,xgboost,Attitudes only,123,100%
+265,1318,human,0.00577645795419812,human,revised,xgboost,Attitudes only,123,100%
+266,1321,human,0.00603474909439683,human,revised,xgboost,Attitudes only,123,100%
+267,1331,human,0.00295683718286455,human,revised,xgboost,Attitudes only,123,100%
+268,1338,human,0.0112964054569602,human,revised,xgboost,Attitudes only,123,100%
+269,1342,human,0.00203224970027804,human,revised,xgboost,Attitudes only,123,100%
+270,1343,human,0.00930905342102051,human,revised,xgboost,Attitudes only,123,100%
+271,1349,human,0.00242589367553592,human,revised,xgboost,Attitudes only,123,100%
+272,1361,human,0.00790349580347538,human,revised,xgboost,Attitudes only,123,100%
+273,1369,human,0.0314509458839893,human,revised,xgboost,Attitudes only,123,100%
+274,1377,human,0.00139251654036343,human,revised,xgboost,Attitudes only,123,100%
+275,1380,human,0.00182081910315901,human,revised,xgboost,Attitudes only,123,100%
+276,1383,human,0.00344907585531473,human,revised,xgboost,Attitudes only,123,100%
+277,1391,human,0.00617965124547482,human,revised,xgboost,Attitudes only,123,100%
+278,1398,human,0.00184733630158007,human,revised,xgboost,Attitudes only,123,100%
+279,1399,human,0.0135642541572452,human,revised,xgboost,Attitudes only,123,100%
+280,1402,human,0.00171104841865599,human,revised,xgboost,Attitudes only,123,100%
+281,1411,human,0.00405331933870912,human,revised,xgboost,Attitudes only,123,100%
+282,1418,human,0.010507239960134,human,revised,xgboost,Attitudes only,123,100%
+283,1421,human,0.00953289400786161,human,revised,xgboost,Attitudes only,123,100%
+284,1422,human,0.00610982999205589,human,revised,xgboost,Attitudes only,123,100%
+285,1423,human,0.00446169264614582,human,revised,xgboost,Attitudes only,123,100%
+286,1428,human,0.00386671954765916,human,revised,xgboost,Attitudes only,123,100%
+287,1429,human,0.0237553045153618,human,revised,xgboost,Attitudes only,123,100%
+288,1433,human,0.00366427260451019,human,revised,xgboost,Attitudes only,123,100%
+289,1434,human,0.00170125439763069,human,revised,xgboost,Attitudes only,123,100%
+290,1438,human,0.0258699897676706,human,revised,xgboost,Attitudes only,123,100%
+291,1441,human,0.00365075888112187,human,revised,xgboost,Attitudes only,123,100%
+292,1447,human,0.00963519886136055,human,revised,xgboost,Attitudes only,123,100%
+293,1462,human,0.00188538653310388,human,revised,xgboost,Attitudes only,123,100%
+294,1473,human,0.0123759191483259,human,revised,xgboost,Attitudes only,123,100%
+295,1479,human,0.0020834228489548,human,revised,xgboost,Attitudes only,123,100%
+296,1484,human,0.00677138613536954,human,revised,xgboost,Attitudes only,123,100%
+297,1486,human,0.00178926822263747,human,revised,xgboost,Attitudes only,123,100%
+298,1491,human,0.00418042531237006,human,revised,xgboost,Attitudes only,123,100%
+299,1494,human,0.716552138328552,bot,revised,xgboost,Attitudes only,123,100%
+300,1504,human,0.00420326972380281,human,revised,xgboost,Attitudes only,123,100%
+301,1518,human,0.00354434177279472,human,revised,xgboost,Attitudes only,123,100%
+302,1521,human,0.00296841189265251,human,revised,xgboost,Attitudes only,123,100%
+303,1530,human,0.00203291233628988,human,revised,xgboost,Attitudes only,123,100%
+304,1532,human,0.00465997075662017,human,revised,xgboost,Attitudes only,123,100%
+305,1533,human,0.00132198457140476,human,revised,xgboost,Attitudes only,123,100%
+306,1543,human,0.00456642778590322,human,revised,xgboost,Attitudes only,123,100%
+307,1544,human,0.00278337765485048,human,revised,xgboost,Attitudes only,123,100%
+308,1545,human,0.00349525269120932,human,revised,xgboost,Attitudes only,123,100%
+309,1550,human,0.00335966004058719,human,revised,xgboost,Attitudes only,123,100%
+310,1556,human,0.55352646112442,bot,revised,xgboost,Attitudes only,123,100%
+311,1558,human,0.00405459804460406,human,revised,xgboost,Attitudes only,123,100%
+312,1563,human,0.0124481348320842,human,revised,xgboost,Attitudes only,123,100%
+313,1566,human,0.00180079834535718,human,revised,xgboost,Attitudes only,123,100%
+314,1567,human,0.0104764392599463,human,revised,xgboost,Attitudes only,123,100%
+315,1570,human,0.00309422356076539,human,revised,xgboost,Attitudes only,123,100%
+316,1571,human,0.00808879733085632,human,revised,xgboost,Attitudes only,123,100%
+317,1580,human,0.00135116919409484,human,revised,xgboost,Attitudes only,123,100%
+318,1583,human,0.00223904033191502,human,revised,xgboost,Attitudes only,123,100%
+319,1587,human,0.00624908087775111,human,revised,xgboost,Attitudes only,123,100%
+320,1598,human,0.00945379585027695,human,revised,xgboost,Attitudes only,123,100%
+321,1601,human,0.00143136736005545,human,revised,xgboost,Attitudes only,123,100%
+322,1606,human,0.00492057483643293,human,revised,xgboost,Attitudes only,123,100%
+323,1610,human,0.00165166438091546,human,revised,xgboost,Attitudes only,123,100%
+324,1619,human,0.00724164396524429,human,revised,xgboost,Attitudes only,123,100%
+325,1625,human,0.0050114612095058,human,revised,xgboost,Attitudes only,123,100%
+326,1629,human,0.1726915538311,human,revised,xgboost,Attitudes only,123,100%
+327,1632,human,0.00634422758594155,human,revised,xgboost,Attitudes only,123,100%
+328,1633,human,0.00353206787258387,human,revised,xgboost,Attitudes only,123,100%
+329,1635,human,0.00181168760173023,human,revised,xgboost,Attitudes only,123,100%
+330,1637,human,0.00439223228022456,human,revised,xgboost,Attitudes only,123,100%
+331,1643,human,0.00169018597807735,human,revised,xgboost,Attitudes only,123,100%
+332,1653,human,0.0201262813061476,human,revised,xgboost,Attitudes only,123,100%
+333,1655,human,0.00183403119444847,human,revised,xgboost,Attitudes only,123,100%
+334,1660,human,0.00310678943060339,human,revised,xgboost,Attitudes only,123,100%
+335,1665,human,0.00182766979560256,human,revised,xgboost,Attitudes only,123,100%
+336,1669,human,0.00649885833263397,human,revised,xgboost,Attitudes only,123,100%
+337,1676,human,0.00152899988461286,human,revised,xgboost,Attitudes only,123,100%
+338,1678,human,0.00279037980362773,human,revised,xgboost,Attitudes only,123,100%
+339,1679,human,0.0940957069396973,human,revised,xgboost,Attitudes only,123,100%
+340,1686,human,0.00691291969269514,human,revised,xgboost,Attitudes only,123,100%
+341,1687,human,0.00233213300816715,human,revised,xgboost,Attitudes only,123,100%
+342,1688,human,0.00217792484909296,human,revised,xgboost,Attitudes only,123,100%
+343,1689,human,0.00231706327758729,human,revised,xgboost,Attitudes only,123,100%
+344,1693,human,0.00157249893527478,human,revised,xgboost,Attitudes only,123,100%
+345,1694,human,0.00294087687507272,human,revised,xgboost,Attitudes only,123,100%
+346,1696,human,0.0020575204398483,human,revised,xgboost,Attitudes only,123,100%
+347,1700,human,0.00221371906809509,human,revised,xgboost,Attitudes only,123,100%
+348,1705,human,0.014489539898932,human,revised,xgboost,Attitudes only,123,100%
+349,1707,human,0.00146393640898168,human,revised,xgboost,Attitudes only,123,100%
+350,1710,human,0.00137811584863812,human,revised,xgboost,Attitudes only,123,100%
+351,1718,human,0.0042543183080852,human,revised,xgboost,Attitudes only,123,100%
+352,1726,human,0.088723860681057,human,revised,xgboost,Attitudes only,123,100%
+353,1730,human,0.00817766599357128,human,revised,xgboost,Attitudes only,123,100%
+354,1734,human,0.00209904066286981,human,revised,xgboost,Attitudes only,123,100%
+355,1741,human,0.250411003828049,human,revised,xgboost,Attitudes only,123,100%
+356,1744,human,0.00837055314332247,human,revised,xgboost,Attitudes only,123,100%
+357,1748,human,0.00174248008988798,human,revised,xgboost,Attitudes only,123,100%
+358,1759,human,0.0374096222221851,human,revised,xgboost,Attitudes only,123,100%
+359,1761,human,0.0014587762998417,human,revised,xgboost,Attitudes only,123,100%
+360,1769,human,0.00275308499112725,human,revised,xgboost,Attitudes only,123,100%
+361,1776,human,0.00402261782437563,human,revised,xgboost,Attitudes only,123,100%
+362,1780,human,0.00251196534372866,human,revised,xgboost,Attitudes only,123,100%
+363,1785,human,0.00137842097319663,human,revised,xgboost,Attitudes only,123,100%
+364,1797,human,0.00208997912704945,human,revised,xgboost,Attitudes only,123,100%
+365,1798,human,0.00218119868077338,human,revised,xgboost,Attitudes only,123,100%
+366,1803,human,0.00409936066716909,human,revised,xgboost,Attitudes only,123,100%
+367,1807,human,0.187426298856735,human,revised,xgboost,Attitudes only,123,100%
+368,1810,human,0.00645416649058461,human,revised,xgboost,Attitudes only,123,100%
+369,1816,human,0.0506436228752136,human,revised,xgboost,Attitudes only,123,100%
+370,1818,human,0.00390622206032276,human,revised,xgboost,Attitudes only,123,100%
+371,1822,human,0.00265560671687126,human,revised,xgboost,Attitudes only,123,100%
+372,1826,human,0.082085944712162,human,revised,xgboost,Attitudes only,123,100%
+373,1830,human,0.00166962121147662,human,revised,xgboost,Attitudes only,123,100%
+374,1832,human,0.00739928660914302,human,revised,xgboost,Attitudes only,123,100%
+375,1834,human,0.016403978690505,human,revised,xgboost,Attitudes only,123,100%
+376,1843,human,0.00134922354482114,human,revised,xgboost,Attitudes only,123,100%
+377,1846,human,0.00975055061280727,human,revised,xgboost,Attitudes only,123,100%
+378,1850,human,0.00206713285297155,human,revised,xgboost,Attitudes only,123,100%
+379,1854,human,0.00147336616646498,human,revised,xgboost,Attitudes only,123,100%
+380,1856,human,0.00206200848333538,human,revised,xgboost,Attitudes only,123,100%
+381,1860,human,0.00367238698527217,human,revised,xgboost,Attitudes only,123,100%
+382,1869,human,0.00763961020857096,human,revised,xgboost,Attitudes only,123,100%
+383,1878,human,0.00197539059445262,human,revised,xgboost,Attitudes only,123,100%
+384,1880,human,0.0022511905990541,human,revised,xgboost,Attitudes only,123,100%
+385,1883,human,0.00320843746885657,human,revised,xgboost,Attitudes only,123,100%
+386,1890,human,0.00175223906990141,human,revised,xgboost,Attitudes only,123,100%
+387,1892,human,0.012378828600049,human,revised,xgboost,Attitudes only,123,100%
+388,1894,human,0.00215412629768252,human,revised,xgboost,Attitudes only,123,100%
+389,1908,human,0.00145260617136955,human,revised,xgboost,Attitudes only,123,100%
+390,1909,human,0.00125035538803786,human,revised,xgboost,Attitudes only,123,100%
+391,1918,human,0.00594955403357744,human,revised,xgboost,Attitudes only,123,100%
+392,1924,human,0.00188082223758101,human,revised,xgboost,Attitudes only,123,100%
+393,1925,human,0.00233755446970463,human,revised,xgboost,Attitudes only,123,100%
+394,1938,human,0.00282430974766612,human,revised,xgboost,Attitudes only,123,100%
+395,1939,human,0.173082590103149,human,revised,xgboost,Attitudes only,123,100%
+396,1940,human,0.00456372601911426,human,revised,xgboost,Attitudes only,123,100%
+397,1942,human,0.00153093470726162,human,revised,xgboost,Attitudes only,123,100%
+398,1945,human,0.0016252479981631,human,revised,xgboost,Attitudes only,123,100%
+399,1946,human,0.00218482362106442,human,revised,xgboost,Attitudes only,123,100%
+400,1947,human,0.00218193046748638,human,revised,xgboost,Attitudes only,123,100%
+401,1962,human,0.001801268896088,human,revised,xgboost,Attitudes only,123,100%
+402,1963,human,0.00163723342120647,human,revised,xgboost,Attitudes only,123,100%
+403,1979,human,0.00485247373580933,human,revised,xgboost,Attitudes only,123,100%
+404,1983,human,0.00478208251297474,human,revised,xgboost,Attitudes only,123,100%
+405,1985,human,0.00278486707247794,human,revised,xgboost,Attitudes only,123,100%
+406,1986,human,0.00141353521030396,human,revised,xgboost,Attitudes only,123,100%
+407,1996,human,0.00129781838040799,human,revised,xgboost,Attitudes only,123,100%
+408,1998,human,0.011479408480227,human,revised,xgboost,Attitudes only,123,100%
+409,2008,human,0.00164902221877128,human,revised,xgboost,Attitudes only,123,100%
+410,2021,human,0.00800506491214037,human,revised,xgboost,Attitudes only,123,100%
+411,2022,human,0.00301944487728179,human,revised,xgboost,Attitudes only,123,100%
+412,2023,human,0.0224856268614531,human,revised,xgboost,Attitudes only,123,100%
+413,2024,human,0.00192447646986693,human,revised,xgboost,Attitudes only,123,100%
+414,2028,human,0.00149712932761759,human,revised,xgboost,Attitudes only,123,100%
+415,2031,human,0.00459032831713557,human,revised,xgboost,Attitudes only,123,100%
+416,2036,human,0.00134627008810639,human,revised,xgboost,Attitudes only,123,100%
+417,2040,human,0.00162832555361092,human,revised,xgboost,Attitudes only,123,100%
+418,2042,human,0.00211994093842804,human,revised,xgboost,Attitudes only,123,100%
+419,2045,human,0.00491441041231155,human,revised,xgboost,Attitudes only,123,100%
+420,2047,human,0.00439414661377668,human,revised,xgboost,Attitudes only,123,100%
+421,2050,human,0.00130334543064237,human,revised,xgboost,Attitudes only,123,100%
+422,2055,human,0.00525129865854979,human,revised,xgboost,Attitudes only,123,100%
+423,2056,human,0.00157132919412106,human,revised,xgboost,Attitudes only,123,100%
+424,2062,human,0.0012333479244262,human,revised,xgboost,Attitudes only,123,100%
+425,2066,human,0.00627578794956207,human,revised,xgboost,Attitudes only,123,100%
+426,2068,human,0.00178727984894067,human,revised,xgboost,Attitudes only,123,100%
+427,2071,human,0.0017269974341616,human,revised,xgboost,Attitudes only,123,100%
+428,2075,human,0.00150402181316167,human,revised,xgboost,Attitudes only,123,100%
+429,2095,human,0.00155000481754541,human,revised,xgboost,Attitudes only,123,100%
+430,2106,human,0.00365807162597775,human,revised,xgboost,Attitudes only,123,100%
+431,2107,human,0.00178098457399756,human,revised,xgboost,Attitudes only,123,100%
+432,2111,human,0.00982112064957619,human,revised,xgboost,Attitudes only,123,100%
+433,2118,human,0.00264254258945584,human,revised,xgboost,Attitudes only,123,100%
+434,2121,human,0.00226811412721872,human,revised,xgboost,Attitudes only,123,100%
+435,2136,human,0.00173890986479819,human,revised,xgboost,Attitudes only,123,100%
+436,2140,human,0.00196057697758079,human,revised,xgboost,Attitudes only,123,100%
+437,2146,human,0.00274560018442571,human,revised,xgboost,Attitudes only,123,100%
+438,2149,human,0.00348333641886711,human,revised,xgboost,Attitudes only,123,100%
+439,2158,human,0.00181427365168929,human,revised,xgboost,Attitudes only,123,100%
+440,2163,human,0.00219204765744507,human,revised,xgboost,Attitudes only,123,100%
+441,2174,human,0.0237131826579571,human,revised,xgboost,Attitudes only,123,100%
+442,2179,human,0.0208836644887924,human,revised,xgboost,Attitudes only,123,100%
+443,2182,human,0.00793097540736198,human,revised,xgboost,Attitudes only,123,100%
+444,2189,human,0.0014782405924052,human,revised,xgboost,Attitudes only,123,100%
+445,2190,human,0.00240916851907969,human,revised,xgboost,Attitudes only,123,100%
+446,2192,human,0.00199317932128906,human,revised,xgboost,Attitudes only,123,100%
+447,2193,human,0.277870416641235,human,revised,xgboost,Attitudes only,123,100%
+448,2197,human,0.00115308165550232,human,revised,xgboost,Attitudes only,123,100%
+449,2198,human,0.0022982070222497,human,revised,xgboost,Attitudes only,123,100%
+450,2202,human,0.0014302070485428,human,revised,xgboost,Attitudes only,123,100%
+451,2209,human,0.00526894349604845,human,revised,xgboost,Attitudes only,123,100%
+452,2212,human,0.0158670507371426,human,revised,xgboost,Attitudes only,123,100%
+453,2224,human,0.00185664452146739,human,revised,xgboost,Attitudes only,123,100%
+454,2234,human,0.00181086000520736,human,revised,xgboost,Attitudes only,123,100%
+455,2253,human,0.00151453260332346,human,revised,xgboost,Attitudes only,123,100%
+456,2257,human,0.00187084439676255,human,revised,xgboost,Attitudes only,123,100%
+457,2266,human,0.00207104068249464,human,revised,xgboost,Attitudes only,123,100%
+458,2277,human,0.0474053919315338,human,revised,xgboost,Attitudes only,123,100%
+459,2286,human,0.0024323146790266,human,revised,xgboost,Attitudes only,123,100%
+460,2288,human,0.00146202638279647,human,revised,xgboost,Attitudes only,123,100%
+461,2289,human,0.00244807614944875,human,revised,xgboost,Attitudes only,123,100%
+462,2306,human,0.00824150536209345,human,revised,xgboost,Attitudes only,123,100%
+463,2310,human,0.0021869691554457,human,revised,xgboost,Attitudes only,123,100%
+464,2314,human,0.00690207257866859,human,revised,xgboost,Attitudes only,123,100%
+465,2315,human,0.00447357771918178,human,revised,xgboost,Attitudes only,123,100%
+466,2316,human,0.00147965038195252,human,revised,xgboost,Attitudes only,123,100%
+467,2319,human,0.00237190979532897,human,revised,xgboost,Attitudes only,123,100%
+468,2320,human,0.00284888944588602,human,revised,xgboost,Attitudes only,123,100%
+469,2323,human,0.00666382815688849,human,revised,xgboost,Attitudes only,123,100%
+470,2330,human,0.00928073283284903,human,revised,xgboost,Attitudes only,123,100%
+471,2352,human,0.0615728199481964,human,revised,xgboost,Attitudes only,123,100%
+472,2353,human,0.00851473212242127,human,revised,xgboost,Attitudes only,123,100%
+473,2362,human,0.591809689998627,bot,revised,xgboost,Attitudes only,123,100%
+474,2366,bot,0.842464864253998,bot,revised,xgboost,Attitudes only,123,100%
+475,2367,bot,0.993484199047089,bot,revised,xgboost,Attitudes only,123,100%
+476,2379,bot,0.992106318473816,bot,revised,xgboost,Attitudes only,123,100%
+477,2387,bot,0.213861018419266,human,revised,xgboost,Attitudes only,123,100%
+478,2389,bot,0.978448748588562,bot,revised,xgboost,Attitudes only,123,100%
+479,2390,bot,0.992305219173431,bot,revised,xgboost,Attitudes only,123,100%
+480,2392,bot,0.992305219173431,bot,revised,xgboost,Attitudes only,123,100%
+481,2403,bot,0.937173366546631,bot,revised,xgboost,Attitudes only,123,100%
+482,2407,bot,0.986078917980194,bot,revised,xgboost,Attitudes only,123,100%
+483,2412,bot,0.211732998490334,human,revised,xgboost,Attitudes only,123,100%
+484,2417,bot,0.227053284645081,human,revised,xgboost,Attitudes only,123,100%
+485,2433,bot,0.993484199047089,bot,revised,xgboost,Attitudes only,123,100%
+486,2435,bot,0.992808103561401,bot,revised,xgboost,Attitudes only,123,100%
+487,2437,bot,0.990573704242706,bot,revised,xgboost,Attitudes only,123,100%
+488,2439,bot,0.990950047969818,bot,revised,xgboost,Attitudes only,123,100%
+489,2442,bot,0.982393503189087,bot,revised,xgboost,Attitudes only,123,100%
+490,2448,bot,0.891879737377167,bot,revised,xgboost,Attitudes only,123,100%
+491,2449,bot,0.993079006671906,bot,revised,xgboost,Attitudes only,123,100%
+492,2450,bot,0.979937016963959,bot,revised,xgboost,Attitudes only,123,100%
+493,2463,bot,0.993350446224213,bot,revised,xgboost,Attitudes only,123,100%
+494,2466,bot,0.85644656419754,bot,revised,xgboost,Attitudes only,123,100%
+495,2470,bot,0.985413253307343,bot,revised,xgboost,Attitudes only,123,100%
+496,2476,bot,0.992713510990143,bot,revised,xgboost,Attitudes only,123,100%
+497,2483,bot,0.962316691875458,bot,revised,xgboost,Attitudes only,123,100%
+498,2487,bot,0.992660403251648,bot,revised,xgboost,Attitudes only,123,100%
+499,2493,bot,0.86887538433075,bot,revised,xgboost,Attitudes only,123,100%
+500,2501,bot,0.993484199047089,bot,revised,xgboost,Attitudes only,123,100%
+501,2502,bot,0.991599798202515,bot,revised,xgboost,Attitudes only,123,100%
+502,2503,bot,0.989569246768951,bot,revised,xgboost,Attitudes only,123,100%
+503,2505,bot,0.993079006671906,bot,revised,xgboost,Attitudes only,123,100%
+504,2509,bot,0.992387533187866,bot,revised,xgboost,Attitudes only,123,100%
+505,2512,bot,0.993079006671906,bot,revised,xgboost,Attitudes only,123,100%
+506,2521,bot,0.992177426815033,bot,revised,xgboost,Attitudes only,123,100%
+507,2524,bot,0.982807397842407,bot,revised,xgboost,Attitudes only,123,100%
+508,2525,bot,0.903474986553192,bot,revised,xgboost,Attitudes only,123,100%
+509,2530,bot,0.989011764526367,bot,revised,xgboost,Attitudes only,123,100%
+510,2532,bot,0.992524087429047,bot,revised,xgboost,Attitudes only,123,100%
+511,2540,bot,0.992110967636108,bot,revised,xgboost,Attitudes only,123,100%
+512,2551,bot,0.993484199047089,bot,revised,xgboost,Attitudes only,123,100%
+513,2555,bot,0.993118762969971,bot,revised,xgboost,Attitudes only,123,100%
+514,2558,bot,0.993118762969971,bot,revised,xgboost,Attitudes only,123,100%
+515,2560,bot,0.822557330131531,bot,revised,xgboost,Attitudes only,123,100%
+516,2561,bot,0.985217273235321,bot,revised,xgboost,Attitudes only,123,100%
+517,2572,bot,0.993079006671906,bot,revised,xgboost,Attitudes only,123,100%
+518,2584,bot,0.976253092288971,bot,revised,xgboost,Attitudes only,123,100%
+519,2591,bot,0.982523858547211,bot,revised,xgboost,Attitudes only,123,100%
+520,2596,bot,0.955322325229645,bot,revised,xgboost,Attitudes only,123,100%
+521,2600,bot,0.291122406721115,human,revised,xgboost,Attitudes only,123,100%
+522,2615,bot,0.987306475639343,bot,revised,xgboost,Attitudes only,123,100%
+523,2616,bot,0.987169981002808,bot,revised,xgboost,Attitudes only,123,100%
+524,2618,bot,0.989209711551666,bot,revised,xgboost,Attitudes only,123,100%
+525,2619,bot,0.991949677467346,bot,revised,xgboost,Attitudes only,123,100%
