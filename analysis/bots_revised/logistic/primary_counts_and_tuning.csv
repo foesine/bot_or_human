@@ -1,0 +1,5 @@
+model,TP,FP,TN,FN,n_training_humans,n_training_bots,n_test_humans,n_test_bots,n_predictors,n_encoded,best_rounds,selected_lambda,cv_pr_auc
+"All response times",52,4,469,0,1890,206,473,52,87,132,NA,3.34965439157828e-05,0.87430322876913
+"Without persona response times",52,4,469,0,1890,206,473,52,83,128,NA,1e-05,0.906590010444887
+"Answers only",49,25,448,3,1890,206,473,52,42,84,NA,0.00125892541179417,0.956160228599918
+"Attitudes only",47,57,416,5,1890,206,473,52,18,18,NA,0.00281838293126445,0.730613736591603

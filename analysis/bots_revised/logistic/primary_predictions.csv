@@ -1,0 +1,2101 @@
+test_row,source_row,observed,probability_bot,predicted,bot_source,classifier,model,split_seed,bot_fraction
+1,3,human,1.47999012547094e-07,human,revised,logistic,All response times,123,100%
+2,15,human,0.988491116515027,bot,revised,logistic,All response times,123,100%
+3,21,human,4.45222768728278e-09,human,revised,logistic,All response times,123,100%
+4,28,human,0.309915535538271,human,revised,logistic,All response times,123,100%
+5,42,human,1.10662154210216e-10,human,revised,logistic,All response times,123,100%
+6,43,human,7.67132484507258e-06,human,revised,logistic,All response times,123,100%
+7,47,human,0.000115262578309882,human,revised,logistic,All response times,123,100%
+8,50,human,3.14840681131518e-16,human,revised,logistic,All response times,123,100%
+9,53,human,4.31176927925615e-09,human,revised,logistic,All response times,123,100%
+10,58,human,1.49443184431963e-05,human,revised,logistic,All response times,123,100%
+11,59,human,1.03649353921322e-08,human,revised,logistic,All response times,123,100%
+12,65,human,4.77098223215015e-12,human,revised,logistic,All response times,123,100%
+13,66,human,1.44588922358953e-13,human,revised,logistic,All response times,123,100%
+14,82,human,6.80926643562637e-11,human,revised,logistic,All response times,123,100%
+15,84,human,1.1431167475041e-10,human,revised,logistic,All response times,123,100%
+16,85,human,5.42369273271634e-09,human,revised,logistic,All response times,123,100%
+17,96,human,2.03944277735976e-08,human,revised,logistic,All response times,123,100%
+18,97,human,4.55665744789509e-07,human,revised,logistic,All response times,123,100%
+19,106,human,0.00246177405637952,human,revised,logistic,All response times,123,100%
+20,107,human,9.78003898128766e-14,human,revised,logistic,All response times,123,100%
+21,109,human,2.47515334923212e-06,human,revised,logistic,All response times,123,100%
+22,110,human,6.15753945709804e-13,human,revised,logistic,All response times,123,100%
+23,111,human,1.14343817386041e-06,human,revised,logistic,All response times,123,100%
+24,113,human,5.52493341519993e-05,human,revised,logistic,All response times,123,100%
+25,128,human,1.4042299350682e-13,human,revised,logistic,All response times,123,100%
+26,129,human,0.000494886209981308,human,revised,logistic,All response times,123,100%
+27,131,human,0.000141925449281622,human,revised,logistic,All response times,123,100%
+28,146,human,2.84340168907166e-07,human,revised,logistic,All response times,123,100%
+29,157,human,2.49137749506897e-09,human,revised,logistic,All response times,123,100%
+30,158,human,7.62149059043006e-11,human,revised,logistic,All response times,123,100%
+31,169,human,1.04219506294657e-05,human,revised,logistic,All response times,123,100%
+32,171,human,4.26965618448312e-07,human,revised,logistic,All response times,123,100%
+33,186,human,2.05249284191994e-09,human,revised,logistic,All response times,123,100%
+34,197,human,6.93103290405796e-07,human,revised,logistic,All response times,123,100%
+35,212,human,0.00571931985169362,human,revised,logistic,All response times,123,100%
+36,219,human,2.02183445675301e-09,human,revised,logistic,All response times,123,100%
+37,222,human,5.36539820387751e-08,human,revised,logistic,All response times,123,100%
+38,226,human,6.00372558940444e-26,human,revised,logistic,All response times,123,100%
+39,231,human,3.74339459318179e-09,human,revised,logistic,All response times,123,100%
+40,233,human,3.54247957434479e-06,human,revised,logistic,All response times,123,100%
+41,235,human,1.99542175049355e-17,human,revised,logistic,All response times,123,100%
+42,244,human,3.15931441420414e-15,human,revised,logistic,All response times,123,100%
+43,246,human,1.06394176768503e-09,human,revised,logistic,All response times,123,100%
+44,248,human,0.0186920956436985,human,revised,logistic,All response times,123,100%
+45,257,human,0.000622865072355502,human,revised,logistic,All response times,123,100%
+46,260,human,4.963467962616e-10,human,revised,logistic,All response times,123,100%
+47,265,human,8.50489990983124e-11,human,revised,logistic,All response times,123,100%
+48,268,human,3.74337239123327e-09,human,revised,logistic,All response times,123,100%
+49,272,human,1.14330928012663e-07,human,revised,logistic,All response times,123,100%
+50,285,human,9.90241039362263e-07,human,revised,logistic,All response times,123,100%
+51,288,human,0.00125863954546267,human,revised,logistic,All response times,123,100%
+52,293,human,4.10505948931868e-08,human,revised,logistic,All response times,123,100%
+53,298,human,0.00216516339684413,human,revised,logistic,All response times,123,100%
+54,302,human,8.07036710224633e-08,human,revised,logistic,All response times,123,100%
+55,305,human,2.4668474601264e-29,human,revised,logistic,All response times,123,100%
+56,306,human,8.18079146142105e-13,human,revised,logistic,All response times,123,100%
+57,308,human,2.06803370795851e-07,human,revised,logistic,All response times,123,100%
+58,324,human,4.30135423757875e-08,human,revised,logistic,All response times,123,100%
+59,333,human,5.69566998944859e-07,human,revised,logistic,All response times,123,100%
+60,334,human,4.65876624285707e-05,human,revised,logistic,All response times,123,100%
+61,338,human,0.000541336524706799,human,revised,logistic,All response times,123,100%
+62,340,human,2.0803679692934e-07,human,revised,logistic,All response times,123,100%
+63,345,human,1.07741869311358e-06,human,revised,logistic,All response times,123,100%
+64,350,human,1.50544510795274e-09,human,revised,logistic,All response times,123,100%
+65,356,human,1.02725926496051e-08,human,revised,logistic,All response times,123,100%
+66,359,human,5.31808889369958e-17,human,revised,logistic,All response times,123,100%
+67,360,human,1.14441244312775e-05,human,revised,logistic,All response times,123,100%
+68,361,human,1.73517669397949e-08,human,revised,logistic,All response times,123,100%
+69,364,human,3.47366806906914e-11,human,revised,logistic,All response times,123,100%
+70,368,human,0.000167258903389256,human,revised,logistic,All response times,123,100%
+71,370,human,2.92498372146389e-10,human,revised,logistic,All response times,123,100%
+72,371,human,1.64758914340162e-06,human,revised,logistic,All response times,123,100%
+73,377,human,5.19134006898538e-08,human,revised,logistic,All response times,123,100%
+74,382,human,0.00165341580117557,human,revised,logistic,All response times,123,100%
+75,388,human,6.10649116125395e-07,human,revised,logistic,All response times,123,100%
+76,391,human,3.29761104898667e-07,human,revised,logistic,All response times,123,100%
+77,404,human,5.07475443444263e-07,human,revised,logistic,All response times,123,100%
+78,410,human,3.50203946861453e-06,human,revised,logistic,All response times,123,100%
+79,414,human,0.0146993415028014,human,revised,logistic,All response times,123,100%
+80,416,human,5.8352735298627e-12,human,revised,logistic,All response times,123,100%
+81,418,human,2.93928407917918e-08,human,revised,logistic,All response times,123,100%
+82,423,human,1.1068989391608e-05,human,revised,logistic,All response times,123,100%
+83,427,human,5.33076674813411e-10,human,revised,logistic,All response times,123,100%
+84,428,human,1.80981656728788e-08,human,revised,logistic,All response times,123,100%
+85,429,human,3.87751521986897e-06,human,revised,logistic,All response times,123,100%
+86,437,human,6.87294235186309e-06,human,revised,logistic,All response times,123,100%
+87,438,human,7.05552320090085e-09,human,revised,logistic,All response times,123,100%
+88,442,human,1.56745077821745e-05,human,revised,logistic,All response times,123,100%
+89,451,human,4.84177469884736e-13,human,revised,logistic,All response times,123,100%
+90,453,human,3.99622754494424e-06,human,revised,logistic,All response times,123,100%
+91,454,human,1.98894795871255e-10,human,revised,logistic,All response times,123,100%
+92,476,human,1.75321916902209e-10,human,revised,logistic,All response times,123,100%
+93,478,human,0.0274113630371595,human,revised,logistic,All response times,123,100%
+94,483,human,0.0010016362401297,human,revised,logistic,All response times,123,100%
+95,485,human,1.31969149261882e-06,human,revised,logistic,All response times,123,100%
+96,486,human,4.5101651642269e-58,human,revised,logistic,All response times,123,100%
+97,490,human,0.000112062383829396,human,revised,logistic,All response times,123,100%
+98,496,human,3.27187721080435e-08,human,revised,logistic,All response times,123,100%
+99,500,human,1.24644879831478e-07,human,revised,logistic,All response times,123,100%
+100,501,human,1.8433102927025e-10,human,revised,logistic,All response times,123,100%
+101,508,human,4.19710871138981e-11,human,revised,logistic,All response times,123,100%
+102,509,human,3.78793789714258e-06,human,revised,logistic,All response times,123,100%
+103,511,human,1.33697783747206e-06,human,revised,logistic,All response times,123,100%
+104,513,human,1.7257311551263e-10,human,revised,logistic,All response times,123,100%
+105,514,human,2.45513817229739e-09,human,revised,logistic,All response times,123,100%
+106,518,human,5.19508585910956e-11,human,revised,logistic,All response times,123,100%
+107,519,human,0.000118657402807356,human,revised,logistic,All response times,123,100%
+108,520,human,2.40523837336264e-07,human,revised,logistic,All response times,123,100%
+109,521,human,0.000564191168903902,human,revised,logistic,All response times,123,100%
+110,534,human,3.79621916560021e-08,human,revised,logistic,All response times,123,100%
+111,540,human,2.18084034812102e-09,human,revised,logistic,All response times,123,100%
+112,541,human,3.41940021099425e-16,human,revised,logistic,All response times,123,100%
+113,546,human,0.0229088139603201,human,revised,logistic,All response times,123,100%
+114,569,human,7.18005780291514e-05,human,revised,logistic,All response times,123,100%
+115,570,human,0.00032108318220455,human,revised,logistic,All response times,123,100%
+116,574,human,3.44291096179029e-05,human,revised,logistic,All response times,123,100%
+117,585,human,9.15464578348895e-05,human,revised,logistic,All response times,123,100%
+118,590,human,7.14034128706505e-07,human,revised,logistic,All response times,123,100%
+119,596,human,9.00549827790331e-11,human,revised,logistic,All response times,123,100%
+120,603,human,1.13232979241812e-12,human,revised,logistic,All response times,123,100%
+121,604,human,5.51034180689886e-07,human,revised,logistic,All response times,123,100%
+122,609,human,1.73114838471194e-10,human,revised,logistic,All response times,123,100%
+123,622,human,1.13998913684293e-14,human,revised,logistic,All response times,123,100%
+124,624,human,7.97665597482431e-69,human,revised,logistic,All response times,123,100%
+125,630,human,6.63098860199742e-06,human,revised,logistic,All response times,123,100%
+126,632,human,1.02183387236135e-10,human,revised,logistic,All response times,123,100%
+127,637,human,8.86838377541524e-10,human,revised,logistic,All response times,123,100%
+128,644,human,0.000401359646275578,human,revised,logistic,All response times,123,100%
+129,652,human,6.16772569286909e-12,human,revised,logistic,All response times,123,100%
+130,655,human,1.78307722692658e-07,human,revised,logistic,All response times,123,100%
+131,661,human,2.06524259857373e-10,human,revised,logistic,All response times,123,100%
+132,664,human,0.00259046661423427,human,revised,logistic,All response times,123,100%
+133,666,human,0.430445190182791,human,revised,logistic,All response times,123,100%
+134,679,human,0.0478415683455622,human,revised,logistic,All response times,123,100%
+135,687,human,1.34856470435126e-07,human,revised,logistic,All response times,123,100%
+136,689,human,1.94107448259403e-09,human,revised,logistic,All response times,123,100%
+137,691,human,2.11927259183113e-08,human,revised,logistic,All response times,123,100%
+138,694,human,2.16053561691347e-12,human,revised,logistic,All response times,123,100%
+139,715,human,9.68878569477532e-09,human,revised,logistic,All response times,123,100%
+140,724,human,4.48600372832111e-08,human,revised,logistic,All response times,123,100%
+141,726,human,6.07209046518173e-06,human,revised,logistic,All response times,123,100%
+142,734,human,1.95356333588113e-12,human,revised,logistic,All response times,123,100%
+143,735,human,5.40557762052236e-10,human,revised,logistic,All response times,123,100%
+144,739,human,2.62559842719756e-10,human,revised,logistic,All response times,123,100%
+145,748,human,2.29753224364809e-14,human,revised,logistic,All response times,123,100%
+146,749,human,5.91382050885477e-08,human,revised,logistic,All response times,123,100%
+147,759,human,7.57660193304784e-06,human,revised,logistic,All response times,123,100%
+148,760,human,1.44303286249697e-10,human,revised,logistic,All response times,123,100%
+149,762,human,3.55257223702736e-10,human,revised,logistic,All response times,123,100%
+150,763,human,2.85678353630904e-05,human,revised,logistic,All response times,123,100%
+151,769,human,6.26074632855864e-09,human,revised,logistic,All response times,123,100%
+152,771,human,8.20200034608432e-11,human,revised,logistic,All response times,123,100%
+153,774,human,4.9127873851046e-11,human,revised,logistic,All response times,123,100%
+154,777,human,1.53341842564061e-09,human,revised,logistic,All response times,123,100%
+155,784,human,0.00454759033370176,human,revised,logistic,All response times,123,100%
+156,787,human,5.12753679455634e-12,human,revised,logistic,All response times,123,100%
+157,795,human,4.27706666973508e-11,human,revised,logistic,All response times,123,100%
+158,800,human,2.36631262257849e-07,human,revised,logistic,All response times,123,100%
+159,801,human,6.13789569702683e-08,human,revised,logistic,All response times,123,100%
+160,811,human,1.58331684695655e-10,human,revised,logistic,All response times,123,100%
+161,813,human,9.65505312742402e-08,human,revised,logistic,All response times,123,100%
+162,815,human,9.66255309213953e-06,human,revised,logistic,All response times,123,100%
+163,821,human,4.94893029756044e-09,human,revised,logistic,All response times,123,100%
+164,824,human,0.000125232068799229,human,revised,logistic,All response times,123,100%
+165,841,human,7.1405261196984e-07,human,revised,logistic,All response times,123,100%
+166,844,human,4.76316051821996e-07,human,revised,logistic,All response times,123,100%
+167,849,human,1.31809625454944e-06,human,revised,logistic,All response times,123,100%
+168,853,human,1.13709744620928e-10,human,revised,logistic,All response times,123,100%
+169,861,human,1.41507113461646e-12,human,revised,logistic,All response times,123,100%
+170,863,human,1.7888048800478e-11,human,revised,logistic,All response times,123,100%
+171,864,human,7.38663067733212e-16,human,revised,logistic,All response times,123,100%
+172,870,human,1.95644842971543e-10,human,revised,logistic,All response times,123,100%
+173,874,human,3.84880123330906e-11,human,revised,logistic,All response times,123,100%
+174,881,human,4.0748059657878e-09,human,revised,logistic,All response times,123,100%
+175,882,human,1.78222594177851e-05,human,revised,logistic,All response times,123,100%
+176,883,human,0.0015363954461495,human,revised,logistic,All response times,123,100%
+177,885,human,2.08925642070805e-06,human,revised,logistic,All response times,123,100%
+178,890,human,2.58040619233059e-08,human,revised,logistic,All response times,123,100%
+179,895,human,4.83400778584913e-05,human,revised,logistic,All response times,123,100%
+180,900,human,4.97080828764541e-07,human,revised,logistic,All response times,123,100%
+181,906,human,3.31219560514721e-06,human,revised,logistic,All response times,123,100%
+182,920,human,2.98334123227169e-10,human,revised,logistic,All response times,123,100%
+183,921,human,3.51563506643191e-19,human,revised,logistic,All response times,123,100%
+184,923,human,3.08653653923377e-06,human,revised,logistic,All response times,123,100%
+185,934,human,5.78848373087603e-109,human,revised,logistic,All response times,123,100%
+186,940,human,0.000571816514923301,human,revised,logistic,All response times,123,100%
+187,942,human,1.29535886015261e-09,human,revised,logistic,All response times,123,100%
+188,944,human,2.92730093396335e-09,human,revised,logistic,All response times,123,100%
+189,949,human,2.54949309237823e-11,human,revised,logistic,All response times,123,100%
+190,951,human,5.189461042227e-12,human,revised,logistic,All response times,123,100%
+191,952,human,0.000176248921057324,human,revised,logistic,All response times,123,100%
+192,954,human,9.37358625816738e-12,human,revised,logistic,All response times,123,100%
+193,955,human,1.02138479645204e-11,human,revised,logistic,All response times,123,100%
+194,962,human,2.03602629636778e-09,human,revised,logistic,All response times,123,100%
+195,966,human,1.3309184192467e-06,human,revised,logistic,All response times,123,100%
+196,968,human,4.59304340638353e-08,human,revised,logistic,All response times,123,100%
+197,972,human,0.000547522427867434,human,revised,logistic,All response times,123,100%
+198,976,human,7.20884269931925e-07,human,revised,logistic,All response times,123,100%
+199,977,human,0.00160808931142098,human,revised,logistic,All response times,123,100%
+200,984,human,3.2592931117708e-08,human,revised,logistic,All response times,123,100%
+201,991,human,4.29480367077555e-07,human,revised,logistic,All response times,123,100%
+202,1008,human,5.5252837942205e-12,human,revised,logistic,All response times,123,100%
+203,1009,human,1.76270418018788e-05,human,revised,logistic,All response times,123,100%
+204,1010,human,3.07345384572532e-06,human,revised,logistic,All response times,123,100%
+205,1014,human,3.49060495910252e-06,human,revised,logistic,All response times,123,100%
+206,1018,human,1.00227920480717e-08,human,revised,logistic,All response times,123,100%
+207,1027,human,0.000113624990233811,human,revised,logistic,All response times,123,100%
+208,1031,human,7.93167984017391e-14,human,revised,logistic,All response times,123,100%
+209,1040,human,9.57293792275062e-13,human,revised,logistic,All response times,123,100%
+210,1045,human,2.8521892078114e-09,human,revised,logistic,All response times,123,100%
+211,1050,human,2.90132429213133e-11,human,revised,logistic,All response times,123,100%
+212,1055,human,2.675443672672e-15,human,revised,logistic,All response times,123,100%
+213,1062,human,1,bot,revised,logistic,All response times,123,100%
+214,1067,human,7.21240950636348e-07,human,revised,logistic,All response times,123,100%
+215,1071,human,2.79069720406364e-11,human,revised,logistic,All response times,123,100%
+216,1072,human,1.1788319566272e-07,human,revised,logistic,All response times,123,100%
+217,1074,human,2.99274897779142e-07,human,revised,logistic,All response times,123,100%
+218,1091,human,1.16263980937495e-08,human,revised,logistic,All response times,123,100%
+219,1094,human,9.68280903959984e-10,human,revised,logistic,All response times,123,100%
+220,1103,human,0.000123486665283859,human,revised,logistic,All response times,123,100%
+221,1105,human,2.7983274446189e-09,human,revised,logistic,All response times,123,100%
+222,1106,human,2.24096949401617e-06,human,revised,logistic,All response times,123,100%
+223,1111,human,0.0304290165748396,human,revised,logistic,All response times,123,100%
+224,1114,human,1.5753679892157e-17,human,revised,logistic,All response times,123,100%
+225,1121,human,7.54908597649582e-07,human,revised,logistic,All response times,123,100%
+226,1126,human,7.97775130185276e-08,human,revised,logistic,All response times,123,100%
+227,1133,human,5.0422730582875e-07,human,revised,logistic,All response times,123,100%
+228,1137,human,0.00467947255779124,human,revised,logistic,All response times,123,100%
+229,1138,human,5.58512772897537e-15,human,revised,logistic,All response times,123,100%
+230,1140,human,1.2410155406708e-09,human,revised,logistic,All response times,123,100%
+231,1145,human,1.12950248903498e-10,human,revised,logistic,All response times,123,100%
+232,1148,human,9.82699073130603e-07,human,revised,logistic,All response times,123,100%
+233,1151,human,3.06279237787859e-12,human,revised,logistic,All response times,123,100%
+234,1156,human,5.08165861711607e-10,human,revised,logistic,All response times,123,100%
+235,1159,human,3.47971947866615e-06,human,revised,logistic,All response times,123,100%
+236,1168,human,8.19970438783911e-06,human,revised,logistic,All response times,123,100%
+237,1171,human,1.93137055973262e-09,human,revised,logistic,All response times,123,100%
+238,1173,human,8.54911975948455e-21,human,revised,logistic,All response times,123,100%
+239,1186,human,2.5525334907142e-06,human,revised,logistic,All response times,123,100%
+240,1192,human,3.18130455743773e-15,human,revised,logistic,All response times,123,100%
+241,1194,human,2.07228124934691e-15,human,revised,logistic,All response times,123,100%
+242,1197,human,1.19899896531914e-08,human,revised,logistic,All response times,123,100%
+243,1201,human,3.36761976091508e-08,human,revised,logistic,All response times,123,100%
+244,1202,human,5.97352909449253e-11,human,revised,logistic,All response times,123,100%
+245,1206,human,3.02702247904968e-12,human,revised,logistic,All response times,123,100%
+246,1214,human,7.53724638689181e-06,human,revised,logistic,All response times,123,100%
+247,1220,human,6.65727396227702e-08,human,revised,logistic,All response times,123,100%
+248,1222,human,2.53018421555992e-08,human,revised,logistic,All response times,123,100%
+249,1224,human,1.53547314258899e-09,human,revised,logistic,All response times,123,100%
+250,1226,human,1.04931704176828e-52,human,revised,logistic,All response times,123,100%
+251,1228,human,2.15866180037439e-08,human,revised,logistic,All response times,123,100%
+252,1236,human,2.92263211147192e-06,human,revised,logistic,All response times,123,100%
+253,1240,human,1.96066990009081e-12,human,revised,logistic,All response times,123,100%
+254,1245,human,1.61498239370359e-13,human,revised,logistic,All response times,123,100%
+255,1252,human,4.58178200797545e-14,human,revised,logistic,All response times,123,100%
+256,1267,human,3.2061670279068e-12,human,revised,logistic,All response times,123,100%
+257,1280,human,1.76979652205044e-08,human,revised,logistic,All response times,123,100%
+258,1281,human,2.3225609247323e-06,human,revised,logistic,All response times,123,100%
+259,1283,human,3.50909293661535e-07,human,revised,logistic,All response times,123,100%
+260,1284,human,7.14103384470523e-07,human,revised,logistic,All response times,123,100%
+261,1291,human,1.2702589022684e-11,human,revised,logistic,All response times,123,100%
+262,1292,human,4.32178005361706e-11,human,revised,logistic,All response times,123,100%
+263,1294,human,2.26165847599911e-06,human,revised,logistic,All response times,123,100%
+264,1310,human,1.47650530401374e-06,human,revised,logistic,All response times,123,100%
+265,1318,human,5.61874948595011e-09,human,revised,logistic,All response times,123,100%
+266,1321,human,7.12300758665428e-09,human,revised,logistic,All response times,123,100%
+267,1331,human,5.56780596396268e-15,human,revised,logistic,All response times,123,100%
+268,1338,human,3.66112014621277e-10,human,revised,logistic,All response times,123,100%
+269,1342,human,1.12874370142658e-08,human,revised,logistic,All response times,123,100%
+270,1343,human,1.374265715224e-13,human,revised,logistic,All response times,123,100%
+271,1349,human,6.13724508845458e-23,human,revised,logistic,All response times,123,100%
+272,1361,human,4.54459107300841e-06,human,revised,logistic,All response times,123,100%
+273,1369,human,2.36909915352993e-17,human,revised,logistic,All response times,123,100%
+274,1377,human,1.14703942715576e-05,human,revised,logistic,All response times,123,100%
+275,1380,human,6.27788299559517e-07,human,revised,logistic,All response times,123,100%
+276,1383,human,3.45736586263559e-06,human,revised,logistic,All response times,123,100%
+277,1391,human,3.35456141754473e-09,human,revised,logistic,All response times,123,100%
+278,1398,human,7.055590881952e-11,human,revised,logistic,All response times,123,100%
+279,1399,human,4.37145112057933e-06,human,revised,logistic,All response times,123,100%
+280,1402,human,0.992200876940197,bot,revised,logistic,All response times,123,100%
+281,1411,human,7.95340609912776e-12,human,revised,logistic,All response times,123,100%
+282,1418,human,8.41956916153419e-07,human,revised,logistic,All response times,123,100%
+283,1421,human,3.76089363611766e-05,human,revised,logistic,All response times,123,100%
+284,1422,human,8.74081141026546e-09,human,revised,logistic,All response times,123,100%
+285,1423,human,2.3005309442461e-09,human,revised,logistic,All response times,123,100%
+286,1428,human,6.23199182317401e-12,human,revised,logistic,All response times,123,100%
+287,1429,human,7.408352999226e-05,human,revised,logistic,All response times,123,100%
+288,1433,human,1.67128978338944e-06,human,revised,logistic,All response times,123,100%
+289,1434,human,5.94986303531998e-50,human,revised,logistic,All response times,123,100%
+290,1438,human,1.78148075881645e-06,human,revised,logistic,All response times,123,100%
+291,1441,human,4.07920136273347e-49,human,revised,logistic,All response times,123,100%
+292,1447,human,8.10691278458651e-09,human,revised,logistic,All response times,123,100%
+293,1462,human,7.05720527657311e-14,human,revised,logistic,All response times,123,100%
+294,1473,human,1.57543471846804e-08,human,revised,logistic,All response times,123,100%
+295,1479,human,5.27025493768313e-09,human,revised,logistic,All response times,123,100%
+296,1484,human,2.59477006497477e-07,human,revised,logistic,All response times,123,100%
+297,1486,human,2.87381374316744e-10,human,revised,logistic,All response times,123,100%
+298,1491,human,1.72942800098109e-07,human,revised,logistic,All response times,123,100%
+299,1494,human,8.79073850326816e-10,human,revised,logistic,All response times,123,100%
+300,1504,human,6.06393620517186e-09,human,revised,logistic,All response times,123,100%
+301,1518,human,0.0137175890515399,human,revised,logistic,All response times,123,100%
+302,1521,human,7.14084658238943e-80,human,revised,logistic,All response times,123,100%
+303,1530,human,8.63129843767757e-08,human,revised,logistic,All response times,123,100%
+304,1532,human,1.0413182961488e-08,human,revised,logistic,All response times,123,100%
+305,1533,human,1.87809810401901e-09,human,revised,logistic,All response times,123,100%
+306,1543,human,5.58489185723703e-05,human,revised,logistic,All response times,123,100%
+307,1544,human,3.50483889049438e-08,human,revised,logistic,All response times,123,100%
+308,1545,human,1.44714419610687e-07,human,revised,logistic,All response times,123,100%
+309,1550,human,4.17696650118663e-09,human,revised,logistic,All response times,123,100%
+310,1556,human,3.60307476328828e-12,human,revised,logistic,All response times,123,100%
+311,1558,human,1.73342870225736e-09,human,revised,logistic,All response times,123,100%
+312,1563,human,0.0620893764793176,human,revised,logistic,All response times,123,100%
+313,1566,human,1.07424566716847e-11,human,revised,logistic,All response times,123,100%
+314,1567,human,7.05897710649981e-09,human,revised,logistic,All response times,123,100%
+315,1570,human,1.11978660276548e-08,human,revised,logistic,All response times,123,100%
+316,1571,human,3.0447406422182e-08,human,revised,logistic,All response times,123,100%
+317,1580,human,2.17304325786751e-13,human,revised,logistic,All response times,123,100%
+318,1583,human,1.58350469816154e-08,human,revised,logistic,All response times,123,100%
+319,1587,human,6.03358858361793e-11,human,revised,logistic,All response times,123,100%
+320,1598,human,1.04308570396149e-05,human,revised,logistic,All response times,123,100%
+321,1601,human,1.58410011280317e-09,human,revised,logistic,All response times,123,100%
+322,1606,human,8.56080277767302e-09,human,revised,logistic,All response times,123,100%
+323,1610,human,7.55296618630369e-13,human,revised,logistic,All response times,123,100%
+324,1619,human,3.45800600599979e-11,human,revised,logistic,All response times,123,100%
+325,1625,human,4.19354345300556e-11,human,revised,logistic,All response times,123,100%
+326,1629,human,1.15110649514558e-07,human,revised,logistic,All response times,123,100%
+327,1632,human,0.000148291900527081,human,revised,logistic,All response times,123,100%
+328,1633,human,2.54806745619404e-07,human,revised,logistic,All response times,123,100%
+329,1635,human,0.0461679061791048,human,revised,logistic,All response times,123,100%
+330,1637,human,5.66400117615133e-08,human,revised,logistic,All response times,123,100%
+331,1643,human,5.5996868705682e-11,human,revised,logistic,All response times,123,100%
+332,1653,human,2.24395289304786e-10,human,revised,logistic,All response times,123,100%
+333,1655,human,4.92606112109857e-08,human,revised,logistic,All response times,123,100%
+334,1660,human,2.19157645263569e-14,human,revised,logistic,All response times,123,100%
+335,1665,human,3.30026502566456e-09,human,revised,logistic,All response times,123,100%
+336,1669,human,3.10005941553706e-10,human,revised,logistic,All response times,123,100%
+337,1676,human,4.21878729522839e-10,human,revised,logistic,All response times,123,100%
+338,1678,human,2.16191099180283e-07,human,revised,logistic,All response times,123,100%
+339,1679,human,2.04596829030574e-08,human,revised,logistic,All response times,123,100%
+340,1686,human,1.73045632435315e-12,human,revised,logistic,All response times,123,100%
+341,1687,human,1.35099744986804e-22,human,revised,logistic,All response times,123,100%
+342,1688,human,1.0443626859116e-08,human,revised,logistic,All response times,123,100%
+343,1689,human,2.26551776721564e-12,human,revised,logistic,All response times,123,100%
+344,1693,human,1.54973249705452e-28,human,revised,logistic,All response times,123,100%
+345,1694,human,1.61146949138105e-11,human,revised,logistic,All response times,123,100%
+346,1696,human,2.26560666409512e-08,human,revised,logistic,All response times,123,100%
+347,1700,human,9.04209481478586e-09,human,revised,logistic,All response times,123,100%
+348,1705,human,7.35019523258982e-25,human,revised,logistic,All response times,123,100%
+349,1707,human,4.83515463389531e-13,human,revised,logistic,All response times,123,100%
+350,1710,human,1.67835887894094e-10,human,revised,logistic,All response times,123,100%
+351,1718,human,4.38508587779639e-08,human,revised,logistic,All response times,123,100%
+352,1726,human,2.31757350405489e-10,human,revised,logistic,All response times,123,100%
+353,1730,human,1.93727779328072e-05,human,revised,logistic,All response times,123,100%
+354,1734,human,2.04916155873142e-10,human,revised,logistic,All response times,123,100%
+355,1741,human,6.10863208247415e-11,human,revised,logistic,All response times,123,100%
+356,1744,human,2.97679143553335e-11,human,revised,logistic,All response times,123,100%
+357,1748,human,1.08062195776505e-12,human,revised,logistic,All response times,123,100%
+358,1759,human,0.0447245843772259,human,revised,logistic,All response times,123,100%
+359,1761,human,9.58884547178794e-08,human,revised,logistic,All response times,123,100%
+360,1769,human,1.29211066155807e-12,human,revised,logistic,All response times,123,100%
+361,1776,human,3.00099881209433e-10,human,revised,logistic,All response times,123,100%
+362,1780,human,3.63428437386793e-09,human,revised,logistic,All response times,123,100%
+363,1785,human,3.19655215350307e-06,human,revised,logistic,All response times,123,100%
+364,1797,human,3.06039402701141e-09,human,revised,logistic,All response times,123,100%
+365,1798,human,3.58181615359819e-15,human,revised,logistic,All response times,123,100%
+366,1803,human,8.76781005688462e-10,human,revised,logistic,All response times,123,100%
+367,1807,human,1.6589491740504e-09,human,revised,logistic,All response times,123,100%
+368,1810,human,1.21721654651687e-11,human,revised,logistic,All response times,123,100%
+369,1816,human,0.117778394856695,human,revised,logistic,All response times,123,100%
+370,1818,human,2.74662546526645e-10,human,revised,logistic,All response times,123,100%
+371,1822,human,7.58975082921088e-08,human,revised,logistic,All response times,123,100%
+372,1826,human,3.22424561102182e-06,human,revised,logistic,All response times,123,100%
+373,1830,human,1.130376926398e-12,human,revised,logistic,All response times,123,100%
+374,1832,human,2.96471770192418e-12,human,revised,logistic,All response times,123,100%
+375,1834,human,2.67196344329651e-08,human,revised,logistic,All response times,123,100%
+376,1843,human,4.22211079861547e-10,human,revised,logistic,All response times,123,100%
+377,1846,human,5.85758046618237e-17,human,revised,logistic,All response times,123,100%
+378,1850,human,1.18208219852803e-09,human,revised,logistic,All response times,123,100%
+379,1854,human,2.96140465299066e-09,human,revised,logistic,All response times,123,100%
+380,1856,human,9.6976228143365e-16,human,revised,logistic,All response times,123,100%
+381,1860,human,5.5293820919645e-33,human,revised,logistic,All response times,123,100%
+382,1869,human,2.17046743528626e-08,human,revised,logistic,All response times,123,100%
+383,1878,human,5.88482147829724e-05,human,revised,logistic,All response times,123,100%
+384,1880,human,2.95693862416489e-05,human,revised,logistic,All response times,123,100%
+385,1883,human,1.37167376400951e-57,human,revised,logistic,All response times,123,100%
+386,1890,human,4.92752959813224e-05,human,revised,logistic,All response times,123,100%
+387,1892,human,4.77074708496731e-07,human,revised,logistic,All response times,123,100%
+388,1894,human,2.5155676684817e-11,human,revised,logistic,All response times,123,100%
+389,1908,human,2.14978906803004e-06,human,revised,logistic,All response times,123,100%
+390,1909,human,6.00357589172896e-12,human,revised,logistic,All response times,123,100%
+391,1918,human,0.002128053022859,human,revised,logistic,All response times,123,100%
+392,1924,human,1.23606676671678e-08,human,revised,logistic,All response times,123,100%
+393,1925,human,4.32915384023364e-08,human,revised,logistic,All response times,123,100%
+394,1938,human,1.1536483430043e-10,human,revised,logistic,All response times,123,100%
+395,1939,human,4.78291466066392e-07,human,revised,logistic,All response times,123,100%
+396,1940,human,3.241532083824e-10,human,revised,logistic,All response times,123,100%
+397,1942,human,4.86313841155936e-09,human,revised,logistic,All response times,123,100%
+398,1945,human,6.8023051496058e-09,human,revised,logistic,All response times,123,100%
+399,1946,human,1.40432589012403e-11,human,revised,logistic,All response times,123,100%
+400,1947,human,0.000127844113763674,human,revised,logistic,All response times,123,100%
+401,1962,human,5.80668681471739e-12,human,revised,logistic,All response times,123,100%
+402,1963,human,2.24013161259394e-10,human,revised,logistic,All response times,123,100%
+403,1979,human,4.78142592630175e-10,human,revised,logistic,All response times,123,100%
+404,1983,human,3.27384235946774e-10,human,revised,logistic,All response times,123,100%
+405,1985,human,9.46903543849158e-08,human,revised,logistic,All response times,123,100%
+406,1986,human,6.37647393208475e-10,human,revised,logistic,All response times,123,100%
+407,1996,human,1.14984893261022e-16,human,revised,logistic,All response times,123,100%
+408,1998,human,1.63716472317388e-05,human,revised,logistic,All response times,123,100%
+409,2008,human,1.06209541322519e-69,human,revised,logistic,All response times,123,100%
+410,2021,human,9.93111131445611e-12,human,revised,logistic,All response times,123,100%
+411,2022,human,4.41355946922842e-09,human,revised,logistic,All response times,123,100%
+412,2023,human,2.48555934728881e-06,human,revised,logistic,All response times,123,100%
+413,2024,human,2.65686893256787e-07,human,revised,logistic,All response times,123,100%
+414,2028,human,4.65128549808682e-09,human,revised,logistic,All response times,123,100%
+415,2031,human,7.46701026746096e-11,human,revised,logistic,All response times,123,100%
+416,2036,human,2.58645433036559e-15,human,revised,logistic,All response times,123,100%
+417,2040,human,1,bot,revised,logistic,All response times,123,100%
+418,2042,human,1.76336929558144e-14,human,revised,logistic,All response times,123,100%
+419,2045,human,2.44188269157124e-06,human,revised,logistic,All response times,123,100%
+420,2047,human,9.22544836222268e-07,human,revised,logistic,All response times,123,100%
+421,2050,human,4.95197929780946e-10,human,revised,logistic,All response times,123,100%
+422,2055,human,1.48781068732049e-05,human,revised,logistic,All response times,123,100%
+423,2056,human,7.79824668475349e-10,human,revised,logistic,All response times,123,100%
+424,2062,human,0.0013097916021017,human,revised,logistic,All response times,123,100%
+425,2066,human,1.36716952932549e-07,human,revised,logistic,All response times,123,100%
+426,2068,human,1.0876932222839e-12,human,revised,logistic,All response times,123,100%
+427,2071,human,9.39960130919962e-08,human,revised,logistic,All response times,123,100%
+428,2075,human,0.0178572297612011,human,revised,logistic,All response times,123,100%
+429,2095,human,6.74127809319651e-13,human,revised,logistic,All response times,123,100%
+430,2106,human,3.96720774042735e-05,human,revised,logistic,All response times,123,100%
+431,2107,human,3.82382316105591e-08,human,revised,logistic,All response times,123,100%
+432,2111,human,8.71960765876597e-16,human,revised,logistic,All response times,123,100%
+433,2118,human,1.52857114936803e-14,human,revised,logistic,All response times,123,100%
+434,2121,human,1.86567341841317e-11,human,revised,logistic,All response times,123,100%
+435,2136,human,1.00289046086044e-07,human,revised,logistic,All response times,123,100%
+436,2140,human,4.66467340933869e-06,human,revised,logistic,All response times,123,100%
+437,2146,human,4.69190698884138e-07,human,revised,logistic,All response times,123,100%
+438,2149,human,0.000128609807499176,human,revised,logistic,All response times,123,100%
+439,2158,human,1.15688048865724e-08,human,revised,logistic,All response times,123,100%
+440,2163,human,6.29094360258315e-07,human,revised,logistic,All response times,123,100%
+441,2174,human,1.44201842372733e-08,human,revised,logistic,All response times,123,100%
+442,2179,human,8.65348608732401e-06,human,revised,logistic,All response times,123,100%
+443,2182,human,1.0382858512625e-12,human,revised,logistic,All response times,123,100%
+444,2189,human,8.01420786985416e-07,human,revised,logistic,All response times,123,100%
+445,2190,human,1.88936359860135e-07,human,revised,logistic,All response times,123,100%
+446,2192,human,1.56198056692672e-09,human,revised,logistic,All response times,123,100%
+447,2193,human,0.00175618605445674,human,revised,logistic,All response times,123,100%
+448,2197,human,1.02408785427086e-11,human,revised,logistic,All response times,123,100%
+449,2198,human,1.28524589410683e-08,human,revised,logistic,All response times,123,100%
+450,2202,human,0.062641747840996,human,revised,logistic,All response times,123,100%
+451,2209,human,2.77877462002744e-08,human,revised,logistic,All response times,123,100%
+452,2212,human,1.20953715647041e-06,human,revised,logistic,All response times,123,100%
+453,2224,human,4.26251083072188e-08,human,revised,logistic,All response times,123,100%
+454,2234,human,3.84953638046289e-10,human,revised,logistic,All response times,123,100%
+455,2253,human,4.85359845056043e-09,human,revised,logistic,All response times,123,100%
+456,2257,human,4.51147429294141e-10,human,revised,logistic,All response times,123,100%
+457,2266,human,3.7364669341791e-09,human,revised,logistic,All response times,123,100%
+458,2277,human,6.39012793515361e-05,human,revised,logistic,All response times,123,100%
+459,2286,human,4.27518684428522e-09,human,revised,logistic,All response times,123,100%
+460,2288,human,2.10292684498346e-08,human,revised,logistic,All response times,123,100%
+461,2289,human,2.86388340823622e-10,human,revised,logistic,All response times,123,100%
+462,2306,human,1.65420807633321e-08,human,revised,logistic,All response times,123,100%
+463,2310,human,1.95281484346137e-10,human,revised,logistic,All response times,123,100%
+464,2314,human,7.32979981235414e-08,human,revised,logistic,All response times,123,100%
+465,2315,human,3.19676445386715e-07,human,revised,logistic,All response times,123,100%
+466,2316,human,6.66449759393886e-15,human,revised,logistic,All response times,123,100%
+467,2319,human,9.69591288845152e-36,human,revised,logistic,All response times,123,100%
+468,2320,human,9.95778952844728e-09,human,revised,logistic,All response times,123,100%
+469,2323,human,4.77508045038611e-07,human,revised,logistic,All response times,123,100%
+470,2330,human,0.265718303693906,human,revised,logistic,All response times,123,100%
+471,2352,human,3.98059843318067e-07,human,revised,logistic,All response times,123,100%
+472,2353,human,0.0010099756531472,human,revised,logistic,All response times,123,100%
+473,2362,human,3.34338655587744e-07,human,revised,logistic,All response times,123,100%
+474,2366,bot,0.999747160964878,bot,revised,logistic,All response times,123,100%
+475,2367,bot,0.999523458649829,bot,revised,logistic,All response times,123,100%
+476,2379,bot,0.999999988669641,bot,revised,logistic,All response times,123,100%
+477,2387,bot,0.999999518862631,bot,revised,logistic,All response times,123,100%
+478,2389,bot,0.998081372133729,bot,revised,logistic,All response times,123,100%
+479,2390,bot,0.999999760095857,bot,revised,logistic,All response times,123,100%
+480,2392,bot,0.99999864687741,bot,revised,logistic,All response times,123,100%
+481,2403,bot,0.999994691097834,bot,revised,logistic,All response times,123,100%
+482,2407,bot,0.999703754256811,bot,revised,logistic,All response times,123,100%
+483,2412,bot,0.999930880898646,bot,revised,logistic,All response times,123,100%
+484,2417,bot,0.999973548933572,bot,revised,logistic,All response times,123,100%
+485,2433,bot,0.999780898780888,bot,revised,logistic,All response times,123,100%
+486,2435,bot,0.999991273245928,bot,revised,logistic,All response times,123,100%
+487,2437,bot,0.999932741698153,bot,revised,logistic,All response times,123,100%
+488,2439,bot,0.999992384399057,bot,revised,logistic,All response times,123,100%
+489,2442,bot,0.910066258891766,bot,revised,logistic,All response times,123,100%
+490,2448,bot,0.999999950505294,bot,revised,logistic,All response times,123,100%
+491,2449,bot,0.999999998587965,bot,revised,logistic,All response times,123,100%
+492,2450,bot,0.999999994561094,bot,revised,logistic,All response times,123,100%
+493,2463,bot,0.999973187395273,bot,revised,logistic,All response times,123,100%
+494,2466,bot,0.999398551556082,bot,revised,logistic,All response times,123,100%
+495,2470,bot,0.999986626008963,bot,revised,logistic,All response times,123,100%
+496,2476,bot,0.999995257004005,bot,revised,logistic,All response times,123,100%
+497,2483,bot,0.99997671416334,bot,revised,logistic,All response times,123,100%
+498,2487,bot,0.99999753141531,bot,revised,logistic,All response times,123,100%
+499,2493,bot,0.999616479724317,bot,revised,logistic,All response times,123,100%
+500,2501,bot,0.999974881039404,bot,revised,logistic,All response times,123,100%
+501,2502,bot,0.999998724349924,bot,revised,logistic,All response times,123,100%
+502,2503,bot,0.999999964956746,bot,revised,logistic,All response times,123,100%
+503,2505,bot,0.999570747540558,bot,revised,logistic,All response times,123,100%
+504,2509,bot,0.999978003446407,bot,revised,logistic,All response times,123,100%
+505,2512,bot,0.998884504982903,bot,revised,logistic,All response times,123,100%
+506,2521,bot,0.999988221731679,bot,revised,logistic,All response times,123,100%
+507,2524,bot,0.99999931468813,bot,revised,logistic,All response times,123,100%
+508,2525,bot,0.999999694592822,bot,revised,logistic,All response times,123,100%
+509,2530,bot,0.982520927461997,bot,revised,logistic,All response times,123,100%
+510,2532,bot,0.99999980908198,bot,revised,logistic,All response times,123,100%
+511,2540,bot,0.99999803200467,bot,revised,logistic,All response times,123,100%
+512,2551,bot,0.999999909439064,bot,revised,logistic,All response times,123,100%
+513,2555,bot,0.989903733282404,bot,revised,logistic,All response times,123,100%
+514,2558,bot,0.999999844331874,bot,revised,logistic,All response times,123,100%
+515,2560,bot,0.999944671753089,bot,revised,logistic,All response times,123,100%
+516,2561,bot,0.99952042735506,bot,revised,logistic,All response times,123,100%
+517,2572,bot,0.999998656202711,bot,revised,logistic,All response times,123,100%
+518,2584,bot,0.842215758105606,bot,revised,logistic,All response times,123,100%
+519,2591,bot,0.999221632656652,bot,revised,logistic,All response times,123,100%
+520,2596,bot,0.9999988065363,bot,revised,logistic,All response times,123,100%
+521,2600,bot,0.999999991942076,bot,revised,logistic,All response times,123,100%
+522,2615,bot,0.999973919313394,bot,revised,logistic,All response times,123,100%
+523,2616,bot,0.999994258221727,bot,revised,logistic,All response times,123,100%
+524,2618,bot,0.999861650852747,bot,revised,logistic,All response times,123,100%
+525,2619,bot,0.999957531812661,bot,revised,logistic,All response times,123,100%
+1,3,human,2.18858624125665e-09,human,revised,logistic,Without persona response times,123,100%
+2,15,human,0.763301795277512,bot,revised,logistic,Without persona response times,123,100%
+3,21,human,4.60937267242002e-11,human,revised,logistic,Without persona response times,123,100%
+4,28,human,0.173064553327837,human,revised,logistic,Without persona response times,123,100%
+5,42,human,3.91784069904025e-13,human,revised,logistic,Without persona response times,123,100%
+6,43,human,5.38475693800848e-07,human,revised,logistic,Without persona response times,123,100%
+7,47,human,1.5561523502264e-05,human,revised,logistic,Without persona response times,123,100%
+8,50,human,2.79025551083611e-19,human,revised,logistic,Without persona response times,123,100%
+9,53,human,2.73049202627115e-11,human,revised,logistic,Without persona response times,123,100%
+10,58,human,7.27241041081271e-07,human,revised,logistic,Without persona response times,123,100%
+11,59,human,5.00169096337144e-11,human,revised,logistic,Without persona response times,123,100%
+12,65,human,4.79772593648646e-15,human,revised,logistic,Without persona response times,123,100%
+13,66,human,5.06282175033682e-18,human,revised,logistic,Without persona response times,123,100%
+14,82,human,1.73656337528784e-13,human,revised,logistic,Without persona response times,123,100%
+15,84,human,2.52783987199575e-13,human,revised,logistic,Without persona response times,123,100%
+16,85,human,2.61557742015662e-10,human,revised,logistic,Without persona response times,123,100%
+17,96,human,3.09432073782157e-10,human,revised,logistic,Without persona response times,123,100%
+18,97,human,1.29173148623107e-08,human,revised,logistic,Without persona response times,123,100%
+19,106,human,0.000418135680428866,human,revised,logistic,Without persona response times,123,100%
+20,107,human,1.11824304606053e-16,human,revised,logistic,Without persona response times,123,100%
+21,109,human,5.72057664906674e-08,human,revised,logistic,Without persona response times,123,100%
+22,110,human,1.49887684307559e-15,human,revised,logistic,Without persona response times,123,100%
+23,111,human,1.03615555789244e-07,human,revised,logistic,Without persona response times,123,100%
+24,113,human,1.59971433741101e-05,human,revised,logistic,Without persona response times,123,100%
+25,128,human,3.15680247322214e-14,human,revised,logistic,Without persona response times,123,100%
+26,129,human,6.0197162477419e-05,human,revised,logistic,Without persona response times,123,100%
+27,131,human,9.91031537119025e-05,human,revised,logistic,Without persona response times,123,100%
+28,146,human,5.81736850994953e-09,human,revised,logistic,Without persona response times,123,100%
+29,157,human,4.62130763515865e-11,human,revised,logistic,Without persona response times,123,100%
+30,158,human,4.61201498358103e-13,human,revised,logistic,Without persona response times,123,100%
+31,169,human,8.30024994978e-07,human,revised,logistic,Without persona response times,123,100%
+32,171,human,4.45216517478477e-08,human,revised,logistic,Without persona response times,123,100%
+33,186,human,1.43705018103041e-11,human,revised,logistic,Without persona response times,123,100%
+34,197,human,5.53109274610729e-09,human,revised,logistic,Without persona response times,123,100%
+35,212,human,0.00209343842747249,human,revised,logistic,Without persona response times,123,100%
+36,219,human,1.25842314923921e-11,human,revised,logistic,Without persona response times,123,100%
+37,222,human,1.66879534402839e-09,human,revised,logistic,Without persona response times,123,100%
+38,226,human,8.66202788185062e-32,human,revised,logistic,Without persona response times,123,100%
+39,231,human,5.90749885456174e-11,human,revised,logistic,Without persona response times,123,100%
+40,233,human,1.58005045717186e-07,human,revised,logistic,Without persona response times,123,100%
+41,235,human,3.27637102072681e-22,human,revised,logistic,Without persona response times,123,100%
+42,244,human,5.73721726459561e-18,human,revised,logistic,Without persona response times,123,100%
+43,246,human,2.08117326454472e-11,human,revised,logistic,Without persona response times,123,100%
+44,248,human,0.00192733041730264,human,revised,logistic,Without persona response times,123,100%
+45,257,human,3.20552142414961e-05,human,revised,logistic,Without persona response times,123,100%
+46,260,human,2.87106218932499e-11,human,revised,logistic,Without persona response times,123,100%
+47,265,human,3.62861155271746e-13,human,revised,logistic,Without persona response times,123,100%
+48,268,human,2.61556843316492e-11,human,revised,logistic,Without persona response times,123,100%
+49,272,human,9.72250216493846e-09,human,revised,logistic,Without persona response times,123,100%
+50,285,human,2.17504091514326e-08,human,revised,logistic,Without persona response times,123,100%
+51,288,human,0.000665796898416105,human,revised,logistic,Without persona response times,123,100%
+52,293,human,7.39646052514649e-10,human,revised,logistic,Without persona response times,123,100%
+53,298,human,0.000744699187875407,human,revised,logistic,Without persona response times,123,100%
+54,302,human,1.7821600371589e-09,human,revised,logistic,Without persona response times,123,100%
+55,305,human,3.61397186784151e-40,human,revised,logistic,Without persona response times,123,100%
+56,306,human,8.73370801534124e-15,human,revised,logistic,Without persona response times,123,100%
+57,308,human,1.75146564704533e-09,human,revised,logistic,Without persona response times,123,100%
+58,324,human,9.95407097304882e-10,human,revised,logistic,Without persona response times,123,100%
+59,333,human,7.15083500888873e-09,human,revised,logistic,Without persona response times,123,100%
+60,334,human,3.21134423907761e-06,human,revised,logistic,Without persona response times,123,100%
+61,338,human,0.000339185417066724,human,revised,logistic,Without persona response times,123,100%
+62,340,human,5.08692968083379e-09,human,revised,logistic,Without persona response times,123,100%
+63,345,human,4.44896610672088e-08,human,revised,logistic,Without persona response times,123,100%
+64,350,human,1.78154284161625e-11,human,revised,logistic,Without persona response times,123,100%
+65,356,human,2.49508284610153e-10,human,revised,logistic,Without persona response times,123,100%
+66,359,human,1.39830398567182e-16,human,revised,logistic,Without persona response times,123,100%
+67,360,human,3.60507856813302e-07,human,revised,logistic,Without persona response times,123,100%
+68,361,human,4.19018068512739e-10,human,revised,logistic,Without persona response times,123,100%
+69,364,human,1.90137117695169e-14,human,revised,logistic,Without persona response times,123,100%
+70,368,human,2.06399090966106e-05,human,revised,logistic,Without persona response times,123,100%
+71,370,human,2.90756592944492e-12,human,revised,logistic,Without persona response times,123,100%
+72,371,human,2.10457542558668e-07,human,revised,logistic,Without persona response times,123,100%
+73,377,human,5.19298148160757e-09,human,revised,logistic,Without persona response times,123,100%
+74,382,human,0.000157190491186654,human,revised,logistic,Without persona response times,123,100%
+75,388,human,1.12282986851954e-08,human,revised,logistic,Without persona response times,123,100%
+76,391,human,1.99845674960737e-08,human,revised,logistic,Without persona response times,123,100%
+77,404,human,4.38467945206789e-08,human,revised,logistic,Without persona response times,123,100%
+78,410,human,1.41262673059937e-07,human,revised,logistic,Without persona response times,123,100%
+79,414,human,0.00941515483335481,human,revised,logistic,Without persona response times,123,100%
+80,416,human,2.67126272754608e-15,human,revised,logistic,Without persona response times,123,100%
+81,418,human,5.1757979830588e-10,human,revised,logistic,Without persona response times,123,100%
+82,423,human,8.73739377999359e-07,human,revised,logistic,Without persona response times,123,100%
+83,427,human,2.08254292502771e-12,human,revised,logistic,Without persona response times,123,100%
+84,428,human,3.6984211895608e-10,human,revised,logistic,Without persona response times,123,100%
+85,429,human,2.68791335119592e-07,human,revised,logistic,Without persona response times,123,100%
+86,437,human,7.87757591039343e-07,human,revised,logistic,Without persona response times,123,100%
+87,438,human,4.34569755775835e-10,human,revised,logistic,Without persona response times,123,100%
+88,442,human,1.83289895632221e-06,human,revised,logistic,Without persona response times,123,100%
+89,451,human,1.30667694406859e-15,human,revised,logistic,Without persona response times,123,100%
+90,453,human,2.19341347988442e-07,human,revised,logistic,Without persona response times,123,100%
+91,454,human,8.02344495636264e-12,human,revised,logistic,Without persona response times,123,100%
+92,476,human,7.22974672243691e-13,human,revised,logistic,Without persona response times,123,100%
+93,478,human,0.0139816170258027,human,revised,logistic,Without persona response times,123,100%
+94,483,human,0.000332015759695432,human,revised,logistic,Without persona response times,123,100%
+95,485,human,1.37879527968063e-08,human,revised,logistic,Without persona response times,123,100%
+96,486,human,4.87763446305196e-58,human,revised,logistic,Without persona response times,123,100%
+97,490,human,5.10244412018965e-05,human,revised,logistic,Without persona response times,123,100%
+98,496,human,9.82357314274912e-10,human,revised,logistic,Without persona response times,123,100%
+99,500,human,2.85655617211502e-09,human,revised,logistic,Without persona response times,123,100%
+100,501,human,1.2183076139787e-12,human,revised,logistic,Without persona response times,123,100%
+101,508,human,1.82107277824782e-13,human,revised,logistic,Without persona response times,123,100%
+102,509,human,1.44606481695057e-06,human,revised,logistic,Without persona response times,123,100%
+103,511,human,2.92419869762254e-08,human,revised,logistic,Without persona response times,123,100%
+104,513,human,3.7154879682431e-13,human,revised,logistic,Without persona response times,123,100%
+105,514,human,5.65195926313211e-11,human,revised,logistic,Without persona response times,123,100%
+106,518,human,1.2755721454962e-13,human,revised,logistic,Without persona response times,123,100%
+107,519,human,5.02901847477756e-05,human,revised,logistic,Without persona response times,123,100%
+108,520,human,5.22839148121915e-09,human,revised,logistic,Without persona response times,123,100%
+109,521,human,0.000246774589837242,human,revised,logistic,Without persona response times,123,100%
+110,534,human,7.53754153842172e-10,human,revised,logistic,Without persona response times,123,100%
+111,540,human,1.03073326055329e-11,human,revised,logistic,Without persona response times,123,100%
+112,541,human,1.90038760147092e-19,human,revised,logistic,Without persona response times,123,100%
+113,546,human,0.0291072802574714,human,revised,logistic,Without persona response times,123,100%
+114,569,human,1.08554519785185e-05,human,revised,logistic,Without persona response times,123,100%
+115,570,human,5.61938341281199e-05,human,revised,logistic,Without persona response times,123,100%
+116,574,human,2.62816046365814e-06,human,revised,logistic,Without persona response times,123,100%
+117,585,human,1.02951180930311e-05,human,revised,logistic,Without persona response times,123,100%
+118,590,human,9.49320713902805e-10,human,revised,logistic,Without persona response times,123,100%
+119,596,human,7.40622936233329e-14,human,revised,logistic,Without persona response times,123,100%
+120,603,human,3.31606490160927e-15,human,revised,logistic,Without persona response times,123,100%
+121,604,human,8.37244173356206e-09,human,revised,logistic,Without persona response times,123,100%
+122,609,human,5.03691228449273e-12,human,revised,logistic,Without persona response times,123,100%
+123,622,human,3.14930599972071e-18,human,revised,logistic,Without persona response times,123,100%
+124,624,human,1.17988808945354e-94,human,revised,logistic,Without persona response times,123,100%
+125,630,human,2.71403288353771e-07,human,revised,logistic,Without persona response times,123,100%
+126,632,human,1.4788155194527e-12,human,revised,logistic,Without persona response times,123,100%
+127,637,human,1.06062547705062e-11,human,revised,logistic,Without persona response times,123,100%
+128,644,human,0.00106197693851666,human,revised,logistic,Without persona response times,123,100%
+129,652,human,8.12735412805001e-14,human,revised,logistic,Without persona response times,123,100%
+130,655,human,5.91255120643389e-09,human,revised,logistic,Without persona response times,123,100%
+131,661,human,1.21938682244765e-12,human,revised,logistic,Without persona response times,123,100%
+132,664,human,0.000112100438736203,human,revised,logistic,Without persona response times,123,100%
+133,666,human,0.43819802656708,human,revised,logistic,Without persona response times,123,100%
+134,679,human,0.0136269106409911,human,revised,logistic,Without persona response times,123,100%
+135,687,human,4.94356816000294e-09,human,revised,logistic,Without persona response times,123,100%
+136,689,human,4.75032547926592e-14,human,revised,logistic,Without persona response times,123,100%
+137,691,human,2.63505402862408e-11,human,revised,logistic,Without persona response times,123,100%
+138,694,human,1.93947070226443e-14,human,revised,logistic,Without persona response times,123,100%
+139,715,human,9.08939346436818e-11,human,revised,logistic,Without persona response times,123,100%
+140,724,human,9.46886147452673e-10,human,revised,logistic,Without persona response times,123,100%
+141,726,human,2.29762149650772e-06,human,revised,logistic,Without persona response times,123,100%
+142,734,human,4.69870878086791e-14,human,revised,logistic,Without persona response times,123,100%
+143,735,human,2.18753878103032e-12,human,revised,logistic,Without persona response times,123,100%
+144,739,human,8.41722388052891e-15,human,revised,logistic,Without persona response times,123,100%
+145,748,human,5.63372192068604e-18,human,revised,logistic,Without persona response times,123,100%
+146,749,human,9.67839594499047e-10,human,revised,logistic,Without persona response times,123,100%
+147,759,human,5.12645278881407e-07,human,revised,logistic,Without persona response times,123,100%
+148,760,human,1.03362641012946e-12,human,revised,logistic,Without persona response times,123,100%
+149,762,human,9.11241133320806e-13,human,revised,logistic,Without persona response times,123,100%
+150,763,human,2.00661676438186e-06,human,revised,logistic,Without persona response times,123,100%
+151,769,human,8.47147555877931e-11,human,revised,logistic,Without persona response times,123,100%
+152,771,human,3.10805865722815e-13,human,revised,logistic,Without persona response times,123,100%
+153,774,human,4.08645567613904e-13,human,revised,logistic,Without persona response times,123,100%
+154,777,human,3.67612930645054e-12,human,revised,logistic,Without persona response times,123,100%
+155,784,human,0.00298041684712785,human,revised,logistic,Without persona response times,123,100%
+156,787,human,1.3885805591109e-13,human,revised,logistic,Without persona response times,123,100%
+157,795,human,1.87258961144708e-13,human,revised,logistic,Without persona response times,123,100%
+158,800,human,5.59546448486722e-09,human,revised,logistic,Without persona response times,123,100%
+159,801,human,1.14388117772214e-08,human,revised,logistic,Without persona response times,123,100%
+160,811,human,1.06781360791052e-12,human,revised,logistic,Without persona response times,123,100%
+161,813,human,2.96846829054642e-09,human,revised,logistic,Without persona response times,123,100%
+162,815,human,9.4352034775027e-07,human,revised,logistic,Without persona response times,123,100%
+163,821,human,4.71464308867471e-11,human,revised,logistic,Without persona response times,123,100%
+164,824,human,1.67571196945716e-08,human,revised,logistic,Without persona response times,123,100%
+165,841,human,5.02451390744795e-08,human,revised,logistic,Without persona response times,123,100%
+166,844,human,1.13686470152944e-08,human,revised,logistic,Without persona response times,123,100%
+167,849,human,2.58532533986792e-08,human,revised,logistic,Without persona response times,123,100%
+168,853,human,2.83671505627911e-13,human,revised,logistic,Without persona response times,123,100%
+169,861,human,2.77558259992628e-15,human,revised,logistic,Without persona response times,123,100%
+170,863,human,1.35917813027818e-13,human,revised,logistic,Without persona response times,123,100%
+171,864,human,3.6063724547444e-19,human,revised,logistic,Without persona response times,123,100%
+172,870,human,2.85265376824427e-12,human,revised,logistic,Without persona response times,123,100%
+173,874,human,1.17839011631886e-13,human,revised,logistic,Without persona response times,123,100%
+174,881,human,8.10765076822511e-12,human,revised,logistic,Without persona response times,123,100%
+175,882,human,1.79335302215638e-06,human,revised,logistic,Without persona response times,123,100%
+176,883,human,0.00115390741848134,human,revised,logistic,Without persona response times,123,100%
+177,885,human,3.76099658370269e-08,human,revised,logistic,Without persona response times,123,100%
+178,890,human,9.83772729835596e-11,human,revised,logistic,Without persona response times,123,100%
+179,895,human,3.63315131556077e-06,human,revised,logistic,Without persona response times,123,100%
+180,900,human,2.18914134233751e-08,human,revised,logistic,Without persona response times,123,100%
+181,906,human,9.21058009615106e-07,human,revised,logistic,Without persona response times,123,100%
+182,920,human,3.09628976923339e-12,human,revised,logistic,Without persona response times,123,100%
+183,921,human,1.62810840367916e-24,human,revised,logistic,Without persona response times,123,100%
+184,923,human,3.09128809859445e-07,human,revised,logistic,Without persona response times,123,100%
+185,934,human,5.96045797130792e-153,human,revised,logistic,Without persona response times,123,100%
+186,940,human,0.000540494128063088,human,revised,logistic,Without persona response times,123,100%
+187,942,human,1.30369360957224e-11,human,revised,logistic,Without persona response times,123,100%
+188,944,human,1.9576171684401e-11,human,revised,logistic,Without persona response times,123,100%
+189,949,human,3.74102591874989e-14,human,revised,logistic,Without persona response times,123,100%
+190,951,human,2.71752540542991e-15,human,revised,logistic,Without persona response times,123,100%
+191,952,human,1.95555572888554e-05,human,revised,logistic,Without persona response times,123,100%
+192,954,human,4.7377170306132e-13,human,revised,logistic,Without persona response times,123,100%
+193,955,human,2.84708096035925e-14,human,revised,logistic,Without persona response times,123,100%
+194,962,human,7.94757969209565e-12,human,revised,logistic,Without persona response times,123,100%
+195,966,human,4.95893000108413e-08,human,revised,logistic,Without persona response times,123,100%
+196,968,human,1.13062636897732e-09,human,revised,logistic,Without persona response times,123,100%
+197,972,human,0.000117253560910694,human,revised,logistic,Without persona response times,123,100%
+198,976,human,2.66549121679131e-08,human,revised,logistic,Without persona response times,123,100%
+199,977,human,0.000914831929211703,human,revised,logistic,Without persona response times,123,100%
+200,984,human,1.16942939473827e-09,human,revised,logistic,Without persona response times,123,100%
+201,991,human,3.95551760206598e-09,human,revised,logistic,Without persona response times,123,100%
+202,1008,human,1.00650975127959e-14,human,revised,logistic,Without persona response times,123,100%
+203,1009,human,6.74580902807826e-07,human,revised,logistic,Without persona response times,123,100%
+204,1010,human,1.82146492916568e-07,human,revised,logistic,Without persona response times,123,100%
+205,1014,human,1.22244140338929e-07,human,revised,logistic,Without persona response times,123,100%
+206,1018,human,9.1019871227935e-11,human,revised,logistic,Without persona response times,123,100%
+207,1027,human,5.95502103546742e-06,human,revised,logistic,Without persona response times,123,100%
+208,1031,human,1.62528234554844e-16,human,revised,logistic,Without persona response times,123,100%
+209,1040,human,2.42927395652518e-14,human,revised,logistic,Without persona response times,123,100%
+210,1045,human,6.09127010090764e-11,human,revised,logistic,Without persona response times,123,100%
+211,1050,human,6.40586856408735e-14,human,revised,logistic,Without persona response times,123,100%
+212,1055,human,1.96750293173141e-18,human,revised,logistic,Without persona response times,123,100%
+213,1062,human,1,bot,revised,logistic,Without persona response times,123,100%
+214,1067,human,5.0704366494025e-08,human,revised,logistic,Without persona response times,123,100%
+215,1071,human,1.58242214286698e-13,human,revised,logistic,Without persona response times,123,100%
+216,1072,human,1.92005708079613e-09,human,revised,logistic,Without persona response times,123,100%
+217,1074,human,7.3656925060716e-09,human,revised,logistic,Without persona response times,123,100%
+218,1091,human,5.22310771213466e-11,human,revised,logistic,Without persona response times,123,100%
+219,1094,human,5.73576552490878e-12,human,revised,logistic,Without persona response times,123,100%
+220,1103,human,4.60987393803582e-05,human,revised,logistic,Without persona response times,123,100%
+221,1105,human,2.6335445545228e-11,human,revised,logistic,Without persona response times,123,100%
+222,1106,human,2.38117586968232e-07,human,revised,logistic,Without persona response times,123,100%
+223,1111,human,0.0086588040954431,human,revised,logistic,Without persona response times,123,100%
+224,1114,human,1.67032846317316e-19,human,revised,logistic,Without persona response times,123,100%
+225,1121,human,1.54119150653427e-08,human,revised,logistic,Without persona response times,123,100%
+226,1126,human,3.10592070229827e-09,human,revised,logistic,Without persona response times,123,100%
+227,1133,human,1.16266443968333e-08,human,revised,logistic,Without persona response times,123,100%
+228,1137,human,0.00071227094982886,human,revised,logistic,Without persona response times,123,100%
+229,1138,human,4.78126059483285e-18,human,revised,logistic,Without persona response times,123,100%
+230,1140,human,9.88793596444939e-12,human,revised,logistic,Without persona response times,123,100%
+231,1145,human,7.97913088442831e-13,human,revised,logistic,Without persona response times,123,100%
+232,1148,human,7.68705108213162e-08,human,revised,logistic,Without persona response times,123,100%
+233,1151,human,1.60155888152595e-13,human,revised,logistic,Without persona response times,123,100%
+234,1156,human,4.72211836596683e-12,human,revised,logistic,Without persona response times,123,100%
+235,1159,human,1.6092267225071e-09,human,revised,logistic,Without persona response times,123,100%
+236,1168,human,6.50013801379941e-07,human,revised,logistic,Without persona response times,123,100%
+237,1171,human,2.20820360445583e-10,human,revised,logistic,Without persona response times,123,100%
+238,1173,human,1.54245861926745e-24,human,revised,logistic,Without persona response times,123,100%
+239,1186,human,2.3134567797997e-07,human,revised,logistic,Without persona response times,123,100%
+240,1192,human,4.65952754826287e-18,human,revised,logistic,Without persona response times,123,100%
+241,1194,human,3.74430820683777e-17,human,revised,logistic,Without persona response times,123,100%
+242,1197,human,4.10125992058652e-11,human,revised,logistic,Without persona response times,123,100%
+243,1201,human,5.91990481813945e-10,human,revised,logistic,Without persona response times,123,100%
+244,1202,human,1.04494226244164e-11,human,revised,logistic,Without persona response times,123,100%
+245,1206,human,1.90330139860722e-15,human,revised,logistic,Without persona response times,123,100%
+246,1214,human,2.37850814349871e-06,human,revised,logistic,Without persona response times,123,100%
+247,1220,human,1.2255605488116e-09,human,revised,logistic,Without persona response times,123,100%
+248,1222,human,1.70158208327957e-09,human,revised,logistic,Without persona response times,123,100%
+249,1224,human,7.57000955737952e-11,human,revised,logistic,Without persona response times,123,100%
+250,1226,human,2.74012279354716e-63,human,revised,logistic,Without persona response times,123,100%
+251,1228,human,2.08324892075692e-09,human,revised,logistic,Without persona response times,123,100%
+252,1236,human,1.0809061981616e-07,human,revised,logistic,Without persona response times,123,100%
+253,1240,human,9.27349851561629e-16,human,revised,logistic,Without persona response times,123,100%
+254,1245,human,1.3895280647252e-15,human,revised,logistic,Without persona response times,123,100%
+255,1252,human,7.03836823947783e-17,human,revised,logistic,Without persona response times,123,100%
+256,1267,human,1.14414826033183e-14,human,revised,logistic,Without persona response times,123,100%
+257,1280,human,3.73588801920402e-10,human,revised,logistic,Without persona response times,123,100%
+258,1281,human,7.77078549602592e-08,human,revised,logistic,Without persona response times,123,100%
+259,1283,human,2.09587512070859e-08,human,revised,logistic,Without persona response times,123,100%
+260,1284,human,9.40728167764783e-09,human,revised,logistic,Without persona response times,123,100%
+261,1291,human,1.16127944197483e-13,human,revised,logistic,Without persona response times,123,100%
+262,1292,human,2.25504090781729e-13,human,revised,logistic,Without persona response times,123,100%
+263,1294,human,2.57931191152098e-08,human,revised,logistic,Without persona response times,123,100%
+264,1310,human,3.05592939812165e-10,human,revised,logistic,Without persona response times,123,100%
+265,1318,human,2.1222520213722e-09,human,revised,logistic,Without persona response times,123,100%
+266,1321,human,8.31973937714482e-11,human,revised,logistic,Without persona response times,123,100%
+267,1331,human,6.97979877329348e-19,human,revised,logistic,Without persona response times,123,100%
+268,1338,human,1.29123917873122e-14,human,revised,logistic,Without persona response times,123,100%
+269,1342,human,9.39542508366508e-11,human,revised,logistic,Without persona response times,123,100%
+270,1343,human,4.5626655924034e-16,human,revised,logistic,Without persona response times,123,100%
+271,1349,human,5.90478131501692e-31,human,revised,logistic,Without persona response times,123,100%
+272,1361,human,1.09643861584552e-07,human,revised,logistic,Without persona response times,123,100%
+273,1369,human,7.71431273276192e-18,human,revised,logistic,Without persona response times,123,100%
+274,1377,human,4.42882432500152e-08,human,revised,logistic,Without persona response times,123,100%
+275,1380,human,5.23654152132446e-11,human,revised,logistic,Without persona response times,123,100%
+276,1383,human,1.42410552043753e-07,human,revised,logistic,Without persona response times,123,100%
+277,1391,human,2.12299775845308e-11,human,revised,logistic,Without persona response times,123,100%
+278,1398,human,9.21167892429676e-14,human,revised,logistic,Without persona response times,123,100%
+279,1399,human,1.78523701367954e-07,human,revised,logistic,Without persona response times,123,100%
+280,1402,human,0.999996793868384,bot,revised,logistic,Without persona response times,123,100%
+281,1411,human,4.61822829263361e-15,human,revised,logistic,Without persona response times,123,100%
+282,1418,human,1.31025226366186e-08,human,revised,logistic,Without persona response times,123,100%
+283,1421,human,8.27364221613225e-05,human,revised,logistic,Without persona response times,123,100%
+284,1422,human,1.37155271243928e-10,human,revised,logistic,Without persona response times,123,100%
+285,1423,human,8.72929517576934e-12,human,revised,logistic,Without persona response times,123,100%
+286,1428,human,8.87127727716432e-15,human,revised,logistic,Without persona response times,123,100%
+287,1429,human,7.25506736841284e-06,human,revised,logistic,Without persona response times,123,100%
+288,1433,human,1.01345317022673e-08,human,revised,logistic,Without persona response times,123,100%
+289,1434,human,3.37691752554841e-62,human,revised,logistic,Without persona response times,123,100%
+290,1438,human,3.98356881608408e-08,human,revised,logistic,Without persona response times,123,100%
+291,1441,human,1.1217896709436e-59,human,revised,logistic,Without persona response times,123,100%
+292,1447,human,8.2546080594915e-11,human,revised,logistic,Without persona response times,123,100%
+293,1462,human,2.82670679124196e-17,human,revised,logistic,Without persona response times,123,100%
+294,1473,human,1.41298442241073e-10,human,revised,logistic,Without persona response times,123,100%
+295,1479,human,9.88135819644876e-12,human,revised,logistic,Without persona response times,123,100%
+296,1484,human,1.96517458112852e-09,human,revised,logistic,Without persona response times,123,100%
+297,1486,human,2.71806865510454e-13,human,revised,logistic,Without persona response times,123,100%
+298,1491,human,5.29927687123442e-09,human,revised,logistic,Without persona response times,123,100%
+299,1494,human,1.2788022680508e-11,human,revised,logistic,Without persona response times,123,100%
+300,1504,human,1.404998283601e-10,human,revised,logistic,Without persona response times,123,100%
+301,1518,human,0.981024431835537,bot,revised,logistic,Without persona response times,123,100%
+302,1521,human,1.37827144773962e-109,human,revised,logistic,Without persona response times,123,100%
+303,1530,human,7.68156253982148e-12,human,revised,logistic,Without persona response times,123,100%
+304,1532,human,9.14665312965118e-11,human,revised,logistic,Without persona response times,123,100%
+305,1533,human,1.84216052487232e-11,human,revised,logistic,Without persona response times,123,100%
+306,1543,human,8.50867190376779e-06,human,revised,logistic,Without persona response times,123,100%
+307,1544,human,2.60392199416355e-09,human,revised,logistic,Without persona response times,123,100%
+308,1545,human,2.6907156416814e-09,human,revised,logistic,Without persona response times,123,100%
+309,1550,human,9.6056091003641e-11,human,revised,logistic,Without persona response times,123,100%
+310,1556,human,2.62493531225843e-13,human,revised,logistic,Without persona response times,123,100%
+311,1558,human,5.11197972776961e-12,human,revised,logistic,Without persona response times,123,100%
+312,1563,human,0.0314875573838335,human,revised,logistic,Without persona response times,123,100%
+313,1566,human,1.68051526120471e-13,human,revised,logistic,Without persona response times,123,100%
+314,1567,human,9.4920922953731e-11,human,revised,logistic,Without persona response times,123,100%
+315,1570,human,7.35088468208482e-10,human,revised,logistic,Without persona response times,123,100%
+316,1571,human,3.54742504638165e-10,human,revised,logistic,Without persona response times,123,100%
+317,1580,human,1.10700553662982e-16,human,revised,logistic,Without persona response times,123,100%
+318,1583,human,4.79855400081931e-10,human,revised,logistic,Without persona response times,123,100%
+319,1587,human,1.83534383545912e-13,human,revised,logistic,Without persona response times,123,100%
+320,1598,human,4.55532638737496e-07,human,revised,logistic,Without persona response times,123,100%
+321,1601,human,7.65453907234282e-11,human,revised,logistic,Without persona response times,123,100%
+322,1606,human,5.86266948998877e-10,human,revised,logistic,Without persona response times,123,100%
+323,1610,human,7.206340826402e-14,human,revised,logistic,Without persona response times,123,100%
+324,1619,human,3.42189318438623e-14,human,revised,logistic,Without persona response times,123,100%
+325,1625,human,2.43787854130474e-12,human,revised,logistic,Without persona response times,123,100%
+326,1629,human,8.31687818595445e-08,human,revised,logistic,Without persona response times,123,100%
+327,1632,human,0.000285129246624962,human,revised,logistic,Without persona response times,123,100%
+328,1633,human,9.85561210651871e-09,human,revised,logistic,Without persona response times,123,100%
+329,1635,human,0.044819816009182,human,revised,logistic,Without persona response times,123,100%
+330,1637,human,2.80946202272366e-10,human,revised,logistic,Without persona response times,123,100%
+331,1643,human,2.75179777629734e-13,human,revised,logistic,Without persona response times,123,100%
+332,1653,human,3.85028871171455e-12,human,revised,logistic,Without persona response times,123,100%
+333,1655,human,1.97257887158694e-09,human,revised,logistic,Without persona response times,123,100%
+334,1660,human,9.31939550335345e-16,human,revised,logistic,Without persona response times,123,100%
+335,1665,human,1.79941530377909e-11,human,revised,logistic,Without persona response times,123,100%
+336,1669,human,2.97050416429627e-11,human,revised,logistic,Without persona response times,123,100%
+337,1676,human,1.60679758377319e-12,human,revised,logistic,Without persona response times,123,100%
+338,1678,human,5.13229380736458e-09,human,revised,logistic,Without persona response times,123,100%
+339,1679,human,1.21951087584867e-10,human,revised,logistic,Without persona response times,123,100%
+340,1686,human,4.66546114460671e-15,human,revised,logistic,Without persona response times,123,100%
+341,1687,human,1.72598804694939e-28,human,revised,logistic,Without persona response times,123,100%
+342,1688,human,6.48930225274997e-11,human,revised,logistic,Without persona response times,123,100%
+343,1689,human,1.2191600062111e-14,human,revised,logistic,Without persona response times,123,100%
+344,1693,human,1.10490166813266e-29,human,revised,logistic,Without persona response times,123,100%
+345,1694,human,6.81215298908965e-15,human,revised,logistic,Without persona response times,123,100%
+346,1696,human,1.87838747308658e-09,human,revised,logistic,Without persona response times,123,100%
+347,1700,human,1.19227492380775e-10,human,revised,logistic,Without persona response times,123,100%
+348,1705,human,1.88020208837168e-32,human,revised,logistic,Without persona response times,123,100%
+349,1707,human,1.54831811088682e-15,human,revised,logistic,Without persona response times,123,100%
+350,1710,human,1.36042835869057e-12,human,revised,logistic,Without persona response times,123,100%
+351,1718,human,1.32409831659995e-09,human,revised,logistic,Without persona response times,123,100%
+352,1726,human,2.11263152326277e-14,human,revised,logistic,Without persona response times,123,100%
+353,1730,human,1.66004400923382e-06,human,revised,logistic,Without persona response times,123,100%
+354,1734,human,9.0636192947867e-15,human,revised,logistic,Without persona response times,123,100%
+355,1741,human,2.09499014285848e-12,human,revised,logistic,Without persona response times,123,100%
+356,1744,human,5.62226486793432e-14,human,revised,logistic,Without persona response times,123,100%
+357,1748,human,3.32663137931097e-15,human,revised,logistic,Without persona response times,123,100%
+358,1759,human,0.0107184734024367,human,revised,logistic,Without persona response times,123,100%
+359,1761,human,3.65093182527461e-09,human,revised,logistic,Without persona response times,123,100%
+360,1769,human,5.319225822058e-15,human,revised,logistic,Without persona response times,123,100%
+361,1776,human,1.55473477616618e-12,human,revised,logistic,Without persona response times,123,100%
+362,1780,human,2.49299406099767e-11,human,revised,logistic,Without persona response times,123,100%
+363,1785,human,2.87070943393469e-07,human,revised,logistic,Without persona response times,123,100%
+364,1797,human,3.87903409641436e-11,human,revised,logistic,Without persona response times,123,100%
+365,1798,human,1.08696490343652e-18,human,revised,logistic,Without persona response times,123,100%
+366,1803,human,7.16144901052266e-12,human,revised,logistic,Without persona response times,123,100%
+367,1807,human,9.05031180008426e-11,human,revised,logistic,Without persona response times,123,100%
+368,1810,human,9.42543413988611e-15,human,revised,logistic,Without persona response times,123,100%
+369,1816,human,0.0951516608800592,human,revised,logistic,Without persona response times,123,100%
+370,1818,human,1.38899132027808e-12,human,revised,logistic,Without persona response times,123,100%
+371,1822,human,3.27782378766956e-10,human,revised,logistic,Without persona response times,123,100%
+372,1826,human,1.22110108152989e-06,human,revised,logistic,Without persona response times,123,100%
+373,1830,human,5.50951149649532e-16,human,revised,logistic,Without persona response times,123,100%
+374,1832,human,3.638583660312e-15,human,revised,logistic,Without persona response times,123,100%
+375,1834,human,1.98799248760062e-10,human,revised,logistic,Without persona response times,123,100%
+376,1843,human,4.07387095566875e-11,human,revised,logistic,Without persona response times,123,100%
+377,1846,human,7.14632551772832e-21,human,revised,logistic,Without persona response times,123,100%
+378,1850,human,1.82589229108796e-11,human,revised,logistic,Without persona response times,123,100%
+379,1854,human,5.55134937600932e-11,human,revised,logistic,Without persona response times,123,100%
+380,1856,human,2.33065037882228e-19,human,revised,logistic,Without persona response times,123,100%
+381,1860,human,1.59507542310309e-45,human,revised,logistic,Without persona response times,123,100%
+382,1869,human,4.82838897124578e-09,human,revised,logistic,Without persona response times,123,100%
+383,1878,human,4.0931081738364e-06,human,revised,logistic,Without persona response times,123,100%
+384,1880,human,3.60352899987038e-06,human,revised,logistic,Without persona response times,123,100%
+385,1883,human,1.58133672768287e-70,human,revised,logistic,Without persona response times,123,100%
+386,1890,human,8.14377146863481e-06,human,revised,logistic,Without persona response times,123,100%
+387,1892,human,5.15770431310116e-09,human,revised,logistic,Without persona response times,123,100%
+388,1894,human,1.15501365544839e-12,human,revised,logistic,Without persona response times,123,100%
+389,1908,human,4.7421285281051e-07,human,revised,logistic,Without persona response times,123,100%
+390,1909,human,5.12003662433143e-14,human,revised,logistic,Without persona response times,123,100%
+391,1918,human,0.000298980790961312,human,revised,logistic,Without persona response times,123,100%
+392,1924,human,3.68609145413046e-11,human,revised,logistic,Without persona response times,123,100%
+393,1925,human,4.56665161342677e-08,human,revised,logistic,Without persona response times,123,100%
+394,1938,human,1.05818557057859e-12,human,revised,logistic,Without persona response times,123,100%
+395,1939,human,2.75156824232896e-08,human,revised,logistic,Without persona response times,123,100%
+396,1940,human,2.01389633411935e-11,human,revised,logistic,Without persona response times,123,100%
+397,1942,human,5.93629855481091e-11,human,revised,logistic,Without persona response times,123,100%
+398,1945,human,4.24433287184917e-11,human,revised,logistic,Without persona response times,123,100%
+399,1946,human,1.56988481383776e-13,human,revised,logistic,Without persona response times,123,100%
+400,1947,human,7.74805998423219e-06,human,revised,logistic,Without persona response times,123,100%
+401,1962,human,7.49545803028689e-14,human,revised,logistic,Without persona response times,123,100%
+402,1963,human,2.58557695682654e-12,human,revised,logistic,Without persona response times,123,100%
+403,1979,human,1.78703744983783e-12,human,revised,logistic,Without persona response times,123,100%
+404,1983,human,8.40277032469025e-12,human,revised,logistic,Without persona response times,123,100%
+405,1985,human,2.81195338856884e-09,human,revised,logistic,Without persona response times,123,100%
+406,1986,human,2.92720574929215e-11,human,revised,logistic,Without persona response times,123,100%
+407,1996,human,6.51777215413453e-20,human,revised,logistic,Without persona response times,123,100%
+408,1998,human,9.97175529666731e-07,human,revised,logistic,Without persona response times,123,100%
+409,2008,human,1.17146291475844e-96,human,revised,logistic,Without persona response times,123,100%
+410,2021,human,8.3268903804627e-14,human,revised,logistic,Without persona response times,123,100%
+411,2022,human,1.00930240277762e-11,human,revised,logistic,Without persona response times,123,100%
+412,2023,human,1.87473635971823e-07,human,revised,logistic,Without persona response times,123,100%
+413,2024,human,5.79782431638237e-08,human,revised,logistic,Without persona response times,123,100%
+414,2028,human,4.09215621932254e-13,human,revised,logistic,Without persona response times,123,100%
+415,2031,human,3.37626873206583e-13,human,revised,logistic,Without persona response times,123,100%
+416,2036,human,1.20474539041326e-18,human,revised,logistic,Without persona response times,123,100%
+417,2040,human,3.7402271912019e-15,human,revised,logistic,Without persona response times,123,100%
+418,2042,human,7.91937900541184e-17,human,revised,logistic,Without persona response times,123,100%
+419,2045,human,8.03183319126602e-08,human,revised,logistic,Without persona response times,123,100%
+420,2047,human,2.28373114591007e-08,human,revised,logistic,Without persona response times,123,100%
+421,2050,human,2.77645046516245e-12,human,revised,logistic,Without persona response times,123,100%
+422,2055,human,1.89518825546641e-06,human,revised,logistic,Without persona response times,123,100%
+423,2056,human,5.97723925649861e-13,human,revised,logistic,Without persona response times,123,100%
+424,2062,human,0.000216999852825075,human,revised,logistic,Without persona response times,123,100%
+425,2066,human,1.49394934951452e-09,human,revised,logistic,Without persona response times,123,100%
+426,2068,human,2.68565221820115e-15,human,revised,logistic,Without persona response times,123,100%
+427,2071,human,9.51547332111127e-10,human,revised,logistic,Without persona response times,123,100%
+428,2075,human,0.00337755426282839,human,revised,logistic,Without persona response times,123,100%
+429,2095,human,2.43822248641807e-16,human,revised,logistic,Without persona response times,123,100%
+430,2106,human,2.50231381566236e-06,human,revised,logistic,Without persona response times,123,100%
+431,2107,human,5.58895049151075e-10,human,revised,logistic,Without persona response times,123,100%
+432,2111,human,6.53934257913632e-19,human,revised,logistic,Without persona response times,123,100%
+433,2118,human,4.81105575813128e-16,human,revised,logistic,Without persona response times,123,100%
+434,2121,human,3.20067939390995e-14,human,revised,logistic,Without persona response times,123,100%
+435,2136,human,3.32043638817119e-08,human,revised,logistic,Without persona response times,123,100%
+436,2140,human,1.55744183025026e-06,human,revised,logistic,Without persona response times,123,100%
+437,2146,human,1.57638335223951e-09,human,revised,logistic,Without persona response times,123,100%
+438,2149,human,1.47968868670356e-05,human,revised,logistic,Without persona response times,123,100%
+439,2158,human,1.00513964296389e-10,human,revised,logistic,Without persona response times,123,100%
+440,2163,human,3.31429004307445e-08,human,revised,logistic,Without persona response times,123,100%
+441,2174,human,7.06587213965659e-11,human,revised,logistic,Without persona response times,123,100%
+442,2179,human,5.23639134628228e-08,human,revised,logistic,Without persona response times,123,100%
+443,2182,human,1.4925935270981e-15,human,revised,logistic,Without persona response times,123,100%
+444,2189,human,3.57630740651882e-08,human,revised,logistic,Without persona response times,123,100%
+445,2190,human,4.74216297832287e-09,human,revised,logistic,Without persona response times,123,100%
+446,2192,human,3.6959611843096e-11,human,revised,logistic,Without persona response times,123,100%
+447,2193,human,0.000246189211416019,human,revised,logistic,Without persona response times,123,100%
+448,2197,human,1.28512650363079e-16,human,revised,logistic,Without persona response times,123,100%
+449,2198,human,2.46610616999532e-10,human,revised,logistic,Without persona response times,123,100%
+450,2202,human,0.156455937179808,human,revised,logistic,Without persona response times,123,100%
+451,2209,human,5.84498738341369e-10,human,revised,logistic,Without persona response times,123,100%
+452,2212,human,5.57883829653343e-08,human,revised,logistic,Without persona response times,123,100%
+453,2224,human,5.34191977145405e-10,human,revised,logistic,Without persona response times,123,100%
+454,2234,human,1.71668191110297e-12,human,revised,logistic,Without persona response times,123,100%
+455,2253,human,3.72182772420921e-11,human,revised,logistic,Without persona response times,123,100%
+456,2257,human,4.81535684422763e-12,human,revised,logistic,Without persona response times,123,100%
+457,2266,human,1.53814348678441e-10,human,revised,logistic,Without persona response times,123,100%
+458,2277,human,1.05243773442057e-05,human,revised,logistic,Without persona response times,123,100%
+459,2286,human,3.75654789756324e-11,human,revised,logistic,Without persona response times,123,100%
+460,2288,human,3.93119401240814e-09,human,revised,logistic,Without persona response times,123,100%
+461,2289,human,1.2041574727482e-12,human,revised,logistic,Without persona response times,123,100%
+462,2306,human,2.34361807106282e-10,human,revised,logistic,Without persona response times,123,100%
+463,2310,human,2.03821499732949e-14,human,revised,logistic,Without persona response times,123,100%
+464,2314,human,3.79691535895624e-09,human,revised,logistic,Without persona response times,123,100%
+465,2315,human,8.76669032534633e-09,human,revised,logistic,Without persona response times,123,100%
+466,2316,human,7.76411039756442e-18,human,revised,logistic,Without persona response times,123,100%
+467,2319,human,1.1112370513831e-49,human,revised,logistic,Without persona response times,123,100%
+468,2320,human,2.65334904767026e-11,human,revised,logistic,Without persona response times,123,100%
+469,2323,human,1.9699796780681e-08,human,revised,logistic,Without persona response times,123,100%
+470,2330,human,0.344462322131626,human,revised,logistic,Without persona response times,123,100%
+471,2352,human,1.00758288295914e-08,human,revised,logistic,Without persona response times,123,100%
+472,2353,human,0.000130732763042251,human,revised,logistic,Without persona response times,123,100%
+473,2362,human,1.45908324999928e-08,human,revised,logistic,Without persona response times,123,100%
+474,2366,bot,0.999600027018589,bot,revised,logistic,Without persona response times,123,100%
+475,2367,bot,0.999751939092845,bot,revised,logistic,Without persona response times,123,100%
+476,2379,bot,0.999999997380415,bot,revised,logistic,Without persona response times,123,100%
+477,2387,bot,0.999999927863295,bot,revised,logistic,Without persona response times,123,100%
+478,2389,bot,0.99775029197546,bot,revised,logistic,Without persona response times,123,100%
+479,2390,bot,0.999999902845876,bot,revised,logistic,Without persona response times,123,100%
+480,2392,bot,0.999999888542195,bot,revised,logistic,Without persona response times,123,100%
+481,2403,bot,0.999998795770005,bot,revised,logistic,Without persona response times,123,100%
+482,2407,bot,0.999888472829052,bot,revised,logistic,Without persona response times,123,100%
+483,2412,bot,0.999898961837526,bot,revised,logistic,Without persona response times,123,100%
+484,2417,bot,0.999997926820684,bot,revised,logistic,Without persona response times,123,100%
+485,2433,bot,0.999849714642956,bot,revised,logistic,Without persona response times,123,100%
+486,2435,bot,0.999999667903542,bot,revised,logistic,Without persona response times,123,100%
+487,2437,bot,0.999987909223686,bot,revised,logistic,Without persona response times,123,100%
+488,2439,bot,0.999999598813439,bot,revised,logistic,Without persona response times,123,100%
+489,2442,bot,0.588942618186219,bot,revised,logistic,Without persona response times,123,100%
+490,2448,bot,0.999999996223812,bot,revised,logistic,Without persona response times,123,100%
+491,2449,bot,0.999999999913966,bot,revised,logistic,Without persona response times,123,100%
+492,2450,bot,0.999999999573649,bot,revised,logistic,Without persona response times,123,100%
+493,2463,bot,0.999988365714504,bot,revised,logistic,Without persona response times,123,100%
+494,2466,bot,0.999535156791418,bot,revised,logistic,Without persona response times,123,100%
+495,2470,bot,0.99999601811984,bot,revised,logistic,Without persona response times,123,100%
+496,2476,bot,0.999995969108714,bot,revised,logistic,Without persona response times,123,100%
+497,2483,bot,0.999995830926565,bot,revised,logistic,Without persona response times,123,100%
+498,2487,bot,0.999999703081729,bot,revised,logistic,Without persona response times,123,100%
+499,2493,bot,0.999587156080575,bot,revised,logistic,Without persona response times,123,100%
+500,2501,bot,0.99998811416833,bot,revised,logistic,Without persona response times,123,100%
+501,2502,bot,0.999999936406459,bot,revised,logistic,Without persona response times,123,100%
+502,2503,bot,0.999999996185419,bot,revised,logistic,Without persona response times,123,100%
+503,2505,bot,0.999930825007561,bot,revised,logistic,Without persona response times,123,100%
+504,2509,bot,0.999996331173787,bot,revised,logistic,Without persona response times,123,100%
+505,2512,bot,0.99980478268815,bot,revised,logistic,Without persona response times,123,100%
+506,2521,bot,0.999993537784971,bot,revised,logistic,Without persona response times,123,100%
+507,2524,bot,0.999999950562148,bot,revised,logistic,Without persona response times,123,100%
+508,2525,bot,0.999999907568838,bot,revised,logistic,Without persona response times,123,100%
+509,2530,bot,0.990276196774125,bot,revised,logistic,Without persona response times,123,100%
+510,2532,bot,0.999999977519285,bot,revised,logistic,Without persona response times,123,100%
+511,2540,bot,0.999999331061123,bot,revised,logistic,Without persona response times,123,100%
+512,2551,bot,0.999999985483533,bot,revised,logistic,Without persona response times,123,100%
+513,2555,bot,0.981963530460756,bot,revised,logistic,Without persona response times,123,100%
+514,2558,bot,0.999999996734424,bot,revised,logistic,Without persona response times,123,100%
+515,2560,bot,0.999983667624871,bot,revised,logistic,Without persona response times,123,100%
+516,2561,bot,0.999985031234094,bot,revised,logistic,Without persona response times,123,100%
+517,2572,bot,0.999999952916022,bot,revised,logistic,Without persona response times,123,100%
+518,2584,bot,0.762082547559584,bot,revised,logistic,Without persona response times,123,100%
+519,2591,bot,0.999895115702023,bot,revised,logistic,Without persona response times,123,100%
+520,2596,bot,0.999999789232667,bot,revised,logistic,Without persona response times,123,100%
+521,2600,bot,0.999999998089981,bot,revised,logistic,Without persona response times,123,100%
+522,2615,bot,0.999993776507038,bot,revised,logistic,Without persona response times,123,100%
+523,2616,bot,0.99999889337655,bot,revised,logistic,Without persona response times,123,100%
+524,2618,bot,0.99998164727129,bot,revised,logistic,Without persona response times,123,100%
+525,2619,bot,0.999989722299873,bot,revised,logistic,Without persona response times,123,100%
+1,3,human,0.0230910740648309,human,revised,logistic,Answers only,123,100%
+2,15,human,1.34402605074707e-05,human,revised,logistic,Answers only,123,100%
+3,21,human,0.00230389038941835,human,revised,logistic,Answers only,123,100%
+4,28,human,0.00267625166008103,human,revised,logistic,Answers only,123,100%
+5,42,human,1.80947530157811e-05,human,revised,logistic,Answers only,123,100%
+6,43,human,0.00061579778869256,human,revised,logistic,Answers only,123,100%
+7,47,human,0.0920051287940647,human,revised,logistic,Answers only,123,100%
+8,50,human,0.000155564635210431,human,revised,logistic,Answers only,123,100%
+9,53,human,0.00189319802084776,human,revised,logistic,Answers only,123,100%
+10,58,human,0.0306618775220322,human,revised,logistic,Answers only,123,100%
+11,59,human,0.00921130857424723,human,revised,logistic,Answers only,123,100%
+12,65,human,9.51751420441826e-08,human,revised,logistic,Answers only,123,100%
+13,66,human,1.57961638812274e-05,human,revised,logistic,Answers only,123,100%
+14,82,human,2.28152389982891e-06,human,revised,logistic,Answers only,123,100%
+15,84,human,2.0160793861135e-05,human,revised,logistic,Answers only,123,100%
+16,85,human,0.0162818665805092,human,revised,logistic,Answers only,123,100%
+17,96,human,0.000509810583678351,human,revised,logistic,Answers only,123,100%
+18,97,human,0.00250441601555301,human,revised,logistic,Answers only,123,100%
+19,106,human,0.895344382686051,bot,revised,logistic,Answers only,123,100%
+20,107,human,4.99211138157296e-07,human,revised,logistic,Answers only,123,100%
+21,109,human,0.00197997937325986,human,revised,logistic,Answers only,123,100%
+22,110,human,9.89335549699435e-05,human,revised,logistic,Answers only,123,100%
+23,111,human,0.00230774956390413,human,revised,logistic,Answers only,123,100%
+24,113,human,0.335830226366627,human,revised,logistic,Answers only,123,100%
+25,128,human,9.86301101098852e-09,human,revised,logistic,Answers only,123,100%
+26,129,human,0.212055334181722,human,revised,logistic,Answers only,123,100%
+27,131,human,0.807791895064392,bot,revised,logistic,Answers only,123,100%
+28,146,human,0.000465870738370195,human,revised,logistic,Answers only,123,100%
+29,157,human,7.19814933468629e-05,human,revised,logistic,Answers only,123,100%
+30,158,human,0.00105984642600336,human,revised,logistic,Answers only,123,100%
+31,169,human,0.0370758463706726,human,revised,logistic,Answers only,123,100%
+32,171,human,0.0581464458662567,human,revised,logistic,Answers only,123,100%
+33,186,human,0.000621901726520483,human,revised,logistic,Answers only,123,100%
+34,197,human,0.000788740959151119,human,revised,logistic,Answers only,123,100%
+35,212,human,0.1304921889221,human,revised,logistic,Answers only,123,100%
+36,219,human,6.04191417981285e-06,human,revised,logistic,Answers only,123,100%
+37,222,human,0.00798317958093699,human,revised,logistic,Answers only,123,100%
+38,226,human,6.02027491535227e-25,human,revised,logistic,Answers only,123,100%
+39,231,human,0.0175469226666344,human,revised,logistic,Answers only,123,100%
+40,233,human,0.000489178518694428,human,revised,logistic,Answers only,123,100%
+41,235,human,8.91298621337208e-14,human,revised,logistic,Answers only,123,100%
+42,244,human,2.07901319660607e-06,human,revised,logistic,Answers only,123,100%
+43,246,human,0.00377715688405999,human,revised,logistic,Answers only,123,100%
+44,248,human,0.014640429366596,human,revised,logistic,Answers only,123,100%
+45,257,human,0.511298240570847,bot,revised,logistic,Answers only,123,100%
+46,260,human,0.000585793770058748,human,revised,logistic,Answers only,123,100%
+47,265,human,1.09407821199124e-06,human,revised,logistic,Answers only,123,100%
+48,268,human,0.00643034321457964,human,revised,logistic,Answers only,123,100%
+49,272,human,0.0128240294029515,human,revised,logistic,Answers only,123,100%
+50,285,human,0.0597869941142053,human,revised,logistic,Answers only,123,100%
+51,288,human,0.476263532081627,human,revised,logistic,Answers only,123,100%
+52,293,human,0.21389766365295,human,revised,logistic,Answers only,123,100%
+53,298,human,0.525947338361984,bot,revised,logistic,Answers only,123,100%
+54,302,human,0.00118906040243732,human,revised,logistic,Answers only,123,100%
+55,305,human,2.28855746952386e-05,human,revised,logistic,Answers only,123,100%
+56,306,human,0.000452617100712461,human,revised,logistic,Answers only,123,100%
+57,308,human,0.0699133229044432,human,revised,logistic,Answers only,123,100%
+58,324,human,0.000310025169088209,human,revised,logistic,Answers only,123,100%
+59,333,human,0.0037686560994288,human,revised,logistic,Answers only,123,100%
+60,334,human,0.113818266445615,human,revised,logistic,Answers only,123,100%
+61,338,human,0.028101962116815,human,revised,logistic,Answers only,123,100%
+62,340,human,0.00975678227183124,human,revised,logistic,Answers only,123,100%
+63,345,human,6.3155184135004e-05,human,revised,logistic,Answers only,123,100%
+64,350,human,2.1997973674688e-05,human,revised,logistic,Answers only,123,100%
+65,356,human,7.8616650174906e-06,human,revised,logistic,Answers only,123,100%
+66,359,human,0.000617214625100222,human,revised,logistic,Answers only,123,100%
+67,360,human,0.00239492907938804,human,revised,logistic,Answers only,123,100%
+68,361,human,0.00248594955611604,human,revised,logistic,Answers only,123,100%
+69,364,human,6.59358419035623e-07,human,revised,logistic,Answers only,123,100%
+70,368,human,0.0158466164170916,human,revised,logistic,Answers only,123,100%
+71,370,human,0.000190902787294333,human,revised,logistic,Answers only,123,100%
+72,371,human,0.0147524709962394,human,revised,logistic,Answers only,123,100%
+73,377,human,0.000229932053598366,human,revised,logistic,Answers only,123,100%
+74,382,human,0.0934237280235944,human,revised,logistic,Answers only,123,100%
+75,388,human,0.00147356838525325,human,revised,logistic,Answers only,123,100%
+76,391,human,0.00811434045167534,human,revised,logistic,Answers only,123,100%
+77,404,human,0.064051706762883,human,revised,logistic,Answers only,123,100%
+78,410,human,0.00787323327878267,human,revised,logistic,Answers only,123,100%
+79,414,human,0.484784135893413,human,revised,logistic,Answers only,123,100%
+80,416,human,0.000146434987522096,human,revised,logistic,Answers only,123,100%
+81,418,human,0.00943323198407337,human,revised,logistic,Answers only,123,100%
+82,423,human,0.040344960262605,human,revised,logistic,Answers only,123,100%
+83,427,human,0.000431881295512483,human,revised,logistic,Answers only,123,100%
+84,428,human,3.31071421565825e-05,human,revised,logistic,Answers only,123,100%
+85,429,human,0.0248004422942681,human,revised,logistic,Answers only,123,100%
+86,437,human,0.142417594950504,human,revised,logistic,Answers only,123,100%
+87,438,human,0.00150097147775523,human,revised,logistic,Answers only,123,100%
+88,442,human,0.0045509394646614,human,revised,logistic,Answers only,123,100%
+89,451,human,1.20734384506076e-05,human,revised,logistic,Answers only,123,100%
+90,453,human,0.0146074697173057,human,revised,logistic,Answers only,123,100%
+91,454,human,0.00108008913653978,human,revised,logistic,Answers only,123,100%
+92,476,human,3.20762545684132e-06,human,revised,logistic,Answers only,123,100%
+93,478,human,0.333979317579203,human,revised,logistic,Answers only,123,100%
+94,483,human,0.100211471019775,human,revised,logistic,Answers only,123,100%
+95,485,human,0.0026615806368037,human,revised,logistic,Answers only,123,100%
+96,486,human,0.00156898296226573,human,revised,logistic,Answers only,123,100%
+97,490,human,0.00536122501702964,human,revised,logistic,Answers only,123,100%
+98,496,human,0.00627780118591484,human,revised,logistic,Answers only,123,100%
+99,500,human,0.000914537437103251,human,revised,logistic,Answers only,123,100%
+100,501,human,7.1995370541868e-06,human,revised,logistic,Answers only,123,100%
+101,508,human,4.47673703211703e-05,human,revised,logistic,Answers only,123,100%
+102,509,human,0.529287876875171,bot,revised,logistic,Answers only,123,100%
+103,511,human,0.000147637782291187,human,revised,logistic,Answers only,123,100%
+104,513,human,4.94778311926255e-06,human,revised,logistic,Answers only,123,100%
+105,514,human,5.00959362805162e-06,human,revised,logistic,Answers only,123,100%
+106,518,human,1.4339690196738e-05,human,revised,logistic,Answers only,123,100%
+107,519,human,0.671998991740356,bot,revised,logistic,Answers only,123,100%
+108,520,human,0.000140149914351731,human,revised,logistic,Answers only,123,100%
+109,521,human,0.342888098780183,human,revised,logistic,Answers only,123,100%
+110,534,human,0.00506917047110782,human,revised,logistic,Answers only,123,100%
+111,540,human,1.81528721668759e-06,human,revised,logistic,Answers only,123,100%
+112,541,human,2.87786872805073e-07,human,revised,logistic,Answers only,123,100%
+113,546,human,0.744396389894353,bot,revised,logistic,Answers only,123,100%
+114,569,human,0.0941301604249956,human,revised,logistic,Answers only,123,100%
+115,570,human,0.643627792175157,bot,revised,logistic,Answers only,123,100%
+116,574,human,0.0505202263945059,human,revised,logistic,Answers only,123,100%
+117,585,human,0.554105083419986,bot,revised,logistic,Answers only,123,100%
+118,590,human,0.0307259879442726,human,revised,logistic,Answers only,123,100%
+119,596,human,0.00156870151691262,human,revised,logistic,Answers only,123,100%
+120,603,human,9.17934511931607e-07,human,revised,logistic,Answers only,123,100%
+121,604,human,0.010169673601486,human,revised,logistic,Answers only,123,100%
+122,609,human,0.00119991563928061,human,revised,logistic,Answers only,123,100%
+123,622,human,1.69890801806344e-07,human,revised,logistic,Answers only,123,100%
+124,624,human,1.25622714177242e-86,human,revised,logistic,Answers only,123,100%
+125,630,human,0.00676096335965461,human,revised,logistic,Answers only,123,100%
+126,632,human,0.000884057063956517,human,revised,logistic,Answers only,123,100%
+127,637,human,0.00892721978297206,human,revised,logistic,Answers only,123,100%
+128,644,human,0.410646876151849,human,revised,logistic,Answers only,123,100%
+129,652,human,1.08145735949777e-05,human,revised,logistic,Answers only,123,100%
+130,655,human,0.00294352746118228,human,revised,logistic,Answers only,123,100%
+131,661,human,1.83201649977736e-05,human,revised,logistic,Answers only,123,100%
+132,664,human,0.229161847947114,human,revised,logistic,Answers only,123,100%
+133,666,human,0.586789303682391,bot,revised,logistic,Answers only,123,100%
+134,679,human,0.113381858211329,human,revised,logistic,Answers only,123,100%
+135,687,human,0.000992929394068215,human,revised,logistic,Answers only,123,100%
+136,689,human,4.48317884546671e-06,human,revised,logistic,Answers only,123,100%
+137,691,human,0.000446691953656085,human,revised,logistic,Answers only,123,100%
+138,694,human,0.000245008876559038,human,revised,logistic,Answers only,123,100%
+139,715,human,0.097056412014146,human,revised,logistic,Answers only,123,100%
+140,724,human,0.0135053682817472,human,revised,logistic,Answers only,123,100%
+141,726,human,0.00011292529155512,human,revised,logistic,Answers only,123,100%
+142,734,human,0.00223445070605571,human,revised,logistic,Answers only,123,100%
+143,735,human,0.00100814733757661,human,revised,logistic,Answers only,123,100%
+144,739,human,1.1397821875191e-05,human,revised,logistic,Answers only,123,100%
+145,748,human,0.000163432932302957,human,revised,logistic,Answers only,123,100%
+146,749,human,4.06707165439603e-05,human,revised,logistic,Answers only,123,100%
+147,759,human,0.00559233271019135,human,revised,logistic,Answers only,123,100%
+148,760,human,0.00020194137329644,human,revised,logistic,Answers only,123,100%
+149,762,human,0.00164020817155609,human,revised,logistic,Answers only,123,100%
+150,763,human,0.0383929438714194,human,revised,logistic,Answers only,123,100%
+151,769,human,0.000240926656657997,human,revised,logistic,Answers only,123,100%
+152,771,human,0.000206043750493572,human,revised,logistic,Answers only,123,100%
+153,774,human,7.3322584299357e-05,human,revised,logistic,Answers only,123,100%
+154,777,human,0.00384717334798075,human,revised,logistic,Answers only,123,100%
+155,784,human,0.506201176763121,bot,revised,logistic,Answers only,123,100%
+156,787,human,6.3095107660062e-05,human,revised,logistic,Answers only,123,100%
+157,795,human,1.79524609552564e-06,human,revised,logistic,Answers only,123,100%
+158,800,human,0.00371355909971442,human,revised,logistic,Answers only,123,100%
+159,801,human,0.998178537953601,bot,revised,logistic,Answers only,123,100%
+160,811,human,0.000826145906756014,human,revised,logistic,Answers only,123,100%
+161,813,human,6.42048779298662e-05,human,revised,logistic,Answers only,123,100%
+162,815,human,0.00993557332862335,human,revised,logistic,Answers only,123,100%
+163,821,human,0.000159136365086737,human,revised,logistic,Answers only,123,100%
+164,824,human,0.000135541174414388,human,revised,logistic,Answers only,123,100%
+165,841,human,0.036076165867515,human,revised,logistic,Answers only,123,100%
+166,844,human,0.000380246819439487,human,revised,logistic,Answers only,123,100%
+167,849,human,0.0177653744875734,human,revised,logistic,Answers only,123,100%
+168,853,human,2.53670115815237e-05,human,revised,logistic,Answers only,123,100%
+169,861,human,1.28595535353739e-06,human,revised,logistic,Answers only,123,100%
+170,863,human,0.000492577123179894,human,revised,logistic,Answers only,123,100%
+171,864,human,8.71569277007606e-06,human,revised,logistic,Answers only,123,100%
+172,870,human,6.82302799563946e-06,human,revised,logistic,Answers only,123,100%
+173,874,human,1.85293202762547e-05,human,revised,logistic,Answers only,123,100%
+174,881,human,0.000166056051371941,human,revised,logistic,Answers only,123,100%
+175,882,human,0.00145033887356078,human,revised,logistic,Answers only,123,100%
+176,883,human,0.0952939074623836,human,revised,logistic,Answers only,123,100%
+177,885,human,0.00106285993221354,human,revised,logistic,Answers only,123,100%
+178,890,human,4.29523637338294e-05,human,revised,logistic,Answers only,123,100%
+179,895,human,0.0171486791258692,human,revised,logistic,Answers only,123,100%
+180,900,human,0.00165509232867635,human,revised,logistic,Answers only,123,100%
+181,906,human,0.00513302930781319,human,revised,logistic,Answers only,123,100%
+182,920,human,1.2821960531379e-05,human,revised,logistic,Answers only,123,100%
+183,921,human,1.94938276737684e-05,human,revised,logistic,Answers only,123,100%
+184,923,human,0.0497289077322874,human,revised,logistic,Answers only,123,100%
+185,934,human,6.10783108143679e-125,human,revised,logistic,Answers only,123,100%
+186,940,human,0.744570755522085,bot,revised,logistic,Answers only,123,100%
+187,942,human,0.00270763736700555,human,revised,logistic,Answers only,123,100%
+188,944,human,1.88380869432587e-05,human,revised,logistic,Answers only,123,100%
+189,949,human,0.000266186579407111,human,revised,logistic,Answers only,123,100%
+190,951,human,0.0027931752636723,human,revised,logistic,Answers only,123,100%
+191,952,human,0.493474892798561,human,revised,logistic,Answers only,123,100%
+192,954,human,0.00595286280846618,human,revised,logistic,Answers only,123,100%
+193,955,human,6.10163694734134e-05,human,revised,logistic,Answers only,123,100%
+194,962,human,0.00153133876570857,human,revised,logistic,Answers only,123,100%
+195,966,human,0.0086150896549782,human,revised,logistic,Answers only,123,100%
+196,968,human,0.0029082512838733,human,revised,logistic,Answers only,123,100%
+197,972,human,0.786771949836849,bot,revised,logistic,Answers only,123,100%
+198,976,human,0.00771845939459919,human,revised,logistic,Answers only,123,100%
+199,977,human,0.599819376077298,bot,revised,logistic,Answers only,123,100%
+200,984,human,0.000500644396260721,human,revised,logistic,Answers only,123,100%
+201,991,human,0.00119508031035787,human,revised,logistic,Answers only,123,100%
+202,1008,human,6.17211555013178e-05,human,revised,logistic,Answers only,123,100%
+203,1009,human,0.0193382782587713,human,revised,logistic,Answers only,123,100%
+204,1010,human,6.51959020929689e-05,human,revised,logistic,Answers only,123,100%
+205,1014,human,0.00133537392144905,human,revised,logistic,Answers only,123,100%
+206,1018,human,0.000362958236298186,human,revised,logistic,Answers only,123,100%
+207,1027,human,0.00260558072049468,human,revised,logistic,Answers only,123,100%
+208,1031,human,4.37043052906997e-05,human,revised,logistic,Answers only,123,100%
+209,1040,human,1.21301431676021e-05,human,revised,logistic,Answers only,123,100%
+210,1045,human,0.0187562229130456,human,revised,logistic,Answers only,123,100%
+211,1050,human,3.02891065333131e-05,human,revised,logistic,Answers only,123,100%
+212,1055,human,1.17114524536754e-06,human,revised,logistic,Answers only,123,100%
+213,1062,human,0.15138046982719,human,revised,logistic,Answers only,123,100%
+214,1067,human,0.0542713129805575,human,revised,logistic,Answers only,123,100%
+215,1071,human,5.20667579068633e-05,human,revised,logistic,Answers only,123,100%
+216,1072,human,0.00457262734431301,human,revised,logistic,Answers only,123,100%
+217,1074,human,0.0562208342434152,human,revised,logistic,Answers only,123,100%
+218,1091,human,0.0475212575039794,human,revised,logistic,Answers only,123,100%
+219,1094,human,6.96236571741116e-06,human,revised,logistic,Answers only,123,100%
+220,1103,human,0.124062238919931,human,revised,logistic,Answers only,123,100%
+221,1105,human,0.000168676899534267,human,revised,logistic,Answers only,123,100%
+222,1106,human,0.0239347259258022,human,revised,logistic,Answers only,123,100%
+223,1111,human,0.0789685323832443,human,revised,logistic,Answers only,123,100%
+224,1114,human,0.00198310408954457,human,revised,logistic,Answers only,123,100%
+225,1121,human,0.0213661098688476,human,revised,logistic,Answers only,123,100%
+226,1126,human,0.0100784341910509,human,revised,logistic,Answers only,123,100%
+227,1133,human,0.0168590819891026,human,revised,logistic,Answers only,123,100%
+228,1137,human,0.0388786572502957,human,revised,logistic,Answers only,123,100%
+229,1138,human,1.11117922935111e-05,human,revised,logistic,Answers only,123,100%
+230,1140,human,0.000148413309925143,human,revised,logistic,Answers only,123,100%
+231,1145,human,0.000916287803347985,human,revised,logistic,Answers only,123,100%
+232,1148,human,0.00473114083904844,human,revised,logistic,Answers only,123,100%
+233,1151,human,0.00126523568495624,human,revised,logistic,Answers only,123,100%
+234,1156,human,0.000100209937956706,human,revised,logistic,Answers only,123,100%
+235,1159,human,0.013403127421842,human,revised,logistic,Answers only,123,100%
+236,1168,human,0.111231978122711,human,revised,logistic,Answers only,123,100%
+237,1171,human,3.92099612019154e-07,human,revised,logistic,Answers only,123,100%
+238,1173,human,6.33198591757518e-05,human,revised,logistic,Answers only,123,100%
+239,1186,human,0.0131659823961568,human,revised,logistic,Answers only,123,100%
+240,1192,human,2.40638224124396e-05,human,revised,logistic,Answers only,123,100%
+241,1194,human,0.0144867457305798,human,revised,logistic,Answers only,123,100%
+242,1197,human,0.00441266001260932,human,revised,logistic,Answers only,123,100%
+243,1201,human,0.000494785230552565,human,revised,logistic,Answers only,123,100%
+244,1202,human,0.000345399128347477,human,revised,logistic,Answers only,123,100%
+245,1206,human,2.33612666611839e-05,human,revised,logistic,Answers only,123,100%
+246,1214,human,0.0811354925858768,human,revised,logistic,Answers only,123,100%
+247,1220,human,0.00464462582401736,human,revised,logistic,Answers only,123,100%
+248,1222,human,0.00290214660394582,human,revised,logistic,Answers only,123,100%
+249,1224,human,0.00123435889537612,human,revised,logistic,Answers only,123,100%
+250,1226,human,4.02632314542312e-44,human,revised,logistic,Answers only,123,100%
+251,1228,human,0.00967025705303687,human,revised,logistic,Answers only,123,100%
+252,1236,human,0.00130525694888205,human,revised,logistic,Answers only,123,100%
+253,1240,human,0.000636598111489049,human,revised,logistic,Answers only,123,100%
+254,1245,human,0.000244590982664485,human,revised,logistic,Answers only,123,100%
+255,1252,human,5.72754192189282e-07,human,revised,logistic,Answers only,123,100%
+256,1267,human,1.00052319349513e-05,human,revised,logistic,Answers only,123,100%
+257,1280,human,0.000102733618501153,human,revised,logistic,Answers only,123,100%
+258,1281,human,0.0251391553802333,human,revised,logistic,Answers only,123,100%
+259,1283,human,0.000191970514046694,human,revised,logistic,Answers only,123,100%
+260,1284,human,0.00516044541359765,human,revised,logistic,Answers only,123,100%
+261,1291,human,2.99340229727918e-05,human,revised,logistic,Answers only,123,100%
+262,1292,human,7.7987060306459e-06,human,revised,logistic,Answers only,123,100%
+263,1294,human,0.00299714389963205,human,revised,logistic,Answers only,123,100%
+264,1310,human,0.000505366130044174,human,revised,logistic,Answers only,123,100%
+265,1318,human,0.00362917665784958,human,revised,logistic,Answers only,123,100%
+266,1321,human,0.000396787522048342,human,revised,logistic,Answers only,123,100%
+267,1331,human,4.56491807298768e-05,human,revised,logistic,Answers only,123,100%
+268,1338,human,1.5307674304311e-05,human,revised,logistic,Answers only,123,100%
+269,1342,human,2.88142891885458e-05,human,revised,logistic,Answers only,123,100%
+270,1343,human,1.04568391097145e-05,human,revised,logistic,Answers only,123,100%
+271,1349,human,2.06741802821466e-07,human,revised,logistic,Answers only,123,100%
+272,1361,human,0.00190383881119095,human,revised,logistic,Answers only,123,100%
+273,1369,human,0.00142463339513331,human,revised,logistic,Answers only,123,100%
+274,1377,human,0.941849805539686,bot,revised,logistic,Answers only,123,100%
+275,1380,human,1.23673062911744e-05,human,revised,logistic,Answers only,123,100%
+276,1383,human,0.00769093985626298,human,revised,logistic,Answers only,123,100%
+277,1391,human,0.000164995347811113,human,revised,logistic,Answers only,123,100%
+278,1398,human,0.000160587761251467,human,revised,logistic,Answers only,123,100%
+279,1399,human,0.0179073701627607,human,revised,logistic,Answers only,123,100%
+280,1402,human,0.000601187814509511,human,revised,logistic,Answers only,123,100%
+281,1411,human,0.00320306960115451,human,revised,logistic,Answers only,123,100%
+282,1418,human,0.0244148099057461,human,revised,logistic,Answers only,123,100%
+283,1421,human,0.251451288867969,human,revised,logistic,Answers only,123,100%
+284,1422,human,0.00156120981107567,human,revised,logistic,Answers only,123,100%
+285,1423,human,0.000232333037880227,human,revised,logistic,Answers only,123,100%
+286,1428,human,3.08746664103796e-05,human,revised,logistic,Answers only,123,100%
+287,1429,human,0.00200239545497086,human,revised,logistic,Answers only,123,100%
+288,1433,human,0.000546560676495471,human,revised,logistic,Answers only,123,100%
+289,1434,human,2.13719871485862e-41,human,revised,logistic,Answers only,123,100%
+290,1438,human,0.0153077939919698,human,revised,logistic,Answers only,123,100%
+291,1441,human,0.000372099777456322,human,revised,logistic,Answers only,123,100%
+292,1447,human,0.000457438917890706,human,revised,logistic,Answers only,123,100%
+293,1462,human,1.81260539121736e-05,human,revised,logistic,Answers only,123,100%
+294,1473,human,0.000178949979238599,human,revised,logistic,Answers only,123,100%
+295,1479,human,5.02896660398357e-05,human,revised,logistic,Answers only,123,100%
+296,1484,human,0.022085542603122,human,revised,logistic,Answers only,123,100%
+297,1486,human,0.000269783375327427,human,revised,logistic,Answers only,123,100%
+298,1491,human,0.00197876998931012,human,revised,logistic,Answers only,123,100%
+299,1494,human,0.0164800738466245,human,revised,logistic,Answers only,123,100%
+300,1504,human,0.00872314273421451,human,revised,logistic,Answers only,123,100%
+301,1518,human,0.240587722085647,human,revised,logistic,Answers only,123,100%
+302,1521,human,1.39455517958655e-103,human,revised,logistic,Answers only,123,100%
+303,1530,human,1.20690042401362e-05,human,revised,logistic,Answers only,123,100%
+304,1532,human,4.45703921075069e-05,human,revised,logistic,Answers only,123,100%
+305,1533,human,0.000558916586916321,human,revised,logistic,Answers only,123,100%
+306,1543,human,0.114205787221774,human,revised,logistic,Answers only,123,100%
+307,1544,human,0.0278206512919099,human,revised,logistic,Answers only,123,100%
+308,1545,human,0.0020286154339605,human,revised,logistic,Answers only,123,100%
+309,1550,human,0.000437357329192122,human,revised,logistic,Answers only,123,100%
+310,1556,human,0.000680943842537584,human,revised,logistic,Answers only,123,100%
+311,1558,human,0.00272331407361502,human,revised,logistic,Answers only,123,100%
+312,1563,human,0.320088966762506,human,revised,logistic,Answers only,123,100%
+313,1566,human,7.74770372645202e-06,human,revised,logistic,Answers only,123,100%
+314,1567,human,0.000384560108032725,human,revised,logistic,Answers only,123,100%
+315,1570,human,0.0011829741556464,human,revised,logistic,Answers only,123,100%
+316,1571,human,0.000117891589094243,human,revised,logistic,Answers only,123,100%
+317,1580,human,0.00501802213535162,human,revised,logistic,Answers only,123,100%
+318,1583,human,0.000874648516089957,human,revised,logistic,Answers only,123,100%
+319,1587,human,5.55591756300731e-06,human,revised,logistic,Answers only,123,100%
+320,1598,human,0.0358791507681453,human,revised,logistic,Answers only,123,100%
+321,1601,human,4.99969026301456e-05,human,revised,logistic,Answers only,123,100%
+322,1606,human,0.000850432804966309,human,revised,logistic,Answers only,123,100%
+323,1610,human,0.000121676916095123,human,revised,logistic,Answers only,123,100%
+324,1619,human,0.000134707035693998,human,revised,logistic,Answers only,123,100%
+325,1625,human,0.000334216284888901,human,revised,logistic,Answers only,123,100%
+326,1629,human,0.00329888432061598,human,revised,logistic,Answers only,123,100%
+327,1632,human,0.0900045926105864,human,revised,logistic,Answers only,123,100%
+328,1633,human,0.0001623496701038,human,revised,logistic,Answers only,123,100%
+329,1635,human,0.00948507398092579,human,revised,logistic,Answers only,123,100%
+330,1637,human,1.10311566741018e-06,human,revised,logistic,Answers only,123,100%
+331,1643,human,8.02773332205247e-05,human,revised,logistic,Answers only,123,100%
+332,1653,human,6.91100014285843e-05,human,revised,logistic,Answers only,123,100%
+333,1655,human,6.94932727998769e-05,human,revised,logistic,Answers only,123,100%
+334,1660,human,1.270594589811e-06,human,revised,logistic,Answers only,123,100%
+335,1665,human,6.78253075056883e-07,human,revised,logistic,Answers only,123,100%
+336,1669,human,0.00744495822173956,human,revised,logistic,Answers only,123,100%
+337,1676,human,0.00844304467636221,human,revised,logistic,Answers only,123,100%
+338,1678,human,2.85895705876261e-05,human,revised,logistic,Answers only,123,100%
+339,1679,human,0.00154167633766129,human,revised,logistic,Answers only,123,100%
+340,1686,human,7.12224066187005e-05,human,revised,logistic,Answers only,123,100%
+341,1687,human,1.52206300920978e-12,human,revised,logistic,Answers only,123,100%
+342,1688,human,0.00127025146754231,human,revised,logistic,Answers only,123,100%
+343,1689,human,1.15529290077987e-05,human,revised,logistic,Answers only,123,100%
+344,1693,human,5.09656434491059e-05,human,revised,logistic,Answers only,123,100%
+345,1694,human,1.6844046714784e-06,human,revised,logistic,Answers only,123,100%
+346,1696,human,2.06296886969519e-05,human,revised,logistic,Answers only,123,100%
+347,1700,human,4.52215322051667e-05,human,revised,logistic,Answers only,123,100%
+348,1705,human,0.000237682598594008,human,revised,logistic,Answers only,123,100%
+349,1707,human,1.43436883541549e-05,human,revised,logistic,Answers only,123,100%
+350,1710,human,1.76977366638566e-05,human,revised,logistic,Answers only,123,100%
+351,1718,human,0.274178996056809,human,revised,logistic,Answers only,123,100%
+352,1726,human,1.27495571276813e-05,human,revised,logistic,Answers only,123,100%
+353,1730,human,0.406333287589101,human,revised,logistic,Answers only,123,100%
+354,1734,human,7.839191070774e-06,human,revised,logistic,Answers only,123,100%
+355,1741,human,0.0049737010868795,human,revised,logistic,Answers only,123,100%
+356,1744,human,0.000269428467205385,human,revised,logistic,Answers only,123,100%
+357,1748,human,4.33841509781263e-06,human,revised,logistic,Answers only,123,100%
+358,1759,human,0.671094998245354,bot,revised,logistic,Answers only,123,100%
+359,1761,human,0.00241496506928939,human,revised,logistic,Answers only,123,100%
+360,1769,human,3.49748171913974e-05,human,revised,logistic,Answers only,123,100%
+361,1776,human,0.000349146662647256,human,revised,logistic,Answers only,123,100%
+362,1780,human,0.00817488943403627,human,revised,logistic,Answers only,123,100%
+363,1785,human,0.00888647560233259,human,revised,logistic,Answers only,123,100%
+364,1797,human,0.00026389962826496,human,revised,logistic,Answers only,123,100%
+365,1798,human,4.27415514281496e-06,human,revised,logistic,Answers only,123,100%
+366,1803,human,5.27048680627835e-05,human,revised,logistic,Answers only,123,100%
+367,1807,human,0.0749424353562708,human,revised,logistic,Answers only,123,100%
+368,1810,human,0.00650775856758649,human,revised,logistic,Answers only,123,100%
+369,1816,human,0.657885852121625,bot,revised,logistic,Answers only,123,100%
+370,1818,human,0.00475909072181984,human,revised,logistic,Answers only,123,100%
+371,1822,human,0.000629156349171076,human,revised,logistic,Answers only,123,100%
+372,1826,human,0.930891536747746,bot,revised,logistic,Answers only,123,100%
+373,1830,human,2.73942548705791e-05,human,revised,logistic,Answers only,123,100%
+374,1832,human,0.0160510115057925,human,revised,logistic,Answers only,123,100%
+375,1834,human,0.000745071504427962,human,revised,logistic,Answers only,123,100%
+376,1843,human,6.11358138051762e-05,human,revised,logistic,Answers only,123,100%
+377,1846,human,0.0747782484240332,human,revised,logistic,Answers only,123,100%
+378,1850,human,4.50766801637837e-05,human,revised,logistic,Answers only,123,100%
+379,1854,human,4.63887881001193e-06,human,revised,logistic,Answers only,123,100%
+380,1856,human,0.000153547478399318,human,revised,logistic,Answers only,123,100%
+381,1860,human,2.25293891155215e-39,human,revised,logistic,Answers only,123,100%
+382,1869,human,0.00147376870082898,human,revised,logistic,Answers only,123,100%
+383,1878,human,0.0210248536098521,human,revised,logistic,Answers only,123,100%
+384,1880,human,0.00141149939773567,human,revised,logistic,Answers only,123,100%
+385,1883,human,3.01481429131016e-45,human,revised,logistic,Answers only,123,100%
+386,1890,human,0.0792719198399051,human,revised,logistic,Answers only,123,100%
+387,1892,human,0.000756527437158432,human,revised,logistic,Answers only,123,100%
+388,1894,human,0.00471777767687323,human,revised,logistic,Answers only,123,100%
+389,1908,human,0.0147105370807878,human,revised,logistic,Answers only,123,100%
+390,1909,human,3.43913743952498e-06,human,revised,logistic,Answers only,123,100%
+391,1918,human,0.637371325162244,bot,revised,logistic,Answers only,123,100%
+392,1924,human,0.000349358701040062,human,revised,logistic,Answers only,123,100%
+393,1925,human,0.000205733216983244,human,revised,logistic,Answers only,123,100%
+394,1938,human,7.93596835841745e-05,human,revised,logistic,Answers only,123,100%
+395,1939,human,0.0283696295260001,human,revised,logistic,Answers only,123,100%
+396,1940,human,0.0148233443462713,human,revised,logistic,Answers only,123,100%
+397,1942,human,2.3442383680536e-05,human,revised,logistic,Answers only,123,100%
+398,1945,human,2.37959320613491e-05,human,revised,logistic,Answers only,123,100%
+399,1946,human,0.00144236978350952,human,revised,logistic,Answers only,123,100%
+400,1947,human,0.479331448754601,human,revised,logistic,Answers only,123,100%
+401,1962,human,4.75011407181929e-06,human,revised,logistic,Answers only,123,100%
+402,1963,human,4.34926985663076e-05,human,revised,logistic,Answers only,123,100%
+403,1979,human,0.000820642720219082,human,revised,logistic,Answers only,123,100%
+404,1983,human,0.000261043565649163,human,revised,logistic,Answers only,123,100%
+405,1985,human,0.000735229961695335,human,revised,logistic,Answers only,123,100%
+406,1986,human,0.0109371117318086,human,revised,logistic,Answers only,123,100%
+407,1996,human,3.58520267949804e-07,human,revised,logistic,Answers only,123,100%
+408,1998,human,0.0247142800970926,human,revised,logistic,Answers only,123,100%
+409,2008,human,4.81336994288344e-86,human,revised,logistic,Answers only,123,100%
+410,2021,human,5.76317902662061e-06,human,revised,logistic,Answers only,123,100%
+411,2022,human,0.000597104984071561,human,revised,logistic,Answers only,123,100%
+412,2023,human,0.0020166783231315,human,revised,logistic,Answers only,123,100%
+413,2024,human,0.0203023003306228,human,revised,logistic,Answers only,123,100%
+414,2028,human,3.46802666127467e-06,human,revised,logistic,Answers only,123,100%
+415,2031,human,0.000697121667948933,human,revised,logistic,Answers only,123,100%
+416,2036,human,7.3871095391841e-07,human,revised,logistic,Answers only,123,100%
+417,2040,human,3.84835860832356e-05,human,revised,logistic,Answers only,123,100%
+418,2042,human,8.95719404212665e-05,human,revised,logistic,Answers only,123,100%
+419,2045,human,0.79444774230206,bot,revised,logistic,Answers only,123,100%
+420,2047,human,0.00115515047590044,human,revised,logistic,Answers only,123,100%
+421,2050,human,0.999999999999868,bot,revised,logistic,Answers only,123,100%
+422,2055,human,0.00268132220230296,human,revised,logistic,Answers only,123,100%
+423,2056,human,6.7286801535364e-09,human,revised,logistic,Answers only,123,100%
+424,2062,human,0.0109102120604229,human,revised,logistic,Answers only,123,100%
+425,2066,human,0.000677283933181444,human,revised,logistic,Answers only,123,100%
+426,2068,human,1.06953022558776e-06,human,revised,logistic,Answers only,123,100%
+427,2071,human,0.00041718552293036,human,revised,logistic,Answers only,123,100%
+428,2075,human,0.532223624108963,bot,revised,logistic,Answers only,123,100%
+429,2095,human,0.000146166447629006,human,revised,logistic,Answers only,123,100%
+430,2106,human,0.145883184188684,human,revised,logistic,Answers only,123,100%
+431,2107,human,7.37734018311488e-06,human,revised,logistic,Answers only,123,100%
+432,2111,human,5.80786724453296e-05,human,revised,logistic,Answers only,123,100%
+433,2118,human,0.00106510498548012,human,revised,logistic,Answers only,123,100%
+434,2121,human,8.12304820499892e-07,human,revised,logistic,Answers only,123,100%
+435,2136,human,0.0007238849555112,human,revised,logistic,Answers only,123,100%
+436,2140,human,0.0086892764958405,human,revised,logistic,Answers only,123,100%
+437,2146,human,0.0015235122506416,human,revised,logistic,Answers only,123,100%
+438,2149,human,0.275888908921975,human,revised,logistic,Answers only,123,100%
+439,2158,human,5.94843229179039e-06,human,revised,logistic,Answers only,123,100%
+440,2163,human,0.00532498749792293,human,revised,logistic,Answers only,123,100%
+441,2174,human,0.000128573823883662,human,revised,logistic,Answers only,123,100%
+442,2179,human,0.00229854519434428,human,revised,logistic,Answers only,123,100%
+443,2182,human,0.00711540934074296,human,revised,logistic,Answers only,123,100%
+444,2189,human,0.00315178976402,human,revised,logistic,Answers only,123,100%
+445,2190,human,0.0022417076563596,human,revised,logistic,Answers only,123,100%
+446,2192,human,6.93395504958386e-05,human,revised,logistic,Answers only,123,100%
+447,2193,human,0.0220755740812799,human,revised,logistic,Answers only,123,100%
+448,2197,human,6.46751140731446e-07,human,revised,logistic,Answers only,123,100%
+449,2198,human,0.0130943916522571,human,revised,logistic,Answers only,123,100%
+450,2202,human,0.642245542355225,bot,revised,logistic,Answers only,123,100%
+451,2209,human,9.05944932033857e-05,human,revised,logistic,Answers only,123,100%
+452,2212,human,0.00436059973148368,human,revised,logistic,Answers only,123,100%
+453,2224,human,8.95872354330136e-05,human,revised,logistic,Answers only,123,100%
+454,2234,human,2.07461676463395e-05,human,revised,logistic,Answers only,123,100%
+455,2253,human,0.000822151092757064,human,revised,logistic,Answers only,123,100%
+456,2257,human,4.57466557155534e-05,human,revised,logistic,Answers only,123,100%
+457,2266,human,0.746138302924407,bot,revised,logistic,Answers only,123,100%
+458,2277,human,0.241248959561549,human,revised,logistic,Answers only,123,100%
+459,2286,human,0.000523279276387747,human,revised,logistic,Answers only,123,100%
+460,2288,human,0.000740813387233831,human,revised,logistic,Answers only,123,100%
+461,2289,human,4.67307220154615e-05,human,revised,logistic,Answers only,123,100%
+462,2306,human,7.81856186717164e-05,human,revised,logistic,Answers only,123,100%
+463,2310,human,9.92719497752685e-07,human,revised,logistic,Answers only,123,100%
+464,2314,human,0.00113703999093373,human,revised,logistic,Answers only,123,100%
+465,2315,human,0.000663318761441439,human,revised,logistic,Answers only,123,100%
+466,2316,human,6.45894563165718e-07,human,revised,logistic,Answers only,123,100%
+467,2319,human,1.9458830053183e-31,human,revised,logistic,Answers only,123,100%
+468,2320,human,0.000186281490753765,human,revised,logistic,Answers only,123,100%
+469,2323,human,0.0169017439558694,human,revised,logistic,Answers only,123,100%
+470,2330,human,0.0214981919590027,human,revised,logistic,Answers only,123,100%
+471,2352,human,0.000376056068124561,human,revised,logistic,Answers only,123,100%
+472,2353,human,0.187726649346092,human,revised,logistic,Answers only,123,100%
+473,2362,human,0.00643213597131569,human,revised,logistic,Answers only,123,100%
+474,2366,bot,0.114799264907249,human,revised,logistic,Answers only,123,100%
+475,2367,bot,0.982471777598802,bot,revised,logistic,Answers only,123,100%
+476,2379,bot,0.997465545678142,bot,revised,logistic,Answers only,123,100%
+477,2387,bot,0.75457815326871,bot,revised,logistic,Answers only,123,100%
+478,2389,bot,0.971665874533464,bot,revised,logistic,Answers only,123,100%
+479,2390,bot,0.999499229883502,bot,revised,logistic,Answers only,123,100%
+480,2392,bot,0.998201409450814,bot,revised,logistic,Answers only,123,100%
+481,2403,bot,0.996737179197878,bot,revised,logistic,Answers only,123,100%
+482,2407,bot,0.965192030457316,bot,revised,logistic,Answers only,123,100%
+483,2412,bot,0.285911632078949,human,revised,logistic,Answers only,123,100%
+484,2417,bot,0.913529903838759,bot,revised,logistic,Answers only,123,100%
+485,2433,bot,0.920814114201808,bot,revised,logistic,Answers only,123,100%
+486,2435,bot,0.997648776212756,bot,revised,logistic,Answers only,123,100%
+487,2437,bot,0.958523538572069,bot,revised,logistic,Answers only,123,100%
+488,2439,bot,0.99943017764023,bot,revised,logistic,Answers only,123,100%
+489,2442,bot,0.963992269897833,bot,revised,logistic,Answers only,123,100%
+490,2448,bot,0.730799758296978,bot,revised,logistic,Answers only,123,100%
+491,2449,bot,0.997654889379657,bot,revised,logistic,Answers only,123,100%
+492,2450,bot,0.981160489924335,bot,revised,logistic,Answers only,123,100%
+493,2463,bot,0.997696423714731,bot,revised,logistic,Answers only,123,100%
+494,2466,bot,0.666590338177621,bot,revised,logistic,Answers only,123,100%
+495,2470,bot,0.987952262899174,bot,revised,logistic,Answers only,123,100%
+496,2476,bot,0.996872203665234,bot,revised,logistic,Answers only,123,100%
+497,2483,bot,0.812846359199512,bot,revised,logistic,Answers only,123,100%
+498,2487,bot,0.999736737681581,bot,revised,logistic,Answers only,123,100%
+499,2493,bot,0.383283207313376,human,revised,logistic,Answers only,123,100%
+500,2501,bot,0.844471400862938,bot,revised,logistic,Answers only,123,100%
+501,2502,bot,0.999652627416354,bot,revised,logistic,Answers only,123,100%
+502,2503,bot,0.994832317981539,bot,revised,logistic,Answers only,123,100%
+503,2505,bot,0.998094944400416,bot,revised,logistic,Answers only,123,100%
+504,2509,bot,0.996005729853795,bot,revised,logistic,Answers only,123,100%
+505,2512,bot,0.993296349649324,bot,revised,logistic,Answers only,123,100%
+506,2521,bot,0.996452802022937,bot,revised,logistic,Answers only,123,100%
+507,2524,bot,0.983540322984792,bot,revised,logistic,Answers only,123,100%
+508,2525,bot,0.98653922761596,bot,revised,logistic,Answers only,123,100%
+509,2530,bot,0.98362956917099,bot,revised,logistic,Answers only,123,100%
+510,2532,bot,0.99311811699666,bot,revised,logistic,Answers only,123,100%
+511,2540,bot,0.999142178123167,bot,revised,logistic,Answers only,123,100%
+512,2551,bot,0.959322985068678,bot,revised,logistic,Answers only,123,100%
+513,2555,bot,0.972541501985824,bot,revised,logistic,Answers only,123,100%
+514,2558,bot,0.970975402267675,bot,revised,logistic,Answers only,123,100%
+515,2560,bot,0.894065818517151,bot,revised,logistic,Answers only,123,100%
+516,2561,bot,0.935645644134041,bot,revised,logistic,Answers only,123,100%
+517,2572,bot,0.999650318989757,bot,revised,logistic,Answers only,123,100%
+518,2584,bot,0.93869068089332,bot,revised,logistic,Answers only,123,100%
+519,2591,bot,0.999299272993066,bot,revised,logistic,Answers only,123,100%
+520,2596,bot,0.99427850419048,bot,revised,logistic,Answers only,123,100%
+521,2600,bot,0.954024320564939,bot,revised,logistic,Answers only,123,100%
+522,2615,bot,0.989076280231051,bot,revised,logistic,Answers only,123,100%
+523,2616,bot,0.978901215441937,bot,revised,logistic,Answers only,123,100%
+524,2618,bot,0.995088621413639,bot,revised,logistic,Answers only,123,100%
+525,2619,bot,0.999291690472002,bot,revised,logistic,Answers only,123,100%
+1,3,human,0.298740737444434,human,revised,logistic,Attitudes only,123,100%
+2,15,human,0.116859134375375,human,revised,logistic,Attitudes only,123,100%
+3,21,human,0.328352008485589,human,revised,logistic,Attitudes only,123,100%
+4,28,human,0.037442769212374,human,revised,logistic,Attitudes only,123,100%
+5,42,human,0.117485560977586,human,revised,logistic,Attitudes only,123,100%
+6,43,human,0.0997660686225068,human,revised,logistic,Attitudes only,123,100%
+7,47,human,0.217128927370242,human,revised,logistic,Attitudes only,123,100%
+8,50,human,0.0271568904338089,human,revised,logistic,Attitudes only,123,100%
+9,53,human,0.0855424386043927,human,revised,logistic,Attitudes only,123,100%
+10,58,human,0.252307249960067,human,revised,logistic,Attitudes only,123,100%
+11,59,human,0.182143295482148,human,revised,logistic,Attitudes only,123,100%
+12,65,human,0.00454158133426262,human,revised,logistic,Attitudes only,123,100%
+13,66,human,0.000315420803550025,human,revised,logistic,Attitudes only,123,100%
+14,82,human,0.0135891925114997,human,revised,logistic,Attitudes only,123,100%
+15,84,human,0.00202326827381722,human,revised,logistic,Attitudes only,123,100%
+16,85,human,0.00906629197900098,human,revised,logistic,Attitudes only,123,100%
+17,96,human,0.255688117596728,human,revised,logistic,Attitudes only,123,100%
+18,97,human,0.547522743463998,bot,revised,logistic,Attitudes only,123,100%
+19,106,human,0.615418042298989,bot,revised,logistic,Attitudes only,123,100%
+20,107,human,0.00129880742717308,human,revised,logistic,Attitudes only,123,100%
+21,109,human,0.0100429461720619,human,revised,logistic,Attitudes only,123,100%
+22,110,human,0.0226246507408895,human,revised,logistic,Attitudes only,123,100%
+23,111,human,0.00197381733434991,human,revised,logistic,Attitudes only,123,100%
+24,113,human,0.105185635515385,human,revised,logistic,Attitudes only,123,100%
+25,128,human,0.638513197419083,bot,revised,logistic,Attitudes only,123,100%
+26,129,human,0.325748022306706,human,revised,logistic,Attitudes only,123,100%
+27,131,human,0.439182778041854,human,revised,logistic,Attitudes only,123,100%
+28,146,human,0.139826131674313,human,revised,logistic,Attitudes only,123,100%
+29,157,human,0.0093387426463557,human,revised,logistic,Attitudes only,123,100%
+30,158,human,0.193939790293889,human,revised,logistic,Attitudes only,123,100%
+31,169,human,0.0529644763788263,human,revised,logistic,Attitudes only,123,100%
+32,171,human,0.0708551289768444,human,revised,logistic,Attitudes only,123,100%
+33,186,human,0.0975262373876775,human,revised,logistic,Attitudes only,123,100%
+34,197,human,0.00544914496496897,human,revised,logistic,Attitudes only,123,100%
+35,212,human,0.0765435147017668,human,revised,logistic,Attitudes only,123,100%
+36,219,human,0.00151753240036225,human,revised,logistic,Attitudes only,123,100%
+37,222,human,0.389389594913841,human,revised,logistic,Attitudes only,123,100%
+38,226,human,2.04066575185228e-34,human,revised,logistic,Attitudes only,123,100%
+39,231,human,0.257148434828106,human,revised,logistic,Attitudes only,123,100%
+40,233,human,0.0528739985941244,human,revised,logistic,Attitudes only,123,100%
+41,235,human,0.0194692156766544,human,revised,logistic,Attitudes only,123,100%
+42,244,human,0.00066108356083575,human,revised,logistic,Attitudes only,123,100%
+43,246,human,0.736482887896527,bot,revised,logistic,Attitudes only,123,100%
+44,248,human,0.00308335154564557,human,revised,logistic,Attitudes only,123,100%
+45,257,human,0.238918178784156,human,revised,logistic,Attitudes only,123,100%
+46,260,human,0.00705152529981697,human,revised,logistic,Attitudes only,123,100%
+47,265,human,0.00189819946666715,human,revised,logistic,Attitudes only,123,100%
+48,268,human,0.399542253663789,human,revised,logistic,Attitudes only,123,100%
+49,272,human,0.675245759573919,bot,revised,logistic,Attitudes only,123,100%
+50,285,human,0.901672428348942,bot,revised,logistic,Attitudes only,123,100%
+51,288,human,0.263354059576581,human,revised,logistic,Attitudes only,123,100%
+52,293,human,0.177407669122015,human,revised,logistic,Attitudes only,123,100%
+53,298,human,0.637059164968504,bot,revised,logistic,Attitudes only,123,100%
+54,302,human,0.00873465217473524,human,revised,logistic,Attitudes only,123,100%
+55,305,human,0.000369544035344163,human,revised,logistic,Attitudes only,123,100%
+56,306,human,0.0741478996750626,human,revised,logistic,Attitudes only,123,100%
+57,308,human,0.595305541433898,bot,revised,logistic,Attitudes only,123,100%
+58,324,human,0.0800160733408934,human,revised,logistic,Attitudes only,123,100%
+59,333,human,0.193473234506289,human,revised,logistic,Attitudes only,123,100%
+60,334,human,0.638342043862071,bot,revised,logistic,Attitudes only,123,100%
+61,338,human,0.80838295659485,bot,revised,logistic,Attitudes only,123,100%
+62,340,human,0.906248110129555,bot,revised,logistic,Attitudes only,123,100%
+63,345,human,0.00371546544887817,human,revised,logistic,Attitudes only,123,100%
+64,350,human,0.00207237791938133,human,revised,logistic,Attitudes only,123,100%
+65,356,human,0.0382325681122839,human,revised,logistic,Attitudes only,123,100%
+66,359,human,0.0385427946980213,human,revised,logistic,Attitudes only,123,100%
+67,360,human,0.0040530892289686,human,revised,logistic,Attitudes only,123,100%
+68,361,human,0.17909033660544,human,revised,logistic,Attitudes only,123,100%
+69,364,human,3.60361607413104e-05,human,revised,logistic,Attitudes only,123,100%
+70,368,human,0.0148667591532613,human,revised,logistic,Attitudes only,123,100%
+71,370,human,0.00311097964356101,human,revised,logistic,Attitudes only,123,100%
+72,371,human,0.0170015725268742,human,revised,logistic,Attitudes only,123,100%
+73,377,human,0.270334082639769,human,revised,logistic,Attitudes only,123,100%
+74,382,human,0.448733325848595,human,revised,logistic,Attitudes only,123,100%
+75,388,human,0.411104623421143,human,revised,logistic,Attitudes only,123,100%
+76,391,human,0.444075765825666,human,revised,logistic,Attitudes only,123,100%
+77,404,human,0.91515453125079,bot,revised,logistic,Attitudes only,123,100%
+78,410,human,0.00763191904016489,human,revised,logistic,Attitudes only,123,100%
+79,414,human,0.344948398637349,human,revised,logistic,Attitudes only,123,100%
+80,416,human,0.0520009311476522,human,revised,logistic,Attitudes only,123,100%
+81,418,human,0.0225323474816267,human,revised,logistic,Attitudes only,123,100%
+82,423,human,0.576398534027533,bot,revised,logistic,Attitudes only,123,100%
+83,427,human,0.0106698277139579,human,revised,logistic,Attitudes only,123,100%
+84,428,human,0.000731856803803921,human,revised,logistic,Attitudes only,123,100%
+85,429,human,0.677350225160869,bot,revised,logistic,Attitudes only,123,100%
+86,437,human,0.222388911442139,human,revised,logistic,Attitudes only,123,100%
+87,438,human,0.0546835829089439,human,revised,logistic,Attitudes only,123,100%
+88,442,human,0.0348214150782614,human,revised,logistic,Attitudes only,123,100%
+89,451,human,0.000358432967841702,human,revised,logistic,Attitudes only,123,100%
+90,453,human,0.139738909331102,human,revised,logistic,Attitudes only,123,100%
+91,454,human,0.0526063745656539,human,revised,logistic,Attitudes only,123,100%
+92,476,human,0.00383359211476216,human,revised,logistic,Attitudes only,123,100%
+93,478,human,0.0495957355085784,human,revised,logistic,Attitudes only,123,100%
+94,483,human,0.0631359124292545,human,revised,logistic,Attitudes only,123,100%
+95,485,human,0.0929702011774903,human,revised,logistic,Attitudes only,123,100%
+96,486,human,0.222063921920706,human,revised,logistic,Attitudes only,123,100%
+97,490,human,0.298917196786548,human,revised,logistic,Attitudes only,123,100%
+98,496,human,0.0206296486609626,human,revised,logistic,Attitudes only,123,100%
+99,500,human,0.0197741183825267,human,revised,logistic,Attitudes only,123,100%
+100,501,human,0.00167864691458466,human,revised,logistic,Attitudes only,123,100%
+101,508,human,0.0334193727326813,human,revised,logistic,Attitudes only,123,100%
+102,509,human,0.0581193866209539,human,revised,logistic,Attitudes only,123,100%
+103,511,human,0.0430623145777619,human,revised,logistic,Attitudes only,123,100%
+104,513,human,0.00636821454008367,human,revised,logistic,Attitudes only,123,100%
+105,514,human,6.67523330081405e-05,human,revised,logistic,Attitudes only,123,100%
+106,518,human,0.00566447060559519,human,revised,logistic,Attitudes only,123,100%
+107,519,human,0.244771751429072,human,revised,logistic,Attitudes only,123,100%
+108,520,human,0.000213064828798243,human,revised,logistic,Attitudes only,123,100%
+109,521,human,0.213950535824537,human,revised,logistic,Attitudes only,123,100%
+110,534,human,0.445544868536806,human,revised,logistic,Attitudes only,123,100%
+111,540,human,0.00192568770658182,human,revised,logistic,Attitudes only,123,100%
+112,541,human,0.000282006506386123,human,revised,logistic,Attitudes only,123,100%
+113,546,human,0.28953364608896,human,revised,logistic,Attitudes only,123,100%
+114,569,human,0.148204925852041,human,revised,logistic,Attitudes only,123,100%
+115,570,human,0.258362862379556,human,revised,logistic,Attitudes only,123,100%
+116,574,human,0.017688221997508,human,revised,logistic,Attitudes only,123,100%
+117,585,human,0.205549339471484,human,revised,logistic,Attitudes only,123,100%
+118,590,human,0.0476282821431974,human,revised,logistic,Attitudes only,123,100%
+119,596,human,0.0527959959889895,human,revised,logistic,Attitudes only,123,100%
+120,603,human,0.00128830669233239,human,revised,logistic,Attitudes only,123,100%
+121,604,human,0.208101497297663,human,revised,logistic,Attitudes only,123,100%
+122,609,human,0.128100243557993,human,revised,logistic,Attitudes only,123,100%
+123,622,human,0.000312474827414199,human,revised,logistic,Attitudes only,123,100%
+124,624,human,5.65980038340608e-76,human,revised,logistic,Attitudes only,123,100%
+125,630,human,0.0441809977907371,human,revised,logistic,Attitudes only,123,100%
+126,632,human,0.129683221758116,human,revised,logistic,Attitudes only,123,100%
+127,637,human,0.365523963133837,human,revised,logistic,Attitudes only,123,100%
+128,644,human,0.175368322641069,human,revised,logistic,Attitudes only,123,100%
+129,652,human,0.678870568474101,bot,revised,logistic,Attitudes only,123,100%
+130,655,human,0.136500767899536,human,revised,logistic,Attitudes only,123,100%
+131,661,human,0.00409452042695138,human,revised,logistic,Attitudes only,123,100%
+132,664,human,0.0140893261117557,human,revised,logistic,Attitudes only,123,100%
+133,666,human,0.0410784289206386,human,revised,logistic,Attitudes only,123,100%
+134,679,human,0.853518265707783,bot,revised,logistic,Attitudes only,123,100%
+135,687,human,0.436198299029453,human,revised,logistic,Attitudes only,123,100%
+136,689,human,0.116229670762249,human,revised,logistic,Attitudes only,123,100%
+137,691,human,0.199353732357086,human,revised,logistic,Attitudes only,123,100%
+138,694,human,0.0214558583354231,human,revised,logistic,Attitudes only,123,100%
+139,715,human,0.00818681855619947,human,revised,logistic,Attitudes only,123,100%
+140,724,human,0.582876929191898,bot,revised,logistic,Attitudes only,123,100%
+141,726,human,0.00112978265920586,human,revised,logistic,Attitudes only,123,100%
+142,734,human,0.252466574614349,human,revised,logistic,Attitudes only,123,100%
+143,735,human,0.0875635285484529,human,revised,logistic,Attitudes only,123,100%
+144,739,human,0.00422879420143316,human,revised,logistic,Attitudes only,123,100%
+145,748,human,0.681717177640407,bot,revised,logistic,Attitudes only,123,100%
+146,749,human,0.00248795180973964,human,revised,logistic,Attitudes only,123,100%
+147,759,human,0.005225691095722,human,revised,logistic,Attitudes only,123,100%
+148,760,human,0.182763573216208,human,revised,logistic,Attitudes only,123,100%
+149,762,human,0.104379103657784,human,revised,logistic,Attitudes only,123,100%
+150,763,human,0.666466298606179,bot,revised,logistic,Attitudes only,123,100%
+151,769,human,0.00506237166753917,human,revised,logistic,Attitudes only,123,100%
+152,771,human,0.00496803257823906,human,revised,logistic,Attitudes only,123,100%
+153,774,human,0.00188844460604819,human,revised,logistic,Attitudes only,123,100%
+154,777,human,0.183630989806552,human,revised,logistic,Attitudes only,123,100%
+155,784,human,0.192148625182987,human,revised,logistic,Attitudes only,123,100%
+156,787,human,0.0452304973571378,human,revised,logistic,Attitudes only,123,100%
+157,795,human,0.00130600517687428,human,revised,logistic,Attitudes only,123,100%
+158,800,human,0.141791768179762,human,revised,logistic,Attitudes only,123,100%
+159,801,human,0.999999907690824,bot,revised,logistic,Attitudes only,123,100%
+160,811,human,0.108085350317296,human,revised,logistic,Attitudes only,123,100%
+161,813,human,0.00373624756151584,human,revised,logistic,Attitudes only,123,100%
+162,815,human,0.00816144450898661,human,revised,logistic,Attitudes only,123,100%
+163,821,human,0.00360447745351635,human,revised,logistic,Attitudes only,123,100%
+164,824,human,0.0264577973954166,human,revised,logistic,Attitudes only,123,100%
+165,841,human,0.0254520956099788,human,revised,logistic,Attitudes only,123,100%
+166,844,human,0.000609183609459527,human,revised,logistic,Attitudes only,123,100%
+167,849,human,0.201716086163518,human,revised,logistic,Attitudes only,123,100%
+168,853,human,0.0900022455332194,human,revised,logistic,Attitudes only,123,100%
+169,861,human,0.000574555494021219,human,revised,logistic,Attitudes only,123,100%
+170,863,human,0.036627828175065,human,revised,logistic,Attitudes only,123,100%
+171,864,human,0.00138302683137057,human,revised,logistic,Attitudes only,123,100%
+172,870,human,0.00290817086156982,human,revised,logistic,Attitudes only,123,100%
+173,874,human,0.000474762083671793,human,revised,logistic,Attitudes only,123,100%
+174,881,human,0.0123192952079075,human,revised,logistic,Attitudes only,123,100%
+175,882,human,0.000120605460307178,human,revised,logistic,Attitudes only,123,100%
+176,883,human,0.000645996757477388,human,revised,logistic,Attitudes only,123,100%
+177,885,human,0.0691853814426875,human,revised,logistic,Attitudes only,123,100%
+178,890,human,0.0348867044507767,human,revised,logistic,Attitudes only,123,100%
+179,895,human,0.0178002915108586,human,revised,logistic,Attitudes only,123,100%
+180,900,human,0.0851183343242311,human,revised,logistic,Attitudes only,123,100%
+181,906,human,0.0503857590911949,human,revised,logistic,Attitudes only,123,100%
+182,920,human,0.0502018465163613,human,revised,logistic,Attitudes only,123,100%
+183,921,human,0.613328539161847,bot,revised,logistic,Attitudes only,123,100%
+184,923,human,0.814806170346594,bot,revised,logistic,Attitudes only,123,100%
+185,934,human,1.266445878714e-158,human,revised,logistic,Attitudes only,123,100%
+186,940,human,0.305383619637729,human,revised,logistic,Attitudes only,123,100%
+187,942,human,0.121679875905583,human,revised,logistic,Attitudes only,123,100%
+188,944,human,0.078926922084069,human,revised,logistic,Attitudes only,123,100%
+189,949,human,0.161175299848768,human,revised,logistic,Attitudes only,123,100%
+190,951,human,0.013110338983196,human,revised,logistic,Attitudes only,123,100%
+191,952,human,0.433601954850027,human,revised,logistic,Attitudes only,123,100%
+192,954,human,0.101055172221588,human,revised,logistic,Attitudes only,123,100%
+193,955,human,0.0445253466346198,human,revised,logistic,Attitudes only,123,100%
+194,962,human,0.0386636016930026,human,revised,logistic,Attitudes only,123,100%
+195,966,human,0.00110982067012393,human,revised,logistic,Attitudes only,123,100%
+196,968,human,0.07068971871548,human,revised,logistic,Attitudes only,123,100%
+197,972,human,0.459677365841022,human,revised,logistic,Attitudes only,123,100%
+198,976,human,0.111545624576133,human,revised,logistic,Attitudes only,123,100%
+199,977,human,0.102413806082209,human,revised,logistic,Attitudes only,123,100%
+200,984,human,0.029793900781887,human,revised,logistic,Attitudes only,123,100%
+201,991,human,0.00126361811571331,human,revised,logistic,Attitudes only,123,100%
+202,1008,human,0.0356701700136532,human,revised,logistic,Attitudes only,123,100%
+203,1009,human,0.0296061594644284,human,revised,logistic,Attitudes only,123,100%
+204,1010,human,0.0193025043854503,human,revised,logistic,Attitudes only,123,100%
+205,1014,human,0.00658987806867594,human,revised,logistic,Attitudes only,123,100%
+206,1018,human,0.0407858141925216,human,revised,logistic,Attitudes only,123,100%
+207,1027,human,0.0571882265135764,human,revised,logistic,Attitudes only,123,100%
+208,1031,human,0.0357702359669047,human,revised,logistic,Attitudes only,123,100%
+209,1040,human,0.0244349641200659,human,revised,logistic,Attitudes only,123,100%
+210,1045,human,0.87415383766003,bot,revised,logistic,Attitudes only,123,100%
+211,1050,human,0.150094101156039,human,revised,logistic,Attitudes only,123,100%
+212,1055,human,0.00340567267527582,human,revised,logistic,Attitudes only,123,100%
+213,1062,human,0.771257391267176,bot,revised,logistic,Attitudes only,123,100%
+214,1067,human,0.477592655135618,human,revised,logistic,Attitudes only,123,100%
+215,1071,human,0.0190370836895979,human,revised,logistic,Attitudes only,123,100%
+216,1072,human,0.263799468500872,human,revised,logistic,Attitudes only,123,100%
+217,1074,human,0.760947187087235,bot,revised,logistic,Attitudes only,123,100%
+218,1091,human,0.0521220435533717,human,revised,logistic,Attitudes only,123,100%
+219,1094,human,0.000704413733082226,human,revised,logistic,Attitudes only,123,100%
+220,1103,human,0.230189460112112,human,revised,logistic,Attitudes only,123,100%
+221,1105,human,0.0310018909020442,human,revised,logistic,Attitudes only,123,100%
+222,1106,human,0.822040567117797,bot,revised,logistic,Attitudes only,123,100%
+223,1111,human,0.0070606683843283,human,revised,logistic,Attitudes only,123,100%
+224,1114,human,0.916430280833631,bot,revised,logistic,Attitudes only,123,100%
+225,1121,human,0.762154760114014,bot,revised,logistic,Attitudes only,123,100%
+226,1126,human,0.303030939362958,human,revised,logistic,Attitudes only,123,100%
+227,1133,human,0.105989506750074,human,revised,logistic,Attitudes only,123,100%
+228,1137,human,0.0202753671726255,human,revised,logistic,Attitudes only,123,100%
+229,1138,human,0.000721731064872284,human,revised,logistic,Attitudes only,123,100%
+230,1140,human,0.0628829062113332,human,revised,logistic,Attitudes only,123,100%
+231,1145,human,0.141091628483485,human,revised,logistic,Attitudes only,123,100%
+232,1148,human,0.479504459596062,human,revised,logistic,Attitudes only,123,100%
+233,1151,human,0.189619167364476,human,revised,logistic,Attitudes only,123,100%
+234,1156,human,0.0333653106967182,human,revised,logistic,Attitudes only,123,100%
+235,1159,human,0.123689186122782,human,revised,logistic,Attitudes only,123,100%
+236,1168,human,0.953048981824375,bot,revised,logistic,Attitudes only,123,100%
+237,1171,human,0.00273602900730599,human,revised,logistic,Attitudes only,123,100%
+238,1173,human,0.0201637747996902,human,revised,logistic,Attitudes only,123,100%
+239,1186,human,0.533169179785122,bot,revised,logistic,Attitudes only,123,100%
+240,1192,human,0.0341493037594507,human,revised,logistic,Attitudes only,123,100%
+241,1194,human,0.0749765682704893,human,revised,logistic,Attitudes only,123,100%
+242,1197,human,0.313753446992923,human,revised,logistic,Attitudes only,123,100%
+243,1201,human,0.00416049002697226,human,revised,logistic,Attitudes only,123,100%
+244,1202,human,0.0556213175678122,human,revised,logistic,Attitudes only,123,100%
+245,1206,human,0.00650997208546655,human,revised,logistic,Attitudes only,123,100%
+246,1214,human,0.627939079275044,bot,revised,logistic,Attitudes only,123,100%
+247,1220,human,0.617309946133833,bot,revised,logistic,Attitudes only,123,100%
+248,1222,human,0.294148508092977,human,revised,logistic,Attitudes only,123,100%
+249,1224,human,0.708943054930144,bot,revised,logistic,Attitudes only,123,100%
+250,1226,human,3.65595127483506e-29,human,revised,logistic,Attitudes only,123,100%
+251,1228,human,0.103291917423959,human,revised,logistic,Attitudes only,123,100%
+252,1236,human,0.817330490039617,bot,revised,logistic,Attitudes only,123,100%
+253,1240,human,0.0115966978268063,human,revised,logistic,Attitudes only,123,100%
+254,1245,human,0.0103399502024791,human,revised,logistic,Attitudes only,123,100%
+255,1252,human,0.00390242733814716,human,revised,logistic,Attitudes only,123,100%
+256,1267,human,0.00789570770614526,human,revised,logistic,Attitudes only,123,100%
+257,1280,human,0.0996187747693368,human,revised,logistic,Attitudes only,123,100%
+258,1281,human,0.0343036650297106,human,revised,logistic,Attitudes only,123,100%
+259,1283,human,0.0292961873536099,human,revised,logistic,Attitudes only,123,100%
+260,1284,human,0.156699345701228,human,revised,logistic,Attitudes only,123,100%
+261,1291,human,0.306286232707579,human,revised,logistic,Attitudes only,123,100%
+262,1292,human,0.296712182670645,human,revised,logistic,Attitudes only,123,100%
+263,1294,human,0.122171465534645,human,revised,logistic,Attitudes only,123,100%
+264,1310,human,0.323658258963016,human,revised,logistic,Attitudes only,123,100%
+265,1318,human,0.0705615241411392,human,revised,logistic,Attitudes only,123,100%
+266,1321,human,0.0129511383329123,human,revised,logistic,Attitudes only,123,100%
+267,1331,human,0.0063602702687583,human,revised,logistic,Attitudes only,123,100%
+268,1338,human,0.157181402499951,human,revised,logistic,Attitudes only,123,100%
+269,1342,human,0.0145950201170412,human,revised,logistic,Attitudes only,123,100%
+270,1343,human,0.00422830478004171,human,revised,logistic,Attitudes only,123,100%
+271,1349,human,0.00209334513835509,human,revised,logistic,Attitudes only,123,100%
+272,1361,human,0.0568695994602474,human,revised,logistic,Attitudes only,123,100%
+273,1369,human,0.711448511520271,bot,revised,logistic,Attitudes only,123,100%
+274,1377,human,0.180275173225261,human,revised,logistic,Attitudes only,123,100%
+275,1380,human,0.00368615035421291,human,revised,logistic,Attitudes only,123,100%
+276,1383,human,0.572761347809706,bot,revised,logistic,Attitudes only,123,100%
+277,1391,human,0.0349650182841515,human,revised,logistic,Attitudes only,123,100%
+278,1398,human,0.0194496592749115,human,revised,logistic,Attitudes only,123,100%
+279,1399,human,0.581628976975944,bot,revised,logistic,Attitudes only,123,100%
+280,1402,human,0.268139171345185,human,revised,logistic,Attitudes only,123,100%
+281,1411,human,0.128133790952177,human,revised,logistic,Attitudes only,123,100%
+282,1418,human,0.339892982784553,human,revised,logistic,Attitudes only,123,100%
+283,1421,human,0.0497285701249432,human,revised,logistic,Attitudes only,123,100%
+284,1422,human,0.213745926350415,human,revised,logistic,Attitudes only,123,100%
+285,1423,human,0.0105066110688362,human,revised,logistic,Attitudes only,123,100%
+286,1428,human,0.0599756643334879,human,revised,logistic,Attitudes only,123,100%
+287,1429,human,0.470307251894495,human,revised,logistic,Attitudes only,123,100%
+288,1433,human,0.00901063439630956,human,revised,logistic,Attitudes only,123,100%
+289,1434,human,1.88683461326705e-24,human,revised,logistic,Attitudes only,123,100%
+290,1438,human,0.26887344811099,human,revised,logistic,Attitudes only,123,100%
+291,1441,human,0.0656969622218522,human,revised,logistic,Attitudes only,123,100%
+292,1447,human,0.0459854629094571,human,revised,logistic,Attitudes only,123,100%
+293,1462,human,0.00522832711093568,human,revised,logistic,Attitudes only,123,100%
+294,1473,human,0.00868448454631491,human,revised,logistic,Attitudes only,123,100%
+295,1479,human,0.00376573286075318,human,revised,logistic,Attitudes only,123,100%
+296,1484,human,0.810824413379906,bot,revised,logistic,Attitudes only,123,100%
+297,1486,human,0.00673507382797101,human,revised,logistic,Attitudes only,123,100%
+298,1491,human,0.12492582389013,human,revised,logistic,Attitudes only,123,100%
+299,1494,human,0.895516303811891,bot,revised,logistic,Attitudes only,123,100%
+300,1504,human,0.79633041816152,bot,revised,logistic,Attitudes only,123,100%
+301,1518,human,0.164676849023919,human,revised,logistic,Attitudes only,123,100%
+302,1521,human,4.28477718736968e-78,human,revised,logistic,Attitudes only,123,100%
+303,1530,human,0.0074185584290473,human,revised,logistic,Attitudes only,123,100%
+304,1532,human,0.215169210171401,human,revised,logistic,Attitudes only,123,100%
+305,1533,human,0.0880015676944131,human,revised,logistic,Attitudes only,123,100%
+306,1543,human,0.0768098814609851,human,revised,logistic,Attitudes only,123,100%
+307,1544,human,0.559315288420542,bot,revised,logistic,Attitudes only,123,100%
+308,1545,human,0.0187281143950375,human,revised,logistic,Attitudes only,123,100%
+309,1550,human,0.0114638885669204,human,revised,logistic,Attitudes only,123,100%
+310,1556,human,0.429778853968144,human,revised,logistic,Attitudes only,123,100%
+311,1558,human,0.0654013042643173,human,revised,logistic,Attitudes only,123,100%
+312,1563,human,0.684439600695111,bot,revised,logistic,Attitudes only,123,100%
+313,1566,human,0.0861400964648655,human,revised,logistic,Attitudes only,123,100%
+314,1567,human,0.331591485933658,human,revised,logistic,Attitudes only,123,100%
+315,1570,human,0.40050465821277,human,revised,logistic,Attitudes only,123,100%
+316,1571,human,0.223846121609854,human,revised,logistic,Attitudes only,123,100%
+317,1580,human,0.00500647828338751,human,revised,logistic,Attitudes only,123,100%
+318,1583,human,0.0073020298490715,human,revised,logistic,Attitudes only,123,100%
+319,1587,human,0.11866204826521,human,revised,logistic,Attitudes only,123,100%
+320,1598,human,0.517559193372103,bot,revised,logistic,Attitudes only,123,100%
+321,1601,human,0.000261200841098982,human,revised,logistic,Attitudes only,123,100%
+322,1606,human,0.260377095023754,human,revised,logistic,Attitudes only,123,100%
+323,1610,human,0.116921432454966,human,revised,logistic,Attitudes only,123,100%
+324,1619,human,0.0770443781219241,human,revised,logistic,Attitudes only,123,100%
+325,1625,human,0.177568012200814,human,revised,logistic,Attitudes only,123,100%
+326,1629,human,0.466717155661358,human,revised,logistic,Attitudes only,123,100%
+327,1632,human,0.302742934040974,human,revised,logistic,Attitudes only,123,100%
+328,1633,human,0.186874745091876,human,revised,logistic,Attitudes only,123,100%
+329,1635,human,0.226911956428822,human,revised,logistic,Attitudes only,123,100%
+330,1637,human,0.010720438321003,human,revised,logistic,Attitudes only,123,100%
+331,1643,human,0.118731900452556,human,revised,logistic,Attitudes only,123,100%
+332,1653,human,0.196086705291404,human,revised,logistic,Attitudes only,123,100%
+333,1655,human,0.0231365393009657,human,revised,logistic,Attitudes only,123,100%
+334,1660,human,0.0017084840035668,human,revised,logistic,Attitudes only,123,100%
+335,1665,human,0.0094758219762483,human,revised,logistic,Attitudes only,123,100%
+336,1669,human,0.207987052499727,human,revised,logistic,Attitudes only,123,100%
+337,1676,human,0.00727863331658053,human,revised,logistic,Attitudes only,123,100%
+338,1678,human,0.0048875427407264,human,revised,logistic,Attitudes only,123,100%
+339,1679,human,0.145086271364737,human,revised,logistic,Attitudes only,123,100%
+340,1686,human,0.0326715227198975,human,revised,logistic,Attitudes only,123,100%
+341,1687,human,9.55546882518041e-13,human,revised,logistic,Attitudes only,123,100%
+342,1688,human,0.199732140480261,human,revised,logistic,Attitudes only,123,100%
+343,1689,human,0.0731989440009035,human,revised,logistic,Attitudes only,123,100%
+344,1693,human,0.00429471095637333,human,revised,logistic,Attitudes only,123,100%
+345,1694,human,0.0119262940240639,human,revised,logistic,Attitudes only,123,100%
+346,1696,human,0.000165650604559759,human,revised,logistic,Attitudes only,123,100%
+347,1700,human,0.00203198232260526,human,revised,logistic,Attitudes only,123,100%
+348,1705,human,0.0820532222508328,human,revised,logistic,Attitudes only,123,100%
+349,1707,human,0.0141398062420597,human,revised,logistic,Attitudes only,123,100%
+350,1710,human,0.0218257256070553,human,revised,logistic,Attitudes only,123,100%
+351,1718,human,0.112495873814047,human,revised,logistic,Attitudes only,123,100%
+352,1726,human,0.32984325301762,human,revised,logistic,Attitudes only,123,100%
+353,1730,human,0.0366987580780061,human,revised,logistic,Attitudes only,123,100%
+354,1734,human,0.000685807776607905,human,revised,logistic,Attitudes only,123,100%
+355,1741,human,0.510648241497143,bot,revised,logistic,Attitudes only,123,100%
+356,1744,human,0.0115773289870546,human,revised,logistic,Attitudes only,123,100%
+357,1748,human,0.000712432764162926,human,revised,logistic,Attitudes only,123,100%
+358,1759,human,0.803212210505035,bot,revised,logistic,Attitudes only,123,100%
+359,1761,human,0.0142563603684304,human,revised,logistic,Attitudes only,123,100%
+360,1769,human,0.00410773871718421,human,revised,logistic,Attitudes only,123,100%
+361,1776,human,0.0125386092028962,human,revised,logistic,Attitudes only,123,100%
+362,1780,human,0.0603198138131529,human,revised,logistic,Attitudes only,123,100%
+363,1785,human,0.00728199644646135,human,revised,logistic,Attitudes only,123,100%
+364,1797,human,0.0232990546118875,human,revised,logistic,Attitudes only,123,100%
+365,1798,human,0.00163227950790608,human,revised,logistic,Attitudes only,123,100%
+366,1803,human,0.00120373511155043,human,revised,logistic,Attitudes only,123,100%
+367,1807,human,0.92737839238818,bot,revised,logistic,Attitudes only,123,100%
+368,1810,human,0.292067053857615,human,revised,logistic,Attitudes only,123,100%
+369,1816,human,0.743520479479539,bot,revised,logistic,Attitudes only,123,100%
+370,1818,human,0.322933950302317,human,revised,logistic,Attitudes only,123,100%
+371,1822,human,0.0443295259906475,human,revised,logistic,Attitudes only,123,100%
+372,1826,human,0.88104136320632,bot,revised,logistic,Attitudes only,123,100%
+373,1830,human,0.0026313204363674,human,revised,logistic,Attitudes only,123,100%
+374,1832,human,0.257152400102485,human,revised,logistic,Attitudes only,123,100%
+375,1834,human,0.0809820385529067,human,revised,logistic,Attitudes only,123,100%
+376,1843,human,0.00886304110112984,human,revised,logistic,Attitudes only,123,100%
+377,1846,human,0.268016330288114,human,revised,logistic,Attitudes only,123,100%
+378,1850,human,0.0234867829277286,human,revised,logistic,Attitudes only,123,100%
+379,1854,human,0.0121052196570602,human,revised,logistic,Attitudes only,123,100%
+380,1856,human,0.00242019388257554,human,revised,logistic,Attitudes only,123,100%
+381,1860,human,3.18170179425308e-53,human,revised,logistic,Attitudes only,123,100%
+382,1869,human,0.0285528616445093,human,revised,logistic,Attitudes only,123,100%
+383,1878,human,0.00357067775558494,human,revised,logistic,Attitudes only,123,100%
+384,1880,human,0.00104939192510753,human,revised,logistic,Attitudes only,123,100%
+385,1883,human,8.38978786484677e-30,human,revised,logistic,Attitudes only,123,100%
+386,1890,human,0.599525587131343,bot,revised,logistic,Attitudes only,123,100%
+387,1892,human,0.579573592589991,bot,revised,logistic,Attitudes only,123,100%
+388,1894,human,0.173362701831655,human,revised,logistic,Attitudes only,123,100%
+389,1908,human,0.0194798717330396,human,revised,logistic,Attitudes only,123,100%
+390,1909,human,0.00296274544505864,human,revised,logistic,Attitudes only,123,100%
+391,1918,human,0.547907737050811,bot,revised,logistic,Attitudes only,123,100%
+392,1924,human,0.0617644725821236,human,revised,logistic,Attitudes only,123,100%
+393,1925,human,0.000533901927771138,human,revised,logistic,Attitudes only,123,100%
+394,1938,human,0.00143965383504653,human,revised,logistic,Attitudes only,123,100%
+395,1939,human,0.650216334623152,bot,revised,logistic,Attitudes only,123,100%
+396,1940,human,0.101580679079528,human,revised,logistic,Attitudes only,123,100%
+397,1942,human,0.00301381703669685,human,revised,logistic,Attitudes only,123,100%
+398,1945,human,0.00879625438058689,human,revised,logistic,Attitudes only,123,100%
+399,1946,human,0.0813923127009734,human,revised,logistic,Attitudes only,123,100%
+400,1947,human,0.0522441408662778,human,revised,logistic,Attitudes only,123,100%
+401,1962,human,0.000555890148387446,human,revised,logistic,Attitudes only,123,100%
+402,1963,human,0.00569709635410852,human,revised,logistic,Attitudes only,123,100%
+403,1979,human,0.0191966041124288,human,revised,logistic,Attitudes only,123,100%
+404,1983,human,0.0565100113810529,human,revised,logistic,Attitudes only,123,100%
+405,1985,human,0.108778675033944,human,revised,logistic,Attitudes only,123,100%
+406,1986,human,0.00420692735424754,human,revised,logistic,Attitudes only,123,100%
+407,1996,human,0.00110226379926912,human,revised,logistic,Attitudes only,123,100%
+408,1998,human,0.857620783266832,bot,revised,logistic,Attitudes only,123,100%
+409,2008,human,5.59094592605512e-78,human,revised,logistic,Attitudes only,123,100%
+410,2021,human,0.00434220838432052,human,revised,logistic,Attitudes only,123,100%
+411,2022,human,0.0573078056884067,human,revised,logistic,Attitudes only,123,100%
+412,2023,human,0.0963062704439665,human,revised,logistic,Attitudes only,123,100%
+413,2024,human,0.00268429981697553,human,revised,logistic,Attitudes only,123,100%
+414,2028,human,0.00932377861170446,human,revised,logistic,Attitudes only,123,100%
+415,2031,human,0.0988302232510073,human,revised,logistic,Attitudes only,123,100%
+416,2036,human,0.000149351584315062,human,revised,logistic,Attitudes only,123,100%
+417,2040,human,0.00338313262270975,human,revised,logistic,Attitudes only,123,100%
+418,2042,human,0.140608845779428,human,revised,logistic,Attitudes only,123,100%
+419,2045,human,0.486568749125066,human,revised,logistic,Attitudes only,123,100%
+420,2047,human,0.0684802076693853,human,revised,logistic,Attitudes only,123,100%
+421,2050,human,0.999970869057036,bot,revised,logistic,Attitudes only,123,100%
+422,2055,human,0.0128067828030619,human,revised,logistic,Attitudes only,123,100%
+423,2056,human,0.0238110983324543,human,revised,logistic,Attitudes only,123,100%
+424,2062,human,0.00999860104157765,human,revised,logistic,Attitudes only,123,100%
+425,2066,human,0.0235633938433251,human,revised,logistic,Attitudes only,123,100%
+426,2068,human,0.000231846469332588,human,revised,logistic,Attitudes only,123,100%
+427,2071,human,0.00974457934022801,human,revised,logistic,Attitudes only,123,100%
+428,2075,human,0.124012748232246,human,revised,logistic,Attitudes only,123,100%
+429,2095,human,0.0101464648821816,human,revised,logistic,Attitudes only,123,100%
+430,2106,human,0.284726113677121,human,revised,logistic,Attitudes only,123,100%
+431,2107,human,1.61344064377773e-05,human,revised,logistic,Attitudes only,123,100%
+432,2111,human,0.342573638907151,human,revised,logistic,Attitudes only,123,100%
+433,2118,human,0.431301789997451,human,revised,logistic,Attitudes only,123,100%
+434,2121,human,0.00139791022276012,human,revised,logistic,Attitudes only,123,100%
+435,2136,human,0.0277397179560753,human,revised,logistic,Attitudes only,123,100%
+436,2140,human,0.379045125110367,human,revised,logistic,Attitudes only,123,100%
+437,2146,human,0.0548955515066933,human,revised,logistic,Attitudes only,123,100%
+438,2149,human,0.0834606888184129,human,revised,logistic,Attitudes only,123,100%
+439,2158,human,0.000415047794597749,human,revised,logistic,Attitudes only,123,100%
+440,2163,human,0.275015697786831,human,revised,logistic,Attitudes only,123,100%
+441,2174,human,0.00274302290783515,human,revised,logistic,Attitudes only,123,100%
+442,2179,human,0.356626012760039,human,revised,logistic,Attitudes only,123,100%
+443,2182,human,0.290850061626948,human,revised,logistic,Attitudes only,123,100%
+444,2189,human,0.404564704251077,human,revised,logistic,Attitudes only,123,100%
+445,2190,human,0.00345444311194503,human,revised,logistic,Attitudes only,123,100%
+446,2192,human,0.00260434222444967,human,revised,logistic,Attitudes only,123,100%
+447,2193,human,0.881656226224185,bot,revised,logistic,Attitudes only,123,100%
+448,2197,human,0.0229417400827345,human,revised,logistic,Attitudes only,123,100%
+449,2198,human,0.102694164904192,human,revised,logistic,Attitudes only,123,100%
+450,2202,human,0.0273724972736562,human,revised,logistic,Attitudes only,123,100%
+451,2209,human,0.0567880521076828,human,revised,logistic,Attitudes only,123,100%
+452,2212,human,0.151712072738973,human,revised,logistic,Attitudes only,123,100%
+453,2224,human,0.0143513104226434,human,revised,logistic,Attitudes only,123,100%
+454,2234,human,0.00142790847570466,human,revised,logistic,Attitudes only,123,100%
+455,2253,human,0.0559814073596667,human,revised,logistic,Attitudes only,123,100%
+456,2257,human,0.0243716498480973,human,revised,logistic,Attitudes only,123,100%
+457,2266,human,0.152578597715739,human,revised,logistic,Attitudes only,123,100%
+458,2277,human,0.566298587687845,bot,revised,logistic,Attitudes only,123,100%
+459,2286,human,0.0333305929475056,human,revised,logistic,Attitudes only,123,100%
+460,2288,human,0.000830227311405354,human,revised,logistic,Attitudes only,123,100%
+461,2289,human,0.0148368830149135,human,revised,logistic,Attitudes only,123,100%
+462,2306,human,0.134390291176261,human,revised,logistic,Attitudes only,123,100%
+463,2310,human,0.000816338239476313,human,revised,logistic,Attitudes only,123,100%
+464,2314,human,0.0382391795082368,human,revised,logistic,Attitudes only,123,100%
+465,2315,human,0.01190325279634,human,revised,logistic,Attitudes only,123,100%
+466,2316,human,0.00364808553830061,human,revised,logistic,Attitudes only,123,100%
+467,2319,human,1.20877569962632e-23,human,revised,logistic,Attitudes only,123,100%
+468,2320,human,0.000591575002376251,human,revised,logistic,Attitudes only,123,100%
+469,2323,human,0.625136196717338,bot,revised,logistic,Attitudes only,123,100%
+470,2330,human,0.38820825683994,human,revised,logistic,Attitudes only,123,100%
+471,2352,human,0.0726727412214331,human,revised,logistic,Attitudes only,123,100%
+472,2353,human,0.133867409657204,human,revised,logistic,Attitudes only,123,100%
+473,2362,human,0.307392234760842,human,revised,logistic,Attitudes only,123,100%
+474,2366,bot,0.507899828377096,bot,revised,logistic,Attitudes only,123,100%
+475,2367,bot,0.931300357631378,bot,revised,logistic,Attitudes only,123,100%
+476,2379,bot,0.941814439760262,bot,revised,logistic,Attitudes only,123,100%
+477,2387,bot,0.515484961096867,bot,revised,logistic,Attitudes only,123,100%
+478,2389,bot,0.823612444636224,bot,revised,logistic,Attitudes only,123,100%
+479,2390,bot,0.983694008178271,bot,revised,logistic,Attitudes only,123,100%
+480,2392,bot,0.981792454688401,bot,revised,logistic,Attitudes only,123,100%
+481,2403,bot,0.78577339039437,bot,revised,logistic,Attitudes only,123,100%
+482,2407,bot,0.869001770275052,bot,revised,logistic,Attitudes only,123,100%
+483,2412,bot,0.150954394092211,human,revised,logistic,Attitudes only,123,100%
+484,2417,bot,0.534710144951126,bot,revised,logistic,Attitudes only,123,100%
+485,2433,bot,0.951775767753751,bot,revised,logistic,Attitudes only,123,100%
+486,2435,bot,0.956541849076837,bot,revised,logistic,Attitudes only,123,100%
+487,2437,bot,0.958425501285885,bot,revised,logistic,Attitudes only,123,100%
+488,2439,bot,0.955984457054959,bot,revised,logistic,Attitudes only,123,100%
+489,2442,bot,0.755082564954512,bot,revised,logistic,Attitudes only,123,100%
+490,2448,bot,0.621464770680426,bot,revised,logistic,Attitudes only,123,100%
+491,2449,bot,0.978763728521311,bot,revised,logistic,Attitudes only,123,100%
+492,2450,bot,0.923996962205829,bot,revised,logistic,Attitudes only,123,100%
+493,2463,bot,0.940209674079249,bot,revised,logistic,Attitudes only,123,100%
+494,2466,bot,0.381152017497082,human,revised,logistic,Attitudes only,123,100%
+495,2470,bot,0.797284871437756,bot,revised,logistic,Attitudes only,123,100%
+496,2476,bot,0.970435877890677,bot,revised,logistic,Attitudes only,123,100%
+497,2483,bot,0.721996506301833,bot,revised,logistic,Attitudes only,123,100%
+498,2487,bot,0.976792953406509,bot,revised,logistic,Attitudes only,123,100%
+499,2493,bot,0.405496699081769,human,revised,logistic,Attitudes only,123,100%
+500,2501,bot,0.952370936698095,bot,revised,logistic,Attitudes only,123,100%
+501,2502,bot,0.611964040866038,bot,revised,logistic,Attitudes only,123,100%
+502,2503,bot,0.905559851876594,bot,revised,logistic,Attitudes only,123,100%
+503,2505,bot,0.978567378084531,bot,revised,logistic,Attitudes only,123,100%
+504,2509,bot,0.960790341997565,bot,revised,logistic,Attitudes only,123,100%
+505,2512,bot,0.985235735199519,bot,revised,logistic,Attitudes only,123,100%
+506,2521,bot,0.953272487590109,bot,revised,logistic,Attitudes only,123,100%
+507,2524,bot,0.82234531695391,bot,revised,logistic,Attitudes only,123,100%
+508,2525,bot,0.869029936405824,bot,revised,logistic,Attitudes only,123,100%
+509,2530,bot,0.815182739657742,bot,revised,logistic,Attitudes only,123,100%
+510,2532,bot,0.861039262951338,bot,revised,logistic,Attitudes only,123,100%
+511,2540,bot,0.958512530138395,bot,revised,logistic,Attitudes only,123,100%
+512,2551,bot,0.914598289814726,bot,revised,logistic,Attitudes only,123,100%
+513,2555,bot,0.933763305770632,bot,revised,logistic,Attitudes only,123,100%
+514,2558,bot,0.915754931201329,bot,revised,logistic,Attitudes only,123,100%
+515,2560,bot,0.465191810045885,human,revised,logistic,Attitudes only,123,100%
+516,2561,bot,0.823693976347546,bot,revised,logistic,Attitudes only,123,100%
+517,2572,bot,0.969885205708726,bot,revised,logistic,Attitudes only,123,100%
+518,2584,bot,0.884667465673517,bot,revised,logistic,Attitudes only,123,100%
+519,2591,bot,0.945756957532466,bot,revised,logistic,Attitudes only,123,100%
+520,2596,bot,0.834409627428278,bot,revised,logistic,Attitudes only,123,100%
+521,2600,bot,0.438420424726088,human,revised,logistic,Attitudes only,123,100%
+522,2615,bot,0.879889510786036,bot,revised,logistic,Attitudes only,123,100%
+523,2616,bot,0.793164420942722,bot,revised,logistic,Attitudes only,123,100%
+524,2618,bot,0.946226919844785,bot,revised,logistic,Attitudes only,123,100%
+525,2619,bot,0.967062759949541,bot,revised,logistic,Attitudes only,123,100%
